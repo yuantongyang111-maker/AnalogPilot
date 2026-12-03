@@ -1,0 +1,29 @@
+{
+  "status": "no_feasible_design",
+  "result_state": "BUDGET_EXHAUSTED",
+  "route": "fresh_optimization",
+  "real_calls": 8,
+  "error": "Search budget exhausted without a feasible design",
+  "mode": "deterministic_workflow",
+  "real_llm_used": false,
+  "tokens": null,
+  "intent": {
+    "circuit": "amp_smc",
+    "gain_db_min": 199.0,
+    "ugbw_hz_min": 900000000.0,
+    "phase_margin_min": 100.0,
+    "offset_abs_max_v": 0.01,
+    "process": "tt",
+    "voltage": 1.8,
+    "temperature_c": 27,
+    "budget": 8,
+    "seed": 924,
+    "power_mw_max": 0.01,
+    "objective": "min_power",
+    "max_real_calls": 10,
+    "optimization_method": "bo",
+    "pvt_conditions": []
+  },
+  "max_real_calls": 10,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation\\D05_deterministic"
+}

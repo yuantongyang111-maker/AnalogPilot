@@ -1,0 +1,66 @@
+{
+  "request": "设计增益至少110 dB、带宽至少2 MHz、相位裕度至少60度、功耗不超过0.35 mW的SMC放大器，最多10次真实SPICE。",
+  "message": {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "local_69_0",
+        "type": "function",
+        "function": {
+          "name": "submit_spec",
+          "arguments": "{\"is_supported\": true, \"circuit\": \"amp_smc\", \"gain_db_min\": 110, \"ugbw_hz_min\": 2000000, \"phase_margin_min\": 60, \"power_mw_max\": 0.35, \"max_real_calls\": 10}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 1116,
+    "completion_tokens": 84,
+    "total_tokens": 1200,
+    "inference_s": 2.073450400000013,
+    "raw_output": "<tool_call>\n{\"name\": \"submit_spec\", \"arguments\": {\"is_supported\": true, \"circuit\": \"amp_smc\", \"gain_db_min\": 110, \"ugbw_hz_min\": 2000000, \"phase_margin_min\": 60, \"power_mw_max\": 0.35, \"max_real_calls\": 10}}\n</tool_call>",
+    "gpu_peak_allocated_bytes": 8240658432,
+    "generation_token_limit": 512,
+    "input_token_limit": 12000,
+    "tool_parse_error": null
+  },
+  "status": "parsed",
+  "fields": {
+    "is_supported": true,
+    "circuit": "amp_smc",
+    "gain_db_min": 110.0,
+    "ugbw_hz_min": 2000000.0,
+    "phase_margin_min": 60.0,
+    "power_mw_max": 0.35,
+    "max_real_calls": 10,
+    "needs_clarification": false
+  },
+  "intent": {
+    "circuit": "amp_smc",
+    "gain_db_min": 110.0,
+    "ugbw_hz_min": 2000000.0,
+    "phase_margin_min": 60.0,
+    "offset_abs_max_v": 0.01,
+    "process": "tt",
+    "voltage": 1.8,
+    "temperature_c": 27,
+    "budget": 8,
+    "seed": 922,
+    "power_mw_max": 0.35,
+    "objective": "min_power",
+    "max_real_calls": 10,
+    "optimization_method": "bo",
+    "pvt_conditions": []
+  },
+  "semantic_guard": "LLM values independently checked; no repaired field or substituted parser",
+  "defaulted_fields": [
+    "offset_abs_max_v",
+    "process",
+    "voltage",
+    "temperature_c",
+    "objective",
+    "optimization_method",
+    "pvt_conditions"
+  ]
+}

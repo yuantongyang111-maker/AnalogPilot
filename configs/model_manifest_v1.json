@@ -1,0 +1,7 @@
+{
+  "default_gp_sha256": "5f6d447f8af4ff821ade2467d6d1b8300c78c1c9b5cb65146e4e722b8805cfc0",
+  "measurement_protocol": "single_condition_v3_400ppd",
+  "training_data_sha256": "5db237fa8b506fe78b90162f4604293f7731fe356bccef4bca1fd2cf9d4d0e51",
+  "sklearn": "1.7.2",
+  "selection": "Original validation-selected GP; no new model promotion"
+}

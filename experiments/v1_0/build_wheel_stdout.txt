@@ -1,0 +1,9 @@
+Processing .\.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: analogpilot
+  Building wheel for analogpilot (pyproject.toml): started
+  Building wheel for analogpilot (pyproject.toml): finished with status 'done'
+  Created wheel for analogpilot: filename=analogpilot-1.0.0-py3-none-any.whl size=63761 sha256=50bb145e4af18d2925a478a9081b74b49f6143505690341800f5740d7a3b2d58
+  Stored in directory: C:\Users\yty\AppData\Local\Temp\pip-ephem-wheel-cache-x__0q9ul\wheels\05\db\c9\cfa0ecd3f0b4fb799161123caa7c792da1924d490cb952a929
+Successfully built analogpilot

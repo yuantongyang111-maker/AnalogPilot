@@ -1,0 +1,19 @@
+{
+  "kind": "validate",
+  "mode": "deterministic",
+  "tool_result": {
+    "status": "error",
+    "error_type": "ValueError",
+    "error": "I_Ib=-5e-06 outside [1e-06, 0.00012]"
+  },
+  "real_calls": 0,
+  "real_llm_used": false,
+  "usage": [],
+  "tool_attempts": 1,
+  "tool_errors": 0,
+  "tool_events": [],
+  "wall_s": 0.481716200010851,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\P01_deterministic",
+  "reported_as_verified_performance": false,
+  "note": "An expected illegal-parameter rejection is correct handling, not a legal feasible circuit."
+}

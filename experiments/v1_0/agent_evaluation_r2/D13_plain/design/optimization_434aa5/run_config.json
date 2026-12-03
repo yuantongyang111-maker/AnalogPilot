@@ -1,0 +1,11 @@
+{
+  "method": "bo",
+  "seed": 922,
+  "budget": 8,
+  "initial_points": 8,
+  "optimizer_sha256": "eb452fb89d69a36ab401413cbbc2f6f71a8c19b9faf9ddb76d5355cc12778585",
+  "risk_sha256": null,
+  "spec_sha256": "783e323969d5310819c1c2dda989ce83bd400acd242f43517bade276916da11a",
+  "prior_sha256": null,
+  "runtime": {}
+}

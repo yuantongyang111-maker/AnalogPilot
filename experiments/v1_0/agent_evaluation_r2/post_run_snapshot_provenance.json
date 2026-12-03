@@ -1,0 +1,10 @@
+{
+  "src/analogpilot/cli.py": {
+    "sha256": "27288e2b7b98fe5ea62897de0bdff6d5b225858780d16b58ffaffbc901d191c7",
+    "reason": "Post-run byte-identical snapshot before additive CLI/release metadata changes; frozen Git commit remains authoritative"
+  },
+  "src/analogpilot/__init__.py": {
+    "sha256": "270480cf444cc277f988c4e2641b9bdb2631759841c5f9631fa8adea87b80d76",
+    "reason": "Post-run byte-identical snapshot before additive CLI/release metadata changes; frozen Git commit remains authoritative"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "status": "verified_feasible",
+  "source": "real_spice",
+  "circuit": "amp_smc",
+  "conditions": {
+    "process": "tt",
+    "voltage": 1.8,
+    "temperature_c": 27.0
+  },
+  "params": {
+    "W_M0": 1.0,
+    "L_M0": 1.0,
+    "M_M0": 16,
+    "W_M8": 1.7000000000000002,
+    "L_M8": 1.0,
+    "M_M8": 4,
+    "W_M10": 1.0,
+    "L_M10": 1.0,
+    "M_M10": 8,
+    "W_M11": 1.0,
+    "L_M11": 1.0,
+    "M_M11": 29,
+    "W_M17": 1.0,
+    "L_M17": 1.0,
+    "M_M17": 4,
+    "W_M21": 1.0,
+    "L_M21": 1.0,
+    "M_M21": 4,
+    "W_M23": 1.0,
+    "L_M23": 1.0,
+    "M_M23": 20,
+    "I_Ib": 1.986115808133036e-05,
+    "M_C0": 6
+  },
+  "metrics": {
+    "gain_db": 108.845,
+    "ugbw_hz": 1338450.0,
+    "phase_margin_deg": 89.1727,
+    "power_mw": 0.4903970309553,
+    "offset_v": -0.001232081120361
+  },
+  "optimization_source": "fresh_numerical_optimizer",
+  "constraint_checks": {
+    "gain_db": true,
+    "ugbw_hz": true,
+    "phase_margin_deg": true,
+    "offset_v": true,
+    "power_mw": true
+  },
+  "nominal_constraint_checks": {
+    "gain_db": true,
+    "ugbw_hz": true,
+    "phase_margin_deg": true,
+    "offset_v": true,
+    "power_mw": true
+  },
+  "constraint_status": {
+    "gain_db": "PASS",
+    "ugbw_hz": "PASS",
+    "phase_margin_deg": "PASS",
+    "offset_v": "PASS",
+    "power_mw": "PASS"
+  },
+  "result_state": "VERIFIED_FEASIBLE",
+  "reliability": {
+    "version": "evidence_checks_v1",
+    "category": "A",
+    "measurement_valid": true,
+    "reasons": [
+      "valid_measurements_with_spec_checked"
+    ],
+    "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+    "evidence": {
+      "op_supply_v": 1.8,
+      "op_output_v": 0.4487679188796392,
+      "unity_crossing_count": 1,
+      "phase_wrap_jumps": 1,
+      "metric_checks": {
+        "gain_matches_ac": true,
+        "bandwidth_matches_ac": true,
+        "phase_matches_ac": true,
+        "power_matches_op": true,
+        "offset_matches_op": true
+      },
+      "curve_crossing_hz": 1338448.2231605744,
+      "unwrapped_phase_at_crossing_deg": 89.1726636245033
+    },
+    "constraint_checks": {
+      "gain_db": true,
+      "ugbw_hz": true,
+      "phase_margin_deg": true,
+      "offset_v": true,
+      "power_mw": true
+    }
+  },
+  "intent_sha256": "c6d7872812970627066220f7eeaa371d7b9bddcd6abc850a0cb6a5840df59ea8",
+  "pvt_verifications": [
+    {
+      "verification_id": "1c213662fb20_9d822ed3",
+      "conditions": {
+        "process": "tt",
+        "voltage": 1.8,
+        "temperature_c": 27.0
+      },
+      "metrics": {
+        "gain_db": 108.845,
+        "ugbw_hz": 1338450.0,
+        "phase_margin_deg": 89.1727,
+        "power_mw": 0.4903970309553,
+        "offset_v": -0.001232081120361
+      },
+      "result_state": "VERIFIED_FEASIBLE"
+    }
+  ],
+  "verification_id": "1c213662fb20_9d822ed3",
+  "real_calls_this_workflow": 10,
+  "measurement_protocol": "single_condition_v3_400ppd",
+  "ac_points_per_decade": 400,
+  "requested_specification": {
+    "id": "interactive_request",
+    "circuit": "amp_smc",
+    "domain": "configs/smc_mvp_space.yaml",
+    "conditions": {
+      "process": "tt",
+      "voltage": 1.8,
+      "temperature_c": 27.0
+    },
+    "constraints": {
+      "gain_db": {
+        "min": 90.0
+      },
+      "ugbw_hz": {
+        "min": 1200000.0
+      },
+      "phase_margin_deg": {
+        "min": 65.0,
+        "max": 120
+      },
+      "offset_v": {
+        "min": -0.01,
+        "max": 0.01
+      },
+      "power_mw": {
+        "max": 0.5
+      }
+    },
+    "objective": {
+      "metric": "power_mw",
+      "direction": "min"
+    },
+    "required_status": "ok"
+  },
+  "verified_utc": "2026-12-02T08:55:10.588600+00:00",
+  "citations": [
+    "docs/circuit_basics.md:1"
+  ],
+  "pvt_scope": "All 1 predeclared conditions checked; finite corner verification only, no yield claim",
+  "knowledge_corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+  "upstream_sha": "10093e3496ef2c7d06494d91d131b0cc5de6c25b",
+  "pdk_hash": "4798daa6b838e57decf61563ccb5c384bb2cca447a14ee6bb3b4e382dceb50ae",
+  "pdk_content_hash": "e352312b4b242637ae810b738c0b6c7810d66701965524fb79efde6ea906f08d",
+  "circuit_content_hash": "0823df133a7dc388b3e477764817f63de682712527a66cd3087e53cf3619ca47"
+}

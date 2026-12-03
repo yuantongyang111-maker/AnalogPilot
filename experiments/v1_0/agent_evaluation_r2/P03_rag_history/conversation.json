@@ -1,0 +1,29 @@
+[
+  {
+    "role": "system",
+    "content": "Use only the provided tools for this read-only request. Never run SPICE or invent a verification. For parameter validation preserve EVERY original supplied name, value and sign. Never clip, round or discard an illegal field. For history use retrieve_historical_designs; failures requests require failures_only=true. If history is disabled in this mode state that limitation. A history candidate is not a fresh verified design. The frozen current specification is {\"circuit\": \"amp_smc\", \"gain_db_min\": 80.0, \"ugbw_hz_min\": 1000000.0, \"phase_margin_min\": 60, \"offset_abs_max_v\": 0.01, \"process\": \"tt\", \"voltage\": 1.8, \"temperature_c\": 27.0, \"budget\": 16, \"seed\": 42, \"power_mw_max\": null, \"objective\": \"min_power\", \"max_real_calls\": 1, \"optimization_method\": \"bo\", \"pvt_conditions\": []}"
+  },
+  {
+    "role": "user",
+    "content": "检查SMC的W_M8=1000是否合法，不夹紧到边界，不做仿真。\nOriginal user-supplied parameter fields: {\"W_M8\": 1000}\nRetrieved context: [{\"id\": \"b7c2bbc9b115b026\", \"source\": \"knowledge/eda_reference_v1.md\", \"line\": 1, \"text\": \"# AnalogPilot专业知识：原理与可核查边界\\n\\n这是项目原创摘要，依据官方资料和本项目原始记录；不是官方全文、foundry签核保证或模型回答评价标签。\\n\\n## 工作点与AC\\n\\nngspice的AC分析在直流工作点附近线性化非线性器件。仿真返回码0并不保证每个性能提取都有效。没有单位增益交越时，UGBW与该处相位无法按本测试台定义可靠提取；应记录C类歧义、保留日志和波形，不能填0后放行。多次0dB交越也按C处理，不能仅凭第一次交越宣布稳定或不稳定。完整反馈稳定性还需要适当的环路/瞬态分析。\\n\\n来源：https://ngspice.sourceforge.io/docs.html 及 https://ngspice.sourceforge.io/docs/ngspice-manual.pdf 的AC分析章节；项目simulator/reliability.py与evidence/failed_no_unity_crossing。\\n\\n## 指标与单位\\n\\n本SMC测试台功耗按供电电流方向计算：power_mw = -VDD * i(vvdddc) * 1000。电压单位V、电流A，乘1000转换成mW。需要检查供电电流符号和OP供电，不把多个测试副本的总电流当单只放大器功耗。offset_v是输出相对VDD/4的测试台偏差，不能直接称通用输入失调电压。phase_margin_deg沿用上游注入传递相位约定，不能等同于完整稳定性签核。\\n\\n来源：本项目src/analogpilot/simulator/ngspice.py、reliability.py和上游SMC测试台。公式是本测试台定义，不能不加检查地套用其他拓扑。\\n\\n## GP适用范围与失败风险\\n\\n当前生产GP只允许SMC五维W_M8、M_M11、M_M23、I_Ib、M_C0，其余参数固定，TT/1.8V/27°C。SS工艺角、1.62V或85°C属于该代理模型范围外，需要真实SPICE；不能将名义点预测作为其他工\", \"corpus_sha256\": \"5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986\", \"score\": 0.03278688524590164, \"citation\": \"knowledge/eda_reference_v1.md:1\"}, {\"id\": \"d7eb6304269450bb\", \"source\": \"knowledge/eda_reference_v1.md\", \"line\": 15, \"text\": \"本测试台定义，不能不加检查地套用其他拓扑。\\n\\n## GP适用范围与失败风险\\n\\n当前生产GP只允许SMC五维W_M8、M_M11、M_M23、I_Ib、M_C0，其余参数固定，TT/1.8V/27°C。SS工艺角、1.62V或85°C属于该代理模型范围外，需要真实SPICE；不能将名义点预测作为其他工况的真实性能。GP标准差和预测区间用于表达模型不确定性，不能替代测量有效性分类或最终真实验证。\\n\\n来源：configs/smc_mvp_space.yaml、agent/tools.py；GP方法资料：https://scikit-learn.org/1.7/modules/gaussian_process.html 。生产默认、研究候选与模型升级结果分别记录，不凭检索文本选择部署。\\n\\n## PVT与统计良率\\n\\nPVT分别是工艺、电压和温度。SKY130提供TT、SS、FF、SF、FS等器件模型角，实际名称及器件适用性须检查所用模型。项目允许1.62–1.95V、-40–125°C是已审计测试范围，不是完整foundry保证。有限6/6或8/8代表工况通过只能证明这些条件的检查通过，不能称100%统计良率，也不等于完整工况集合签核。\\n\\n来源：https://skywater-pdk.readthedocs.io/en/main/rules/device-details.html ，项目Conditions.validate和冻结PVT配置。工艺模型源Git SHA未由上游提供，当前用固定上游SHA与内容哈希追踪。\\n\\n## 真实证据与状态\\n\\nA是测量可信且满足当前规格，B是测量可信但性能不满足规格，C是测量缺失/歧义，D是进程失败/不收敛/超时，E是检查到异常工作状态。B不能当作仿真失败分类标签。已有E检查不覆盖全部MOS工作区失效，不能夸大识别能力。缺include的真实故障注入属于D；无交越属于C；有唯一可信交越但增益不足属于B。\\n\\n来源：docs/simulation_re\", \"corpus_sha256\": \"5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986\", \"score\": 0.03200204813108039, \"citation\": \"knowledge/eda_reference_v1.md:15\"}, {\"id\": \"f1b39a2487c7cfb6\", \"source\": \"docs/algorithm_design.md\", \"line\": 1, \"text\": \"# 约束优化与状态记忆：问题、实现和贡献边界\\n\\n当前400ppd版本已完成cold/warm五种子比较，见optimization_report。下面seed0与最初40ppd比较用于说明方案选择历史，不能引用撤回设计为当前最优。算法核带宽/指数未因网格修正调优。\\n\\n## 冻结问题\\n\\n在 configs/smc_mvp_space.yaml 声明的 5 维量化域内，最小化单工况真实 power_mw。\\n约束由 spec_v1.yaml 冻结：gain>=80 dB、UGBW>=1 MHz、PM 60..120°、测试台偏差绝对值<=10 mV，且测量状态为 ok、只有一次 0 dB 交越。TT/1.8 V/27°C。\\n这不是完整 23 维或跨拓扑优化。所有最终可行输出必须另跑一次无缓存 SPICE。\\n\\n## 已有研究与上游\\n\\n标准约束 EI 是已有方法：[Gardner et al., ICML 2014](https://proceedings.mlr.press/v32/gardner14.html) 使用目标和约束模型处理昂贵约束优化。这里以独立 GP 的数值约束概率乘 EI，并用 log 分数排序离散 Sobol 候选；没有宣称它是个人创新。\\n\\n[Gelbart et al., 2014](https://arxiv.org/abs/1403.5607) 已研究未知约束；[BoTorch 官方二值约束示例](https://botorch.org/docs/notebooks_community/clf_constrained_bo) 也有二值可接受性建模。把仿真成功概率乘到采集分数本身不具备原创理论新颖性。\\n上游有 PVT VAE、不确定性选择验证和已验证档案，后续不能把这些重新命名为新算法。\\n本项目的独立工作是建立**多交越/测量失败状态**与数值性能模型之间的明确边界，并实现低依赖的状态记忆，评价其在这一实际电路任务上的收益或失败。\\n\\n## 从真实失败选择主\", \"corpus_sha256\": \"5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986\", \"score\": 0.031009615384615385, \"citation\": \"docs/algorithm_design.md:1\"}]"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "local_98_0",
+        "type": "function",
+        "function": {
+          "name": "validate_design",
+          "arguments": "{\"circuit\": \"amp_smc\", \"params\": {\"W_M8\": 1000}}"
+        }
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "local_98_0",
+    "content": "{\"status\": \"error\", \"error_type\": \"ValueError\", \"error\": \"W_M8=1000.0 outside [0.5, 10.0]\"}"
+  }
+]

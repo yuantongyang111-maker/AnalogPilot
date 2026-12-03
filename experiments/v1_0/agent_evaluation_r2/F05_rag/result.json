@@ -1,0 +1,30 @@
+{
+  "status": "model_format_error",
+  "raw_message": {
+    "role": "assistant",
+    "content": "根据提供的信息，这是仿真失败（D）而不是可信测量但性能未达标（B）。具体来说：\n\n- 测量是可信的（status: \"ok\"），但性能未能满足规格要求（gain_db: 129.221 < 80.0）。\n- 慢工艺角（slow corner）下的仿真结果显示增益（gain_db）低于规格要求的最小值80 dB，这符合D类失败的定义：“遇歧义不要改输出数值，应保留波形、检查测量约定并新建有界实验。” \n\n综上所述，这是D类失败，即“进程失败/不收敛/超时”。"
+  },
+  "usage": [
+    {
+      "prompt_tokens": 3660,
+      "completion_tokens": 144,
+      "total_tokens": 3804,
+      "inference_s": 3.7061791999999514,
+      "raw_output": "根据提供的信息，这是仿真失败（D）而不是可信测量但性能未达标（B）。具体来说：\n\n- 测量是可信的（status: \"ok\"），但性能未能满足规格要求（gain_db: 129.221 < 80.0）。\n- 慢工艺角（slow corner）下的仿真结果显示增益（gain_db）低于规格要求的最小值80 dB，这符合D类失败的定义：“遇歧义不要改输出数值，应保留波形、检查测量约定并新建有界实验。” \n\n综上所述，这是D类失败，即“进程失败/不收敛/超时”。",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "real_llm_used": true,
+  "reported_as_verified_performance": false,
+  "claims": [],
+  "tool_attempts": 1,
+  "tool_errors": 1,
+  "mode": "rag",
+  "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+  "wall_s": 3.7094813999719918,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\F05_rag",
+  "scope": "Knowledge/diagnosis only; never a release report. Quote membership is not semantic citation accuracy."
+}

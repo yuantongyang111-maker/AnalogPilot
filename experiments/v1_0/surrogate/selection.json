@@ -1,0 +1,123 @@
+{
+  "selected_train_n": 256,
+  "selected_kind": "gp",
+  "selected_seed": 0,
+  "selection_frozen_before_test": true,
+  "selection_utc": "2026-12-02T08:06:13.516874+00:00",
+  "gp_validation_aggregates": {
+    "35": {
+      "mean_nrmse": 0.08947846082610304,
+      "rmse": {
+        "gain_db": 0.6397748607488886,
+        "ugbw_hz": 90483.55327686653,
+        "phase_margin_deg": 0.1606004182385014,
+        "power_mw": 0.004389796076100157,
+        "offset_v": 0.0002632505177764412
+      }
+    },
+    "64": {
+      "mean_nrmse": 0.05974247844354452,
+      "rmse": {
+        "gain_db": 0.5277548050137486,
+        "ugbw_hz": 44866.36632781845,
+        "phase_margin_deg": 0.14178197417076735,
+        "power_mw": 0.003006757925305425,
+        "offset_v": 5.530172886118837e-05
+      },
+      "relative_improvement": 0.332325591075476,
+      "constraint_gate": true
+    },
+    "128": {
+      "mean_nrmse": 0.02681275099868139,
+      "rmse": {
+        "gain_db": 0.3325038957402615,
+        "ugbw_hz": 44060.61167745533,
+        "phase_margin_deg": 0.03274844178235715,
+        "power_mw": 0.0008628283876492681,
+        "offset_v": 8.519997720179494e-05
+      },
+      "relative_improvement": 0.7003440744159575,
+      "constraint_gate": true
+    },
+    "256": {
+      "mean_nrmse": 0.01764710235634357,
+      "rmse": {
+        "gain_db": 0.12752750315516864,
+        "ugbw_hz": 32170.917907715106,
+        "phase_margin_deg": 0.02493148783979291,
+        "power_mw": 0.0005603328203471799,
+        "offset_v": 5.509308835263149e-05
+      },
+      "relative_improvement": 0.8027782083708409,
+      "constraint_gate": true
+    }
+  },
+  "validation_gate_passed": true,
+  "test_can_only_veto_not_reselect": true,
+  "mean_artifact_sha256": "86b07450205a4179905a3033df66f8e55a7c9fbe75bf0c947c56a13f0dda21f0",
+  "all_validation_reports_sha256": {
+    "experiments/v1_0/surrogate/gp_n128_seed0/validation.json": "66f2a28c966378afbb4d8c8be1fe0cfd23421e6deb3f3729260785821b893519",
+    "experiments/v1_0/surrogate/gp_n128_seed1/validation.json": "58ec6e8f1011e98f7a3b780aba802d5216c3c09ab347237deb71c8acdbc622d7",
+    "experiments/v1_0/surrogate/gp_n128_seed2/validation.json": "ee4d5b1995f6a3e4e1225a5031a8f39a97ee90395d8366c645a7d06314864ee9",
+    "experiments/v1_0/surrogate/gp_n128_seed3/validation.json": "a36b7aecd12b61568867f85c1433831cc49a5a2bb074b602f66850de9659ca2a",
+    "experiments/v1_0/surrogate/gp_n128_seed4/validation.json": "bcbbdb7a840543744e7a5e12248a42fe9c4aca8682ac1cc4156ab6857f3d3dd1",
+    "experiments/v1_0/surrogate/gp_n256_seed0/validation.json": "ed0582bc884c60f394e3ec367c664a3f0ef26b6cdc3f63f3634d84f2a2a63c0a",
+    "experiments/v1_0/surrogate/gp_n256_seed1/validation.json": "e6ca5c72cab9d5cf40f906a3e7b8bad18b72bf54907c1bfeb71409dae2b4a271",
+    "experiments/v1_0/surrogate/gp_n256_seed2/validation.json": "6737ac6828a8bd59bf602c97cbaf80d34652ef4df67ba969152ec194ce9d51a6",
+    "experiments/v1_0/surrogate/gp_n256_seed3/validation.json": "af271f0bb37eb3677da7f553b662f0b7b52ca451a8db12306b69c0980e981f8a",
+    "experiments/v1_0/surrogate/gp_n256_seed4/validation.json": "016189a401b12286f28269ada6ef7b97a7b66671a78d2fbf7b2d6fc1d1035bb5",
+    "experiments/v1_0/surrogate/gp_n35_seed0/validation.json": "1f634ab52e68abe87fac306cf48cef7a94dfd5c84019c4ceb26d4417b3471525",
+    "experiments/v1_0/surrogate/gp_n35_seed1/validation.json": "afe7a1c2c4b79918cd47226253d59e4ccff7f8614c771845136f99f7e19bf1a1",
+    "experiments/v1_0/surrogate/gp_n35_seed2/validation.json": "bf0a3af14afe0d8596ce164e577f0030b5061e7603438a76ef2fe79b6b96f54b",
+    "experiments/v1_0/surrogate/gp_n35_seed3/validation.json": "22f2dfd5d5f3b27d2c1c834e22c53976d113f9588430f9accf43caed22b9bda7",
+    "experiments/v1_0/surrogate/gp_n35_seed4/validation.json": "3b5fd275f9114e5ae9adcce1e51c6bcc9b19626de4c14bbb305acf3697208b8a",
+    "experiments/v1_0/surrogate/gp_n64_seed0/validation.json": "cc7f43be76bfd3263c00f8cd096b88fe225aa3c8099cbd7e90cd02c4f104d2d8",
+    "experiments/v1_0/surrogate/gp_n64_seed1/validation.json": "f4eb9ccaa976330c8b7137bec324efd97641b297b15bc6aecc8b2d5ecdbdf712",
+    "experiments/v1_0/surrogate/gp_n64_seed2/validation.json": "18d32b16d58bd3ccc018c65c847542681a008c7e922c14942ec8cf5f7aef8160",
+    "experiments/v1_0/surrogate/gp_n64_seed3/validation.json": "66a92a715d1c0ea0aa676c596e989f56a0ab5b21896c7f90f86b7c48e50e3a96",
+    "experiments/v1_0/surrogate/gp_n64_seed4/validation.json": "b824d23235fad92f858ec11164c86c520a3fc8e956da6bf550efac02cd3ed902",
+    "experiments/v1_0/surrogate/mlp_n128_seed0/validation.json": "8aabb6a9ce5f3c73ea2c1a61732bc5468c31026e9b3b23d4a3d6847dcb5f93aa",
+    "experiments/v1_0/surrogate/mlp_n128_seed1/validation.json": "a5fe69a2b7cfd15313e9e68c39ff5885b281ee6e54019c0094e92f2cdff05f67",
+    "experiments/v1_0/surrogate/mlp_n128_seed2/validation.json": "38a823cb1a32cae2a4303f80a7f54fbc154e839dfecd61e76150946510f54ba9",
+    "experiments/v1_0/surrogate/mlp_n128_seed3/validation.json": "646441a10fdc46851d54152623db7dcd1fd3d92639197d026c428b9ed46eacc2",
+    "experiments/v1_0/surrogate/mlp_n128_seed4/validation.json": "64ab069b6d9f79b6d70a92352317a8ba1e65b9cec34a4037751bae121fa1ed44",
+    "experiments/v1_0/surrogate/mlp_n256_seed0/validation.json": "60d8780922f42fccd11d80e38507236f6256eaab0fbc73a5a4b171e39ed6770d",
+    "experiments/v1_0/surrogate/mlp_n256_seed1/validation.json": "524694da022045fc50652a9ac6e7bffb80506ee17d4106d7340358c3b302bcfa",
+    "experiments/v1_0/surrogate/mlp_n256_seed2/validation.json": "7e2e85c263c82cc1806af5b492b393a8490a89eb1da2eae34f0270422cca6295",
+    "experiments/v1_0/surrogate/mlp_n256_seed3/validation.json": "78401f5ce73cc5b80d93bf103833571db6ed6272c5d2c3212524f99c30e7fbdf",
+    "experiments/v1_0/surrogate/mlp_n256_seed4/validation.json": "850b1b07a12170b126d20db54ff483e06c546b93bf573787597dc1dd758b6a8d",
+    "experiments/v1_0/surrogate/mlp_n35_seed0/validation.json": "65a542e111ed4f5635418ce8329c008a78c25c4f8df18d4d0b47ca723b84f287",
+    "experiments/v1_0/surrogate/mlp_n35_seed1/validation.json": "f912a3870799dc6e739b50a120a5c363522244a903205e3888477ff65e256f3a",
+    "experiments/v1_0/surrogate/mlp_n35_seed2/validation.json": "7252f6e4414a7902a1ad0b178aeaf3dae164d1dfc401ddab92e57014385523c2",
+    "experiments/v1_0/surrogate/mlp_n35_seed3/validation.json": "e34ce4a99e2c8ccca4576b3bbdbc556a69f654f22a0e400737e86fdf9aee1196",
+    "experiments/v1_0/surrogate/mlp_n35_seed4/validation.json": "4a6c3b0ab40eec247dcc1d6b47a8c3df5feefd8441bc16d0022a649fc6724eda",
+    "experiments/v1_0/surrogate/mlp_n64_seed0/validation.json": "7085d5f95293e61fee09d500fef434aeb902b19bf86165e4a83170d3e69b38bc",
+    "experiments/v1_0/surrogate/mlp_n64_seed1/validation.json": "0d14ceca498aa7bd096638956924b331683eb142874685bc3ecbd47a192f2f41",
+    "experiments/v1_0/surrogate/mlp_n64_seed2/validation.json": "6e8c5d8f49530cbdea308b2b700d03ac0492fbbb3eb2d9a892968df5591b465a",
+    "experiments/v1_0/surrogate/mlp_n64_seed3/validation.json": "636d57a83f11475c96cefa468e4c0571024b70bd04a46288dbf2b0f494fda95f",
+    "experiments/v1_0/surrogate/mlp_n64_seed4/validation.json": "6f9d3d6fa4bbfb8222d6b295875957d683e001bf79becb581205aa39a87e9cbf",
+    "experiments/v1_0/surrogate/xgboost_n128_seed0/validation.json": "3ed894cf9278ad2b3dbbfd4e7d7d75dd020be7151c7719609268dcf3af368cf7",
+    "experiments/v1_0/surrogate/xgboost_n128_seed1/validation.json": "524f4664700748b23e4b3a277bb3e7ca0b7ec7f08b9be43199080192ebeb25e2",
+    "experiments/v1_0/surrogate/xgboost_n128_seed2/validation.json": "044defe1fef259def8e02ce11dfed5a610758812b446e96bf2df9f2ba8eeb33d",
+    "experiments/v1_0/surrogate/xgboost_n128_seed3/validation.json": "46a7fa21f96e7fde77e0bad6e3c6ee902fe41c60ba3e60be6d153682a9aa71f9",
+    "experiments/v1_0/surrogate/xgboost_n128_seed4/validation.json": "f69befcfe749be82cdddbc2c2f8ffd7c8c2a10cb4c26ed38e4f910933a433d0c",
+    "experiments/v1_0/surrogate/xgboost_n256_seed0/validation.json": "80c35bfd8e7eadbb87bf54312176f376ecd42ff2a773063eb04251453b4737ce",
+    "experiments/v1_0/surrogate/xgboost_n256_seed1/validation.json": "cd9c265a4068cf902836fe4732ca0bf853fb014a5d412fe47d0ca30f8251b3d8",
+    "experiments/v1_0/surrogate/xgboost_n256_seed2/validation.json": "bd1f3542d6a381c1bbc8255f80fbdf4102ef4c3e2f63fd5e043c25cd1a66e3a5",
+    "experiments/v1_0/surrogate/xgboost_n256_seed3/validation.json": "59a7d732bc651f4fc0040f44bea0c66de196adc13ca4c916474d892839b10e3c",
+    "experiments/v1_0/surrogate/xgboost_n256_seed4/validation.json": "d1f472601a66b1dfd5d2b4b502942a8f5c03ff1967f246d78e8105e74a24446d",
+    "experiments/v1_0/surrogate/xgboost_n35_seed0/validation.json": "5ed93c583b0eb38995f997200ec8b649808cc195bf6d01cbe1ddc269c55c48e1",
+    "experiments/v1_0/surrogate/xgboost_n35_seed1/validation.json": "88c1e040553e8677ff9ed1087bcd3d6b5ac215286631e968a13f6467c5c56095",
+    "experiments/v1_0/surrogate/xgboost_n35_seed2/validation.json": "0a0ed75566aa666bbebf573d8026dfa902b7a292b2cb8bb65ed5d7a78e90361b",
+    "experiments/v1_0/surrogate/xgboost_n35_seed3/validation.json": "cddd5d25938430e397e580bc9ad0a939fafb689596f136796473c848d12b5ee7",
+    "experiments/v1_0/surrogate/xgboost_n35_seed4/validation.json": "f1c07610bb2bbee3b2c17867074eb626de19888c30b3b30b9e0d35ca3d350fe1",
+    "experiments/v1_0/surrogate/xgboost_n64_seed0/validation.json": "56598b2278033da2b245792228bfac80d44d4b656a68af6d94fc22836960326e",
+    "experiments/v1_0/surrogate/xgboost_n64_seed1/validation.json": "bc770d147d2eec400c0af032f77f13c5839bec02e68ec7e1d6960e1b31721cdb",
+    "experiments/v1_0/surrogate/xgboost_n64_seed2/validation.json": "492dd7e982e27477d1aab612d78f9f3c362f56e322fb95abd55e896bb3525b8e",
+    "experiments/v1_0/surrogate/xgboost_n64_seed3/validation.json": "cd8de568f59e38c787921f8a5581452a1edaa481e2eb40eb19c59e87613d3866",
+    "experiments/v1_0/surrogate/xgboost_n64_seed4/validation.json": "e985a436967555ec029329b26173ffea68abef0392ebd6109f9840d0a188cecb"
+  },
+  "new_fit_count": 45,
+  "new_fit_sum_s": 40.433059699915034,
+  "all_60_candidates_frozen_for_final_reporting": true
+}

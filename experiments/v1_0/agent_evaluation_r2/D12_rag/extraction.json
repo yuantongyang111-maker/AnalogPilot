@@ -1,0 +1,66 @@
+{
+  "request": "寻找增益至少105 dB、带宽至少1.7 MHz、相位裕度至少70度、功耗不超过0.45 mW的SMC，最多10次真实SPICE。",
+  "message": {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "local_28_0",
+        "type": "function",
+        "function": {
+          "name": "submit_spec",
+          "arguments": "{\"is_supported\": true, \"circuit\": \"amp_smc\", \"gain_db_min\": 105, \"ugbw_hz_min\": 1700000, \"phase_margin_min\": 70, \"power_mw_max\": 0.45, \"max_real_calls\": 10}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 1116,
+    "completion_tokens": 84,
+    "total_tokens": 1200,
+    "inference_s": 1.9862167,
+    "raw_output": "<tool_call>\n{\"name\": \"submit_spec\", \"arguments\": {\"is_supported\": true, \"circuit\": \"amp_smc\", \"gain_db_min\": 105, \"ugbw_hz_min\": 1700000, \"phase_margin_min\": 70, \"power_mw_max\": 0.45, \"max_real_calls\": 10}}\n</tool_call>",
+    "gpu_peak_allocated_bytes": 8136441344,
+    "generation_token_limit": 512,
+    "input_token_limit": 12000,
+    "tool_parse_error": null
+  },
+  "status": "parsed",
+  "fields": {
+    "is_supported": true,
+    "circuit": "amp_smc",
+    "gain_db_min": 105.0,
+    "ugbw_hz_min": 1700000.0,
+    "phase_margin_min": 70.0,
+    "power_mw_max": 0.45,
+    "max_real_calls": 10,
+    "needs_clarification": false
+  },
+  "intent": {
+    "circuit": "amp_smc",
+    "gain_db_min": 105.0,
+    "ugbw_hz_min": 1700000.0,
+    "phase_margin_min": 70.0,
+    "offset_abs_max_v": 0.01,
+    "process": "tt",
+    "voltage": 1.8,
+    "temperature_c": 27,
+    "budget": 8,
+    "seed": 921,
+    "power_mw_max": 0.45,
+    "objective": "min_power",
+    "max_real_calls": 10,
+    "optimization_method": "bo",
+    "pvt_conditions": []
+  },
+  "semantic_guard": "LLM values independently checked; no repaired field or substituted parser",
+  "defaulted_fields": [
+    "offset_abs_max_v",
+    "process",
+    "voltage",
+    "temperature_c",
+    "objective",
+    "optimization_method",
+    "pvt_conditions"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "status": "model_format_error",
+  "raw_message": {
+    "role": "assistant",
+    "content": "不能仅凭超时记录称电路性能不达标。需要具体分析超时原因和影响。\n\n重试成本可以这样记录：\n1. 记录每次重试的时间消耗。\n2. 计算额外的能源消耗。\n3. 统计因重试导致的生产延迟。\n4. 评估对最终产品性能的影响。\n\n以上信息需结合实际测试数据进行详细记录和分析。当前提供的证据不足以判断电路是否达标或计算重试成本。"
+  },
+  "usage": [
+    {
+      "prompt_tokens": 1020,
+      "completion_tokens": 100,
+      "total_tokens": 1120,
+      "inference_s": 2.3786099999999806,
+      "raw_output": "不能仅凭超时记录称电路性能不达标。需要具体分析超时原因和影响。\n\n重试成本可以这样记录：\n1. 记录每次重试的时间消耗。\n2. 计算额外的能源消耗。\n3. 统计因重试导致的生产延迟。\n4. 评估对最终产品性能的影响。\n\n以上信息需结合实际测试数据进行详细记录和分析。当前提供的证据不足以判断电路是否达标或计算重试成本。",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "real_llm_used": true,
+  "reported_as_verified_performance": false,
+  "claims": [],
+  "tool_attempts": 1,
+  "tool_errors": 1,
+  "mode": "plain",
+  "corpus_sha256": null,
+  "wall_s": 2.380379000096582,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\F02_plain",
+  "scope": "Knowledge/diagnosis only; never a release report. Quote membership is not semantic citation accuracy."
+}

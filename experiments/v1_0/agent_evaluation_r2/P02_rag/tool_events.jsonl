@@ -1,0 +1,1 @@
+{"tool": "validate_design", "arguments": {"circuit": "amp_smc", "params": {"M_C0": 2.5}}, "result": {"status": "error", "error_type": "ValueError", "error": "M_C0 must be an integer"}, "elapsed_s": 0.42396859999280423, "time_utc": "2026-12-02T09:03:57.873289+00:00"}

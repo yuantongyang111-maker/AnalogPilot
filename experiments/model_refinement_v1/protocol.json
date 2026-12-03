@@ -1,0 +1,136 @@
+{
+  "created_utc": "2026-12-01T08:29:45.578437+00:00",
+  "source_git_sha": "2507ac5f9d1e257c8864b3abff5688148aa77471",
+  "config": {
+    "id": "surrogate_refinement_v1",
+    "base_dataset": "datasets/pilot64_mvp_v3",
+    "domain": "configs/smc_mvp_space.yaml",
+    "conditions": {
+      "process": "tt",
+      "voltage": 1.8,
+      "temperature_c": 27
+    },
+    "protocol": "single_condition_v3_400ppd",
+    "candidate_models": [
+      "baseline_gp",
+      "linear_matern_gp",
+      "history_gp"
+    ],
+    "seeds": [
+      600,
+      601,
+      602,
+      603,
+      604
+    ],
+    "primary_seed": 600,
+    "historical_extra_cap": 128,
+    "history_sources": [
+      "experiments/optimization/cold_v3"
+    ],
+    "history_selection": "deterministic_maximin_input_distance_no_metric_ranking",
+    "old_test_policy": "exclude_old_test_and_validation_from_training_no_old_test_predictions",
+    "selection": {
+      "metric": "mean_over_seeds_validation_mean_nrmse",
+      "minimum_relative_improvement": 0.05,
+      "max_constraint_rmse_ratio": 1.1,
+      "constraint_targets": [
+        "gain_db",
+        "ugbw_hz",
+        "phase_margin_deg",
+        "offset_v"
+      ],
+      "tie_break": "lower_metric_then_frozen_candidate_order",
+      "representative_model": "primary_seed_never_best_seed"
+    },
+    "new_data": {
+      "calibration_attempts": 32,
+      "blind_attempts": 32,
+      "iid_seeds": {
+        "calibration": 550100,
+        "blind": 550101
+      },
+      "workers": 4,
+      "reject_preexisting_full_parameter_signatures": true,
+      "maximum_real_calls": 64,
+      "minimum_calibration_ok": 19,
+      "minimum_blind_ok": 20,
+      "no_topups": true,
+      "max_wall_seconds_per_role": 180,
+      "wall_limit_scope": "checked_before_each_batch_of_four_running_calls_may_finish"
+    },
+    "calibration": {
+      "alpha": 0.05,
+      "score": "max_five_standardized_absolute_residuals_over_gp_std",
+      "std_floor": 1e-06,
+      "finite_sample_rank": "ceil((m+1)*(1-alpha))",
+      "insufficient_sample_policy": "infinite_interval_never_clip_rank",
+      "scope": "joint_five_targets_on_iid_ok_subgroup_not_adaptive_optimizer_distribution"
+    },
+    "promotion": {
+      "validation_candidate_must_pass": true,
+      "max_blind_mean_nrmse_ratio": 0.95,
+      "max_blind_constraint_rmse_ratio": 1.1,
+      "min_blind_joint_coverage": 0.9,
+      "max_mean_normalized_interval_width": 10.0,
+      "no_more_point_false_passes_than_baseline": true,
+      "max_point_false_passes": 0,
+      "full_population_numeric_false_passes_no_more_than_baseline": true,
+      "test_selection": "single_audit_can_veto_preselected_candidate_never_choose_another",
+      "production_policy": "opt_in_only_this_round_existing_default_unchanged"
+    },
+    "max_fit_calls": 15,
+    "max_fit_wall_seconds": 300,
+    "no_paid_api_or_gpu_training": true
+  },
+  "config_sha256": "37a71d9cd3da9880a9009640e12dacccbd20b1b17e47eed99e4d0e3167468adc",
+  "input_sha256": {
+    "src/analogpilot/surrogate/models.py": "e37efe14bf4479446cc004e72bd984bf9ab9bda18110290a29b628d42b2a6e8c",
+    "src/analogpilot/surrogate/experimental.py": "2c136681511c3c0a5efd1f83c5935178afb5ec7d2e857c4cf8ba9eeb466f4231",
+    "src/analogpilot/surrogate/calibration.py": "f9bc93a3fc6289e4a66250c4c8ace11b1d6d69036e7361ac852b8267141c520e",
+    "scripts/refine_surrogate.py": "4755cf6fb8d3c1fd113081e96070370e21d05041b349c242ea486ebb4e3074f8",
+    "src/analogpilot/simulator/ngspice.py": "9d1b5e69bf8c98460dd11f01d1f28961fa6354b18b4a35ef538a8ab448b5827b",
+    "configs/smc_mvp_space.yaml": "c57a63b6f7469f73b8f20aa0a353b5fca63c7d0972e60c58429a56adaca157c5",
+    "datasets/pilot64_mvp_v3/records.jsonl": "5db237fa8b506fe78b90162f4604293f7731fe356bccef4bca1fd2cf9d4d0e51",
+    "datasets/pilot64_mvp_v3/splits.json": "0c366c4712eb7ee96c4176b1c690d2c7db28b5256465aaf6298adb7f8fd50ee6"
+  },
+  "history_sources_sha256": {
+    "experiments/optimization/cold_v3/bo_seed100/records.jsonl": "8c28f27ca4b4bcef2f437b3e6c4b9bd1ef8e3556e2e4f91f2d9b0220f4eff04d",
+    "experiments/optimization/cold_v3/bo_seed101/records.jsonl": "e3c90286377f00dd22ab5e95912f4a081ac1e655a1f45738887955a2e66f0472",
+    "experiments/optimization/cold_v3/bo_seed102/records.jsonl": "7516c4b9d96a1e67ca33d62c60ea0249e9a7447fe01d3487fa8495b3e1db96b6",
+    "experiments/optimization/cold_v3/bo_seed103/records.jsonl": "9ed68cc1ce991b2530af06b179982c9b8e0eb8c3146bf9c4b4f7dfe5c38e4d3b",
+    "experiments/optimization/cold_v3/bo_seed104/records.jsonl": "96cca80ca7da5887c40a024ec407e91cc0006406ca3364aa01c4b12962e9bda0",
+    "experiments/optimization/cold_v3/bo_status_seed100/records.jsonl": "bf6f626853a203a0f8ab6743f762dc99c6e0da76597ed497da244493092d7897",
+    "experiments/optimization/cold_v3/bo_status_seed101/records.jsonl": "a5ba09d18b6eb4d585f9b724d2929672975a64c2ae0583f3faaf3e6190b5c7cb",
+    "experiments/optimization/cold_v3/bo_status_seed102/records.jsonl": "c9c1931da50bdeabdadeb29027ec4a8e4fe965a7934860206cb2be66d6d8bbc2",
+    "experiments/optimization/cold_v3/bo_status_seed103/records.jsonl": "ff0a6ad6dea672144fa21b7f327d785d502c333059a043fab765885440780d42",
+    "experiments/optimization/cold_v3/bo_status_seed104/records.jsonl": "e801b9ecb152ddd59b53acdac688c54016aedf9aff4ca4de169a01f5e9436821",
+    "experiments/optimization/cold_v3/ga_seed100/records.jsonl": "e7c565f2b7f234fd9d20c4c7e6cdcbc63b60007535b9266bc5b7443b348bd0c0",
+    "experiments/optimization/cold_v3/ga_seed101/records.jsonl": "101ee79fdeaa8d86e187da6b1925a91acce2807dadbf65047919f94345fea627",
+    "experiments/optimization/cold_v3/ga_seed102/records.jsonl": "cb298b24e6d4d65743159847c0a5f7bed936baa73c2c1c75b0578e905eb4b092",
+    "experiments/optimization/cold_v3/ga_seed103/records.jsonl": "28d82bc856914e61f33d7c997cd4a8846cf4981be53d6d4ac66960fae2efecf0",
+    "experiments/optimization/cold_v3/ga_seed104/records.jsonl": "5d0741aee414d30a2e49cdaf8d63b596bf0850cbc790e31a8b3c66a43fb5f0e0",
+    "experiments/optimization/cold_v3/random_seed100/records.jsonl": "4e6a284d21c9c752e375d3560f2f87d608a0ddc9742ebfa184c17934ee0cd781",
+    "experiments/optimization/cold_v3/random_seed101/records.jsonl": "54f057299926be2f383b3818eb59d15a09123af25023d4e694ce37a834d183db",
+    "experiments/optimization/cold_v3/random_seed102/records.jsonl": "536cfa0c90c5c38155cc6ca45a63755ca365abf6b2e5eeb33a1d8db2479528fc",
+    "experiments/optimization/cold_v3/random_seed103/records.jsonl": "5537825834dab8bbf02208bf617126701b91e7ff4a2e963922b1fbbf17daa999",
+    "experiments/optimization/cold_v3/random_seed104/records.jsonl": "9de8c0c66082f92c1b2b4349e280cd44d11c30d31abaf8fce3fff3e6890be556",
+    "experiments/optimization/cold_v3/sobol_seed100/records.jsonl": "e8f8103087df307ea9a3424bbd525c9103537bab20bded84672944a640086cda",
+    "experiments/optimization/cold_v3/sobol_seed101/records.jsonl": "f9847103dacbccd3e8cf58e811259dda0f0f1c2d817481d6458f3e8ec68b2104",
+    "experiments/optimization/cold_v3/sobol_seed102/records.jsonl": "13f42e16c5d0f9307f962b40277c986d422f287426f36f9095e83a7122cc55b2",
+    "experiments/optimization/cold_v3/sobol_seed103/records.jsonl": "df42692bea4223ab1e7ddb72b63815d5e82c4d1e2ea66a6232922fd037c0402b",
+    "experiments/optimization/cold_v3/sobol_seed104/records.jsonl": "d4ceda6fae3e401d36774afc2bf3a4ad7646c13321271e4ff43f00e9727de35b"
+  },
+  "candidates_sha256": "7c0ecf87d53c68851ec652bd18fc61cf584ee1984da6f72f140f190f8bee5755",
+  "historical_rows_sha256": "dce28367422386648bf5bcb6c5eaacd68b2f7048d8b63e71c3c5631c80274e60",
+  "historical_extra_n": 128,
+  "historical_eligible_n": 272,
+  "previous_design_signatures_excluded": 714,
+  "historical_search_calls": 600,
+  "historical_final_verification_calls": 25,
+  "history_acquisition_calls": 625,
+  "base_pilot_acquisition_calls": 64,
+  "history_cost_scope": "625 cold calls +64 shared pilot; earlier iterations additionally retained in project ledger; historical rows are not free or a kernel-only improvement",
+  "old_test_policy": "No old test predictions or selection; IDs read only for exclusion",
+  "seed_scope": "Five optimizer initializations, same training/validation/calibration/blind sets; not independent test cohorts"
+}

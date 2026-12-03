@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-01T00:21:08.7057155+08:00",
+  "removed": [
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\active_learning\\__pycache__",
+      "bytes": 1836.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\optimization\\__pycache__",
+      "bytes": 22241.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\verification\\__pycache__",
+      "bytes": 3812.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\reporting\\__pycache__",
+      "bytes": 2173.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\simulator\\__pycache__",
+      "bytes": 22857.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\surrogate\\__pycache__",
+      "bytes": 14035.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\circuits\\__pycache__",
+      "bytes": 12185.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\datasets\\__pycache__",
+      "bytes": 3067.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\agent\\__pycache__",
+      "bytes": 32804.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\rag\\__pycache__",
+      "bytes": 9390.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\test_evidence_v3",
+      "bytes": 585198.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\__pycache__",
+      "bytes": 6679.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\dashboard\\__pycache__",
+      "bytes": 12277.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\scripts\\__pycache__",
+      "bytes": 134529.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\tests\\__pycache__",
+      "bytes": 27367.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\.pytest_cache",
+      "bytes": 1425.0,
+      "reason": "Rebuildable cache or duplicate test scratch after metadata/JUnit retention"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\bootstrap\\normalize_io.py",
+      "bytes": 2271,
+      "reason": "Completed one-off helper or confirmed zero-byte failed write"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\bootstrap\\recover_adapter_sources.py",
+      "bytes": 2924,
+      "reason": "Completed one-off helper or confirmed zero-byte failed write"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\workflow_evaluation_v3\\scripted_protocol\\conversation.json",
+      "bytes": 0,
+      "reason": "Completed one-off helper or confirmed zero-byte failed write"
+    }
+  ],
+  "bytes_removed": 897070.0,
+  "preserved": "All experimental failures, withdrawn results, source snapshots, JUnit, result metadata and raw scientific runs"
+}

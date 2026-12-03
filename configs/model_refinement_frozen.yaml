@@ -1,0 +1,53 @@
+# Follow-up study. Freeze and commit before fitting or new simulation labels.
+id: surrogate_refinement_v1
+base_dataset: datasets/pilot64_mvp_v3
+domain: configs/smc_mvp_space.yaml
+conditions: {process: tt, voltage: 1.8, temperature_c: 27}
+protocol: single_condition_v3_400ppd
+candidate_models: [baseline_gp, linear_matern_gp, history_gp]
+seeds: [600, 601, 602, 603, 604]
+primary_seed: 600
+historical_extra_cap: 128
+history_sources: [experiments/optimization/cold_v3]
+history_selection: deterministic_maximin_input_distance_no_metric_ranking
+old_test_policy: exclude_old_test_and_validation_from_training_no_old_test_predictions
+selection:
+  metric: mean_over_seeds_validation_mean_nrmse
+  minimum_relative_improvement: 0.05
+  max_constraint_rmse_ratio: 1.10
+  constraint_targets: [gain_db, ugbw_hz, phase_margin_deg, offset_v]
+  tie_break: lower_metric_then_frozen_candidate_order
+  representative_model: primary_seed_never_best_seed
+new_data:
+  calibration_attempts: 32
+  blind_attempts: 32
+  iid_seeds: {calibration: 550100, blind: 550101}
+  workers: 4
+  reject_preexisting_full_parameter_signatures: true
+  maximum_real_calls: 64
+  minimum_calibration_ok: 19
+  minimum_blind_ok: 20
+  no_topups: true
+  max_wall_seconds_per_role: 180
+  wall_limit_scope: checked_before_each_batch_of_four_running_calls_may_finish
+calibration:
+  alpha: 0.05
+  score: max_five_standardized_absolute_residuals_over_gp_std
+  std_floor: 0.000001
+  finite_sample_rank: ceil((m+1)*(1-alpha))
+  insufficient_sample_policy: infinite_interval_never_clip_rank
+  scope: joint_five_targets_on_iid_ok_subgroup_not_adaptive_optimizer_distribution
+promotion:
+  validation_candidate_must_pass: true
+  max_blind_mean_nrmse_ratio: 0.95
+  max_blind_constraint_rmse_ratio: 1.10
+  min_blind_joint_coverage: 0.90
+  max_mean_normalized_interval_width: 10.0
+  no_more_point_false_passes_than_baseline: true
+  max_point_false_passes: 0
+  full_population_numeric_false_passes_no_more_than_baseline: true
+  test_selection: single_audit_can_veto_preselected_candidate_never_choose_another
+  production_policy: opt_in_only_this_round_existing_default_unchanged
+max_fit_calls: 15
+max_fit_wall_seconds: 300
+no_paid_api_or_gpu_training: true

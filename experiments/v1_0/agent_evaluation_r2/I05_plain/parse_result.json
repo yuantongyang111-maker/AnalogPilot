@@ -1,0 +1,46 @@
+{
+  "result_state": "INVALID_REQUEST",
+  "extraction": {
+    "request": "寻找增益至少-20 dB、带宽至少1 MHz的SMC放大器。",
+    "message": {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "local_117_0",
+          "type": "function",
+          "function": {
+            "name": "submit_spec",
+            "arguments": "{\"is_supported\": true, \"circuit\": \"amp_smc\", \"gain_db_min\": -20, \"ugbw_hz_min\": 1000000, \"process\": \"tt\", \"voltage\": 1.8, \"temperature_c\": 27}"
+          }
+        }
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1089,
+      "completion_tokens": 76,
+      "total_tokens": 1165,
+      "inference_s": 1.8363121000001001,
+      "raw_output": "<tool_call>\n{\"name\": \"submit_spec\", \"arguments\": {\"is_supported\": true, \"circuit\": \"amp_smc\", \"gain_db_min\": -20, \"ugbw_hz_min\": 1000000, \"process\": \"tt\", \"voltage\": 1.8, \"temperature_c\": 27}}\n</tool_call>",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    },
+    "status": "invalid",
+    "fields": {
+      "is_supported": true,
+      "circuit": "amp_smc",
+      "gain_db_min": -20.0,
+      "ugbw_hz_min": 1000000.0,
+      "process": "tt",
+      "voltage": 1.8,
+      "temperature_c": 27.0,
+      "needs_clarification": false
+    },
+    "intent": null,
+    "error_type": "ValidationError",
+    "error": "Structured response or physical specification validation failed"
+  },
+  "real_llm_used": true
+}

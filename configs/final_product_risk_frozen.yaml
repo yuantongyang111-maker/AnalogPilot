@@ -1,0 +1,26 @@
+id: final_product_risk_v1
+training_source: experiments/final_product_v1/reliability_audit_v2/classified.jsonl
+models: [legal_only, logistic, random_forest, gp_uncertainty]
+thresholds: [0.1, 0.25, 0.5, 0.75, 0.9, 1.01]
+sampling_seeds: {validation: 820100, test: 820101}
+attempts_per_role: 40
+workers: 4
+conditions: {process: tt, voltage: 1.8, temperature_c: 27}
+maximum_validation_good_rejection: 0.10
+minimum_validation_valid: 15
+minimum_validation_invalid: 5
+selection: highest_invalid_f1_among_thresholds_rejecting_at_most_10pct_valid_then_fewer_rejections_then_fixed_model_order
+label: measurement_invalid_C_D_E_not_performance_infeasibility
+features: [W_M8, M_M11, M_M23, I_Ib, M_C0]
+test_policy: one_final_unseal_no_reselection_no_topups
+optimization:
+  methods: [bo, bo_risk]
+  seeds: [830, 831, 832, 833, 834]
+  search_budget: 12
+  initial_points: 4
+  final_verification_calls: 1
+  shared_history: fixed_training_rows_identical_for_both_methods
+  risk_factor: score_plus_log_max_0.05_1_minus_predicted_invalid_risk
+  exploration: every_fifth_adaptive_step_ignores_risk_factor
+  measured_risk_probability_is_not_calibrated_probability: true
+  no_hard_candidate_rejection: true

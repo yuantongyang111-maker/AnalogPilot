@@ -1,0 +1,15 @@
+{
+  "attempts": 32,
+  "status_counts": {
+    "ok": 28,
+    "ambiguous": 4
+  },
+  "ok": 28,
+  "wall_s": 15.095720399986021,
+  "sum_simulation_s": 59.56400989997201,
+  "records_sha256": "1583de0489df8e93abd100507703cf567a2ebfc3ebb5166d75cf7d7391841af0",
+  "selection_sha256": "5145877f0e8359f7e51602c0b5f237b94e174c21a5d93850a05665c24a32a369",
+  "calibration_freeze_sha256": null,
+  "all_records_match_assets_and_protocol": true,
+  "failed_logs_retained": true
+}

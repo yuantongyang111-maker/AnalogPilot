@@ -1,0 +1,10 @@
+id: gp_validation_learning_curve_v1
+dataset: datasets/pilot64_mvp_v3
+sizes: [8, 16, 24, 35]
+seeds: [200, 201, 202, 203, 204]
+model: gp
+max_fits: 20
+max_wall_seconds: 60
+evaluation: fixed_validation_only
+normalization: physical_rmse_divided_by_full_training_std
+purpose: assess_remaining_small_sample_sensitivity_without_new_spice

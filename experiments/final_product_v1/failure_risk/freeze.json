@@ -1,0 +1,23 @@
+{
+  "input_sha256": {
+    "configs/final_product_risk_frozen.yaml": "df0da64e46cac688ac64867b907fa0a8cd62a49cba3c07115e37c116ed686b48",
+    "scripts/failure_risk_study.py": "11e616d1c6c834599039e9240a8e28624871d2e2e7fdd78804f76e33d53da525",
+    "src/analogpilot/active_learning/risk.py": "50e7622810333ea1b3c6e79bcfd734df267f9a0b1adfb1591c546a298f79858e",
+    "src/analogpilot/simulator/reliability.py": "59c7fd6e0a72789fa637bcc4575c3cd87333b34930c74e9ede66c68f598cb66d",
+    "src/analogpilot/simulator/ngspice.py": "e263115bbf233872f6785d6d802ea78f1bc90e36678f67d1a651e691c2ea96b6",
+    "experiments/final_product_v1/reliability_audit_v2/classified.jsonl": "3a68a1ceb239451e7a5ca583180111dbf2c66fa04cf3fd36d294054cdbd16a68"
+  },
+  "training_sha256": "4a869f4ccfeb1a27c6dbc5446f5647eb6980ed059506f2365d48dde73736dbe4",
+  "candidate_sha256": "4807fe644842a22c7ea910528e462a9789a50a7311c3b4f50b86c868ee428a4c",
+  "optimization_prior_sha256": "85d333c233d1327ad0dde18951177c586afe1097bfa3738d8ee28e661bbab8c9",
+  "training_unique_n": 403,
+  "training_categories": {
+    "C": 131,
+    "B": 84,
+    "A": 188
+  },
+  "presimulation_features_only": true,
+  "history_acquisition_calls": 625,
+  "new_spice_budget": 80,
+  "old_model_refinement_blind_used_for_selection": false
+}

@@ -1,0 +1,9 @@
+{
+  "facts": [
+    true,
+    true,
+    true
+  ],
+  "scope": "Literal frozen rubric only, not expert semantic accuracy",
+  "answer": "测量分类D，证据原因：process_failed_or_missing_returncode。检查include/模型文件和执行日志；若为超时，仅在预算内进行有界重试，不能据此判断性能。保留原始日志与波形；任何重试都计入真实仿真预算。"
+}

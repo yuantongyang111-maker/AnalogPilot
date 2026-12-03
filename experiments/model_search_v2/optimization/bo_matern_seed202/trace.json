@@ -1,0 +1,26 @@
+[
+  {
+    "evaluation": 1,
+    "status": "ok",
+    "feasible": false,
+    "best_power_mw": 0.1576821239998,
+    "surrogate_evaluations": 512,
+    "wall_s": 7.492929699947126
+  },
+  {
+    "evaluation": 2,
+    "status": "ambiguous",
+    "feasible": false,
+    "best_power_mw": 0.1576821239998,
+    "surrogate_evaluations": 512,
+    "wall_s": 14.034819499938749
+  },
+  {
+    "evaluation": 3,
+    "status": "ambiguous",
+    "feasible": false,
+    "best_power_mw": 0.1576821239998,
+    "surrogate_evaluations": 512,
+    "wall_s": 20.8395188000286
+  }
+]

@@ -1,0 +1,12 @@
+circuit: amp_smc
+process: tt
+voltage: 1.8
+temperature_c: 27
+count: 64
+seed: 42
+workers: 4
+methods: [random, sobol, lhs]
+domain: upstream_full_23_variables
+timeout_s: 45
+formal_optimization_specs: null
+# Specs remain unfrozen until independent pilot QA is complete.

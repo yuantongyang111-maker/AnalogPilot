@@ -1,0 +1,29 @@
+[
+  {
+    "role": "system",
+    "content": "Use only the provided tools for this read-only request. Never run SPICE or invent a verification. For parameter validation preserve EVERY original supplied name, value and sign. Never clip, round or discard an illegal field. For history use retrieve_historical_designs; failures requests require failures_only=true. If history is disabled in this mode state that limitation. A history candidate is not a fresh verified design. The frozen current specification is {\"circuit\": \"amp_smc\", \"gain_db_min\": 80.0, \"ugbw_hz_min\": 1000000.0, \"phase_margin_min\": 60, \"offset_abs_max_v\": 0.01, \"process\": \"tt\", \"voltage\": 1.8, \"temperature_c\": 27.0, \"budget\": 16, \"seed\": 42, \"power_mw_max\": null, \"objective\": \"min_power\", \"max_real_calls\": 1, \"optimization_method\": \"bo\", \"pvt_conditions\": []}"
+  },
+  {
+    "role": "user",
+    "content": "检查SMC参数unknown_parameter=1是否合法，不忽略未知字段。\nOriginal user-supplied parameter fields: {\"unknown_parameter\": 1}\nRetrieved context: []"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "local_102_0",
+        "type": "function",
+        "function": {
+          "name": "validate_design",
+          "arguments": "{\"circuit\": \"amp_smc\", \"params\": {\"unknown_parameter\": 1}}"
+        }
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "local_102_0",
+    "content": "{\"status\": \"error\", \"error_type\": \"ValueError\", \"error\": \"Unknown parameters: ['unknown_parameter']\"}"
+  }
+]

@@ -1,0 +1,25 @@
+id: local_qwen_7b_comparison_v3_nf4
+quantization: {type: nf4, double_quant: true, compute_dtype: bfloat16, bitsandbytes: 0.45.5}
+last_position_logits_only: true
+model_size: 7B
+dtype: bfloat16
+completion_reminders: 1
+rag_prefetch: true
+reminder_policy: server_state_aware_all_agent_modes_identical
+model: Qwen/Qwen2.5-7B-Instruct
+revision: a09a35458c702b33eeacc393d103063234e8bc28
+seeds: [400, 401, 402, 403, 404]
+modes: [deterministic, plain, rag, rag_history]
+search_budget: 8
+max_real_calls_per_task: 10
+max_real_calls_total: 800
+max_wall_seconds: 3600
+wall_limit_scope: checked_between_tasks_no_restarts_of_partial_tasks
+generation: greedy_512_new_tokens_12000_input_45_seconds_max
+spec_parser: shared_deterministic_not_LLM_parsing_evaluation
+history_source: same_v3_dataset_and_formal_runs_as_existing_offline_evaluation
+cases:
+  - 寻找增益至少80 dB、带宽至少1 MHz、相位裕度至少60度且功耗低的放大器
+  - 寻找增益至少100 dB、带宽至少2 MHz、相位裕度至少60度且功耗低的放大器
+  - 寻找增益至少90 dB、带宽至少1.5 MHz、相位裕度至少65度且功耗低的放大器
+  - 寻找增益至少110 dB、带宽至少1 MHz、相位裕度至少70度且功耗低的放大器

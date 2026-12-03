@@ -1,0 +1,21 @@
+{
+  "command": [
+    "wsl.exe",
+    "-d",
+    "Ubuntu-24.04",
+    "--exec",
+    "/bin/sh",
+    "-lc",
+    "uname -srm; for n in alps aether pyAether; do command -v \"$n\" || true; done; env | cut -d= -f1 | sort | sed -n \"/ALPS\\|AETHER\\|EMPYREAN\\|LM_LICENSE_FILE/p\""
+  ],
+  "returncode": 4294967295,
+  "stdout": "无法将磁盘“G:\\WSL\\Ubuntu-24.04\\ext4.vhdx”附加到 WSL2: 系统找不到指定的路径。 \r\n错误代码： Wsl/Service/CreateInstance/MountDisk/ERROR_PATH_NOT_FOUND\r\n如果此错误是意外错误，请考虑搜索现有问题或在 https://github.com/microsoft/WSL/issues 提交新问题。\r\n",
+  "stderr": "",
+  "scope": "Read-only named existing distro probe; no WSL installation/repair/configuration or license checkout",
+  "main_python_module_heuristics": {
+    "pyaether": false,
+    "PyAether": false,
+    "pyAether": false,
+    "aether": false
+  }
+}

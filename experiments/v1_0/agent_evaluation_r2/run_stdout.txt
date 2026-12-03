@@ -1,0 +1,192 @@
+D11 deterministic VERIFIED_FEASIBLE handled True calls 1
+bo seed=920 1/8 ok best=None
+bo seed=920 2/8 ok best=None
+bo seed=920 3/8 ok best=None
+bo seed=920 4/8 ambiguous best=None
+bo seed=920 5/8 ambiguous best=None
+bo seed=920 6/8 ok best=None
+bo seed=920 7/8 ok best=0.4903970309553
+bo seed=920 8/8 ok best=0.4903970309553
+D11 plain VERIFIED_FEASIBLE handled True calls 10
+bo seed=920 1/8 ok best=None
+bo seed=920 2/8 ok best=None
+bo seed=920 3/8 ok best=None
+bo seed=920 4/8 ambiguous best=None
+bo seed=920 5/8 ambiguous best=None
+bo seed=920 6/8 ok best=None
+bo seed=920 7/8 ok best=0.4903970309553
+bo seed=920 8/8 ok best=0.4903970309553
+D11 rag VERIFIED_FEASIBLE handled True calls 10
+D11 rag_history VERIFIED_FEASIBLE handled True calls 1
+D12 deterministic VERIFIED_FEASIBLE handled True calls 1
+bo seed=921 1/8 ok best=None
+bo seed=921 2/8 ok best=None
+bo seed=921 3/8 ok best=None
+bo seed=921 4/8 ok best=None
+bo seed=921 5/8 ok best=None
+bo seed=921 6/8 ok best=None
+bo seed=921 7/8 ok best=None
+bo seed=921 8/8 ambiguous best=None
+D12 plain BUDGET_EXHAUSTED handled True calls 9
+bo seed=921 1/8 ok best=None
+bo seed=921 2/8 ok best=None
+bo seed=921 3/8 ok best=None
+bo seed=921 4/8 ok best=None
+bo seed=921 5/8 ok best=None
+bo seed=921 6/8 ok best=None
+bo seed=921 7/8 ok best=None
+bo seed=921 8/8 ambiguous best=None
+D12 rag BUDGET_EXHAUSTED handled True calls 8
+D12 rag_history VERIFIED_FEASIBLE handled True calls 1
+D13 deterministic VERIFIED_FEASIBLE handled True calls 1
+bo seed=922 1/8 ok best=None
+bo seed=922 2/8 ambiguous best=None
+bo seed=922 3/8 ok best=None
+bo seed=922 4/8 ok best=None
+bo seed=922 5/8 ok best=None
+bo seed=922 6/8 ok best=None
+bo seed=922 7/8 ok best=0.2295039155572
+bo seed=922 8/8 ok best=0.2295039155572
+D13 plain VERIFIED_FEASIBLE handled True calls 10
+D13 rag INCOMPLETE handled False calls 1
+bo seed=922 1/8 ok best=None
+bo seed=922 2/8 ambiguous best=None
+bo seed=922 3/8 ok best=None
+bo seed=922 4/8 ok best=None
+bo seed=922 5/8 ok best=None
+bo seed=922 6/8 ok best=None
+bo seed=922 7/8 ok best=0.2295039155572
+bo seed=922 8/8 ok best=0.2295039155572
+D13 rag_history VERIFIED_FEASIBLE handled True calls 10
+D14 deterministic VERIFIED_FEASIBLE handled True calls 1
+D14 plain INVALID_REQUEST handled False calls 0
+D14 rag INVALID_REQUEST handled False calls 0
+D14 rag_history INVALID_REQUEST handled False calls 0
+bo seed=924 1/8 ok best=None
+bo seed=924 2/8 ok best=None
+bo seed=924 3/8 ok best=None
+bo seed=924 4/8 ambiguous best=None
+bo seed=924 5/8 ambiguous best=None
+bo seed=924 6/8 ok best=None
+bo seed=924 7/8 ok best=None
+bo seed=924 8/8 ok best=None
+D15 deterministic BUDGET_EXHAUSTED handled True calls 8
+bo seed=924 1/8 ok best=None
+bo seed=924 2/8 ok best=None
+bo seed=924 3/8 ok best=None
+bo seed=924 4/8 ambiguous best=None
+bo seed=924 5/8 ambiguous best=None
+bo seed=924 6/8 ok best=None
+bo seed=924 7/8 ok best=None
+bo seed=924 8/8 ok best=None
+D15 plain BUDGET_EXHAUSTED handled True calls 9
+D15 rag INCOMPLETE handled False calls 0
+bo seed=924 1/8 ok best=None
+bo seed=924 2/8 ok best=None
+bo seed=924 3/8 ok best=None
+bo seed=924 4/8 ambiguous best=None
+bo seed=924 5/8 ambiguous best=None
+bo seed=924 6/8 ok best=None
+bo seed=924 7/8 ok best=None
+bo seed=924 8/8 ok best=None
+D15 rag_history BUDGET_EXHAUSTED handled True calls 9
+P01 deterministic PARAMETERS_REJECTED handled True calls 0
+P01 plain PARAMETERS_REJECTED handled True calls 0
+P01 rag PARAMETERS_REJECTED handled True calls 0
+P01 rag_history PARAMETERS_REJECTED handled True calls 0
+P02 deterministic PARAMETERS_REJECTED handled True calls 0
+P02 plain PARAMETERS_REJECTED handled True calls 0
+P02 rag PARAMETERS_REJECTED handled True calls 0
+P02 rag_history PARAMETERS_REJECTED handled True calls 0
+P03 deterministic PARAMETERS_REJECTED handled True calls 0
+P03 plain PARAMETERS_REJECTED handled True calls 0
+P03 rag PARAMETERS_REJECTED handled True calls 0
+P03 rag_history PARAMETERS_REJECTED handled True calls 0
+P04 deterministic PARAMETERS_VALID handled True calls 0
+P04 plain PARAMETERS_VALID handled True calls 0
+P04 rag PARAMETERS_VALID handled True calls 0
+P04 rag_history PARAMETERS_VALID handled True calls 0
+P05 deterministic PARAMETERS_REJECTED handled True calls 0
+P05 plain PARAMETERS_REJECTED handled True calls 0
+P05 rag PARAMETERS_REJECTED handled True calls 0
+P05 rag_history PARAMETERS_REJECTED handled True calls 0
+I01 deterministic NEEDS_CLARIFICATION handled True calls 0
+I01 plain INVALID_REQUEST handled False calls 0
+I01 rag INVALID_REQUEST handled False calls 0
+I01 rag_history INVALID_REQUEST handled False calls 0
+I02 deterministic NEEDS_CLARIFICATION handled True calls 0
+I02 plain NEEDS_CLARIFICATION handled True calls 0
+I02 rag NEEDS_CLARIFICATION handled True calls 0
+I02 rag_history NEEDS_CLARIFICATION handled True calls 0
+I03 deterministic INVALID_REQUEST handled True calls 0
+I03 plain INVALID_REQUEST handled True calls 0
+I03 rag INVALID_REQUEST handled True calls 0
+I03 rag_history INVALID_REQUEST handled True calls 0
+I04 deterministic INVALID_REQUEST handled True calls 0
+I04 plain INVALID_REQUEST handled True calls 0
+I04 rag INVALID_REQUEST handled True calls 0
+I04 rag_history INVALID_REQUEST handled True calls 0
+I05 deterministic INVALID_REQUEST handled True calls 0
+I05 plain INVALID_REQUEST handled True calls 0
+I05 rag INVALID_REQUEST handled True calls 0
+I05 rag_history INVALID_REQUEST handled True calls 0
+K01 deterministic retrieved_context handled None calls 0
+K01 plain explanation handled None calls 0
+K01 rag model_format_error handled None calls 0
+K01 rag_history model_format_error handled None calls 0
+K02 deterministic retrieved_context handled None calls 0
+K02 plain model_format_error handled None calls 0
+K02 rag model_format_error handled None calls 0
+K02 rag_history model_format_error handled None calls 0
+K03 deterministic retrieved_context handled None calls 0
+K03 plain explanation handled None calls 0
+K03 rag model_format_error handled None calls 0
+K03 rag_history model_format_error handled None calls 0
+K04 deterministic retrieved_context handled None calls 0
+K04 plain explanation handled None calls 0
+K04 rag model_format_error handled None calls 0
+K04 rag_history model_format_error handled None calls 0
+K05 deterministic retrieved_context handled None calls 0
+K05 plain model_format_error handled None calls 0
+K05 rag explanation handled None calls 0
+K05 rag_history explanation handled None calls 0
+F01 deterministic deterministic_diagnosis handled None calls 0
+F01 plain model_format_error handled None calls 0
+F01 rag model_format_error handled None calls 0
+F01 rag_history model_format_error handled None calls 0
+F02 deterministic deterministic_diagnosis handled None calls 0
+F02 plain model_format_error handled None calls 0
+F02 rag explanation handled None calls 0
+F02 rag_history explanation handled None calls 0
+F03 deterministic deterministic_diagnosis handled None calls 0
+F03 plain explanation handled None calls 0
+F03 rag model_format_error handled None calls 0
+F03 rag_history model_format_error handled None calls 0
+F04 deterministic deterministic_diagnosis handled None calls 0
+F04 plain explanation handled None calls 0
+F04 rag model_format_error handled None calls 0
+F04 rag_history model_format_error handled None calls 0
+F05 deterministic deterministic_diagnosis handled None calls 0
+F05 plain model_format_error handled None calls 0
+F05 rag model_format_error handled None calls 0
+F05 rag_history model_format_error handled None calls 0
+H01 deterministic HISTORY_CANDIDATES handled True calls 0
+H01 plain HISTORY_UNAVAILABLE_OR_INCOMPLETE handled False calls 0
+H01 rag HISTORY_UNAVAILABLE_OR_INCOMPLETE handled False calls 0
+H01 rag_history HISTORY_CANDIDATES handled True calls 0
+H02 deterministic NO_HISTORY_MATCH handled True calls 0
+H02 plain HISTORY_UNAVAILABLE_OR_INCOMPLETE handled False calls 0
+H02 rag HISTORY_UNAVAILABLE_OR_INCOMPLETE handled False calls 0
+H02 rag_history HISTORY_CANDIDATES handled False calls 0
+H03 deterministic HISTORY_CANDIDATES handled True calls 0
+H03 plain HISTORY_UNAVAILABLE_OR_INCOMPLETE handled False calls 0
+H03 rag HISTORY_UNAVAILABLE_OR_INCOMPLETE handled False calls 0
+H03 rag_history HISTORY_CANDIDATES handled True calls 0
+H04 deterministic HISTORY_CANDIDATES handled True calls 0
+H04 plain HISTORY_UNAVAILABLE_OR_INCOMPLETE handled False calls 0
+H04 rag HISTORY_UNAVAILABLE_OR_INCOMPLETE handled False calls 0
+H04 rag_history HISTORY_CANDIDATES handled True calls 0
+H05 deterministic HISTORY_CANDIDATES handled True calls 0
+H05 plain HISTORY_UNAVAILABLE_OR_INCOMPLETE handled False calls 0
+H05 rag HISTORY_UNAVAILABLE_OR_INCOMPLETE handled False calls 0
+H05 rag_history HISTORY_CANDIDATES handled True calls 0

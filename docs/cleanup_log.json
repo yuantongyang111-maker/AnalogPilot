@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-30T22:57:52.0113486+08:00",
+  "removed": [
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\phase1\\official_default\\upstream_runtime",
+      "bytes": 66736047.0,
+      "reason": "Redundant disposable source copy; produced evidence preserved"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\phase1\\official_ib30\\upstream_runtime",
+      "bytes": 66555197.0,
+      "reason": "Redundant disposable source copy; produced evidence preserved"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\phase1\\official_cfcc\\upstream_runtime",
+      "bytes": 66558352.0,
+      "reason": "Redundant disposable source copy; produced evidence preserved"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\upstream\\AnalogGym-Opt\\.git\\objects\\pack\\tmp_pack_E9Z609",
+      "bytes": 12804107,
+      "reason": "Interrupted fetch temporary pack; no active git process"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\upstream\\AnalogGym-Opt\\.git\\objects\\pack\\tmp_pack_MXmagj",
+      "bytes": 10362891,
+      "reason": "Interrupted fetch temporary pack; no active git process"
+    },
+    {
+      "path": "F:\\eda\\AI_EDA_Workspace\\upstream\\AnalogGym-Opt\\.git\\objects\\pack\\tmp_pack_q2fV19",
+      "bytes": 18333695,
+      "reason": "Interrupted fetch temporary pack; no active git process"
+    }
+  ],
+  "total_bytes": 241350289.0
+}

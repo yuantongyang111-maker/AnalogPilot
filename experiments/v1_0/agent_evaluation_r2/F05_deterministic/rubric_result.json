@@ -1,0 +1,9 @@
+{
+  "facts": [
+    true,
+    true,
+    true
+  ],
+  "scope": "Literal frozen rubric only, not expert semantic accuracy",
+  "answer": "测量分类B，证据原因：valid_measurements_with_spec_checked。测量可信但性能未达标，检查失败约束并交数值优化器修改参数，不是仿真进程失败。保留原始日志与波形；任何重试都计入真实仿真预算。"
+}

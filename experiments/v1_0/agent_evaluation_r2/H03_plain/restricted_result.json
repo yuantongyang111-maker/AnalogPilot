@@ -1,0 +1,236 @@
+{
+  "kind": "history",
+  "mode": "plain",
+  "tool_result": null,
+  "real_calls": 0,
+  "real_llm_used": true,
+  "usage": [
+    {
+      "prompt_tokens": 457,
+      "completion_tokens": 25,
+      "total_tokens": 482,
+      "inference_s": 0.620817699999975,
+      "raw_output": "<tool_call>\n{\"name\": \"get_circuit_spec\", \"arguments\": {\"circuit\": \"amp_smc\"}}\n</tool_call>",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    },
+    {
+      "prompt_tokens": 1533,
+      "completion_tokens": 31,
+      "total_tokens": 1564,
+      "inference_s": 0.8742457000000741,
+      "raw_output": "<tool_call>\n{\"name\": \"get_failures\", \"arguments\": {\"circuit\": \"amp_smc\", \"failures_only\": true}}\n</tool_call>",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    },
+    {
+      "prompt_tokens": 1601,
+      "completion_tokens": 37,
+      "total_tokens": 1638,
+      "inference_s": 1.0171162999999979,
+      "raw_output": "当前模式下无法检索历史性能不达标或测量歧义的失败案例，可能是因为相关功能在当前设置中不可用。如果有其他需求或问题，请告诉我。",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "tool_attempts": 2,
+  "tool_errors": 1,
+  "tool_events": [
+    {
+      "tool": "get_circuit_spec",
+      "result": {
+        "status": "ok",
+        "circuit": "amp_smc",
+        "variables": {
+          "W_M0": {
+            "low": 0.5,
+            "high": 10.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "L_M0": {
+            "low": 0.5,
+            "high": 5.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "M_M0": {
+            "low": 1.0,
+            "high": 50.0,
+            "step": 1,
+            "initial": 16.0,
+            "integer": true
+          },
+          "W_M8": {
+            "low": 0.5,
+            "high": 10.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "L_M8": {
+            "low": 0.5,
+            "high": 5.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "M_M8": {
+            "low": 1.0,
+            "high": 50.0,
+            "step": 1,
+            "initial": 4.0,
+            "integer": true
+          },
+          "W_M10": {
+            "low": 0.5,
+            "high": 10.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "L_M10": {
+            "low": 0.5,
+            "high": 5.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "M_M10": {
+            "low": 1.0,
+            "high": 50.0,
+            "step": 1,
+            "initial": 8.0,
+            "integer": true
+          },
+          "W_M11": {
+            "low": 0.5,
+            "high": 10.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "L_M11": {
+            "low": 0.5,
+            "high": 5.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "M_M11": {
+            "low": 1.0,
+            "high": 50.0,
+            "step": 1,
+            "initial": 32.0,
+            "integer": true
+          },
+          "W_M17": {
+            "low": 0.5,
+            "high": 10.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "L_M17": {
+            "low": 0.5,
+            "high": 5.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "M_M17": {
+            "low": 1.0,
+            "high": 50.0,
+            "step": 1,
+            "initial": 4.0,
+            "integer": true
+          },
+          "W_M21": {
+            "low": 0.5,
+            "high": 10.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "L_M21": {
+            "low": 0.5,
+            "high": 5.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "M_M21": {
+            "low": 1.0,
+            "high": 50.0,
+            "step": 1,
+            "initial": 4.0,
+            "integer": true
+          },
+          "W_M23": {
+            "low": 0.5,
+            "high": 10.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "L_M23": {
+            "low": 0.5,
+            "high": 5.0,
+            "step": 0.1,
+            "initial": 1.0,
+            "integer": false
+          },
+          "M_M23": {
+            "low": 1.0,
+            "high": 50.0,
+            "step": 1,
+            "initial": 16.0,
+            "integer": true
+          },
+          "I_Ib": {
+            "low": 1e-06,
+            "high": 0.00012,
+            "step": null,
+            "initial": 6e-05,
+            "integer": false
+          },
+          "M_C0": {
+            "low": 1.0,
+            "high": 30.0,
+            "step": 1,
+            "initial": 3.0,
+            "integer": true
+          }
+        },
+        "conditions": {
+          "process": "tt",
+          "voltage": 1.8,
+          "temperature_c": 27.0
+        }
+      },
+      "original_parameter_guard_passed": false,
+      "physical_rejection_is_valid_validation_outcome": false
+    },
+    {
+      "tool": "get_failures",
+      "result": {
+        "status": "error",
+        "reason": "Tool scope/format/original-user-field guard rejected call"
+      },
+      "original_parameter_guard_passed": false,
+      "physical_rejection_is_valid_validation_outcome": false
+    }
+  ],
+  "wall_s": 2.9519918999867514,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\H03_plain",
+  "reported_as_verified_performance": false,
+  "note": "An expected illegal-parameter rejection is correct handling, not a legal feasible circuit."
+}

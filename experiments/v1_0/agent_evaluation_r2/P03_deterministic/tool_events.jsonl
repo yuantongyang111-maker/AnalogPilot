@@ -1,0 +1,1 @@
+{"tool": "validate_design", "arguments": {"params": {"W_M8": 1000}}, "result": {"status": "error", "error_type": "ValueError", "error": "W_M8=1000.0 outside [0.5, 10.0]"}, "elapsed_s": 0.4303861000807956, "time_utc": "2026-12-02T09:03:59.882093+00:00"}

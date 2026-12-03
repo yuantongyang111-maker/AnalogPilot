@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-12-02T07:52:24.683852+00:00",
+  "source_commit": "98d7a817b788504011e566c47b532593176944b5",
+  "max_attempts": 2000,
+  "reserved_final_attempts": 500,
+  "max_wall_seconds": 86400,
+  "baseline_known_spice_processes": 2486,
+  "study_config_sha256": "55a84b4d317bffc653b9585b4b1b72be58b18a9dbda99965557fd490938dfc2e"
+}

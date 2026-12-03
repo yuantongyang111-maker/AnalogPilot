@@ -1,0 +1,53 @@
+bo_matern 200 1 ambiguous 0.1576821239998
+de_matern 200 1 ambiguous 0.1576821239998
+F:\eda\AI_EDA_Workspace\tools\python312\Lib\site-packages\sklearn\gaussian_process\kernels.py:450: ConvergenceWarning: The optimal value found for dimension 1 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+F:\eda\AI_EDA_Workspace\tools\python312\Lib\site-packages\sklearn\gaussian_process\kernels.py:450: ConvergenceWarning: The optimal value found for dimension 4 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+bo_matern 200 2 ambiguous 0.1576821239998
+de_matern 200 2 ok 0.1576821239998
+de_matern 200 3 ambiguous 0.1576821239998
+bo_matern 200 3 ambiguous 0.1576821239998
+bo_matern 201 1 ambiguous 0.1576821239998
+de_selected 200 1 ambiguous 0.1576821239998
+bo_matern 201 2 ambiguous 0.1576821239998
+de_selected 200 2 ambiguous 0.1576821239998
+bo_matern 201 3 ambiguous 0.1576821239998
+de_matern 201 1 ambiguous 0.1576821239998
+de_selected 200 3 ambiguous 0.1576821239998
+de_matern 201 2 ok 0.1576821239998
+de_selected 201 1 ambiguous 0.1576821239998
+de_matern 201 3 ambiguous 0.1576821239998
+bo_matern 202 1 ok 0.1576821239998
+de_selected 201 2 ambiguous 0.1576821239998
+bo_matern 202 2 ambiguous 0.1576821239998
+de_selected 201 3 ambiguous 0.1576821239998
+bo_matern 202 3 ambiguous 0.1576821239998
+de_matern 202 1 ambiguous 0.1576821239998
+de_selected 202 1 ambiguous 0.1576821239998
+de_matern 202 2 ambiguous 0.1576821239998
+de_matern 202 3 ambiguous 0.1576821239998
+de_selected 202 2 ambiguous 0.1576821239998
+bo_matern 203 1 ambiguous 0.1576821239998
+de_selected 202 3 ambiguous 0.1576821239998
+bo_matern 203 2 ambiguous 0.1576821239998
+de_matern 203 1 ambiguous 0.1576821239998
+bo_matern 203 3 ambiguous 0.1576821239998
+de_matern 203 2 ambiguous 0.1576821239998
+de_matern 203 3 ambiguous 0.1576821239998
+de_selected 203 1 ambiguous 0.1576821239998
+bo_matern 204 1 ambiguous 0.1576821239998
+de_selected 203 2 ambiguous 0.1576821239998
+bo_matern 204 2 ambiguous 0.1576821239998
+de_selected 203 3 ambiguous 0.1576821239998
+bo_matern 204 3 ambiguous 0.1576821239998
+de_matern 204 1 ambiguous 0.1576821239998
+de_selected 204 1 ambiguous 0.1576821239998
+de_matern 204 2 ok 0.1138068776307
+de_matern 204 3 ambiguous 0.1138068776307
+de_selected 204 2 ambiguous 0.1576821239998
+de_selected 204 3 ambiguous 0.1576821239998
+{
+  "runs": 15,
+  "calls": 60
+}

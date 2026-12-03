@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "path": "docs/simulation_reliability_report.md",
+      "old_git_blob_sha256": "de422693464f332a0b3e8fef63bdbd69f1f696db133b5c1cdb13eb8bc372b31b",
+      "preserved_working_bytes_sha256": "8dcc54e872c9140cec62d9c6770456146e3de73c24066adbdebfc832aee7d27e",
+      "LF_normalized_equal": true
+    },
+    {
+      "path": "knowledge/simulation_reliability.md",
+      "old_git_blob_sha256": "96976e3a15b3e7542eb56b73679a6cbd7e86c76b6b77159d40d6c43eaefc36a8",
+      "preserved_working_bytes_sha256": "d2324423219766db298f23d48152e199501b45fff3afcbcc3760ee87f3216f25",
+      "LF_normalized_equal": true
+    },
+    {
+      "path": "experiments/optimization/pilot_bo_seed0/records.jsonl",
+      "old_git_blob_sha256": "d14a85e371374ed377edbba9b13263c81a22c4669fc886b398567c46e9c1c341",
+      "preserved_working_bytes_sha256": "d75c13e4bd077f4d2dc329fb41af58150900c1d53229bdba6cf412b75a7a1f6d",
+      "LF_normalized_equal": true
+    },
+    {
+      "path": "experiments/optimization/pilot_bo_status_seed0/records.jsonl",
+      "old_git_blob_sha256": "de1bc2b47408426a57586d94b6920c8ab84b35d91dab80e500276ed99fb215b3",
+      "preserved_working_bytes_sha256": "65e09e3706469f049a23253378dbed66d7e7abc33639730b6b33a8e70d21703c",
+      "LF_normalized_equal": true
+    }
+  ],
+  "scope": "Post-run Git byte-preservation fix. Actual experimental inputs unchanged. This is not a new pre-run source commit or a regenerated measurement."
+}

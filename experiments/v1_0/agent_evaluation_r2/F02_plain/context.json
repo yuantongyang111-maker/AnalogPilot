@@ -1,0 +1,73 @@
+{
+  "retrieval": [],
+  "simulation_evidence": {
+    "source": "evidence/final_product_cases/timeout",
+    "status": "timeout",
+    "returncode": null,
+    "params": {
+      "W_M0": 1.0,
+      "L_M0": 1.0,
+      "M_M0": 16,
+      "W_M8": 1.0,
+      "L_M8": 1.0,
+      "M_M8": 4,
+      "W_M10": 1.0,
+      "L_M10": 1.0,
+      "M_M10": 8,
+      "W_M11": 1.0,
+      "L_M11": 1.0,
+      "M_M11": 32,
+      "W_M17": 1.0,
+      "L_M17": 1.0,
+      "M_M17": 4,
+      "W_M21": 1.0,
+      "L_M21": 1.0,
+      "M_M21": 4,
+      "W_M23": 1.0,
+      "L_M23": 1.0,
+      "M_M23": 16,
+      "I_Ib": 3e-05,
+      "M_C0": 3
+    },
+    "conditions": {
+      "process": "tt",
+      "voltage": 1.8,
+      "temperature_c": 27
+    },
+    "metrics": {},
+    "unity_crossing_count": null,
+    "error": "Exceeded 1e-09 seconds",
+    "log_excerpt": "",
+    "specification": {
+      "id": "smc_mvp_spec_v1",
+      "circuit": "amp_smc",
+      "domain": "configs/smc_mvp_space.yaml",
+      "conditions": {
+        "process": "tt",
+        "voltage": 1.8,
+        "temperature_c": 27
+      },
+      "required_status": "ok",
+      "constraints": {
+        "gain_db": {
+          "min": 80.0
+        },
+        "ugbw_hz": {
+          "min": 1000000.0
+        },
+        "phase_margin_deg": {
+          "min": 60.0,
+          "max": 120.0
+        },
+        "offset_v": {
+          "min": -0.01,
+          "max": 0.01
+        }
+      },
+      "objective": {
+        "metric": "power_mw",
+        "direction": "min"
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "kind": "gp",
+  "seed": 0,
+  "features": [
+    "W_M8",
+    "M_M11",
+    "M_M23",
+    "I_Ib",
+    "M_C0"
+  ],
+  "targets": [
+    "gain_db",
+    "ugbw_hz",
+    "phase_margin_deg",
+    "power_mw",
+    "offset_v"
+  ],
+  "measurement_protocol": "single_condition_v3_400ppd",
+  "ac_points_per_decade": 400,
+  "train_n": 35,
+  "validation_n": 8,
+  "test_n": 11,
+  "scores": {
+    "gain_db": {
+      "mae": 1.1210495421558113,
+      "rmse": 1.6613711996350213,
+      "r2": 0.9887647152066741
+    },
+    "ugbw_hz": {
+      "mae": 60081.38970190449,
+      "rmse": 82501.4984486489,
+      "r2": 0.9914480829706831
+    },
+    "phase_margin_deg": {
+      "mae": 0.12731477499806554,
+      "rmse": 0.1661412961978309,
+      "r2": 0.8975047082181776
+    },
+    "power_mw": {
+      "mae": 0.004859436774910045,
+      "rmse": 0.010453589190174958,
+      "r2": 0.9993276210723512
+    },
+    "offset_v": {
+      "mae": 0.00019526822959212994,
+      "rmse": 0.00035323983475366147,
+      "r2": 0.9882160687794235
+    }
+  },
+  "validation_mean_nrmse": 0.17445918142448172,
+  "fit_s": 0.1884413999505341,
+  "single_prediction_s": 0.00020536899974104016,
+  "spice_median_s": 1.877113999973517,
+  "inference_only_speed_ratio": 9140.201307599793,
+  "optimization_speed_ratio": null,
+  "predicted_feasible_n": 7,
+  "false_pass_n": 0,
+  "false_pass_rate_among_predicted": 0.0,
+  "true_feasible_n": 7,
+  "fit_warnings": [
+    "The optimal value found for dimension 4 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 1 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 2 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 4 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 1 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 2 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 4 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value."
+  ],
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "sklearn": "1.7.2",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "data_sha256": "5db237fa8b506fe78b90162f4604293f7731fe356bccef4bca1fd2cf9d4d0e51",
+  "spec_sha256": "eba0ec5389962737b3422a4bcd37eb8bf1a5742ba27e015c329c023c24ac46d6",
+  "selection_rule": "compare validation_mean_nrmse; test never used for tuning",
+  "nominal_95_interval_coverage": {
+    "gain_db": 0.7272727272727273,
+    "ugbw_hz": 0.9090909090909091,
+    "phase_margin_deg": 0.8181818181818182,
+    "power_mw": 0.9090909090909091,
+    "offset_v": 0.8181818181818182
+  }
+}

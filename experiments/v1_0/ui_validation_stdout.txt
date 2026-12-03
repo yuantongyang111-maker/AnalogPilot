@@ -1,0 +1,27 @@
+2026-12-02 17:36:09.309 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+bo seed=42 1/16 ok best=0.2259715669335
+bo seed=42 2/16 ok best=0.2259715669335
+bo seed=42 3/16 ok best=0.2259715669335
+bo seed=42 4/16 ok best=0.2259715669335
+bo seed=42 5/16 ok best=0.2259715669335
+bo seed=42 6/16 ok best=0.2259715669335
+bo seed=42 7/16 ok best=0.2259715669335
+bo seed=42 8/16 ok best=0.2259715669335
+bo seed=42 9/16 ambiguous best=0.2259715669335
+bo seed=42 10/16 ambiguous best=0.2259715669335
+bo seed=42 11/16 ambiguous best=0.2259715669335
+bo seed=42 12/16 ok best=0.1294460539836
+bo seed=42 13/16 ambiguous best=0.1294460539836
+bo seed=42 14/16 ambiguous best=0.1294460539836
+bo seed=42 15/16 ok best=0.1294460539836
+bo seed=42 16/16 ambiguous best=0.1294460539836
+{
+  "outcomes": [
+    "VERIFIED_FEASIBLE",
+    "INVALID_OR_AMBIGUOUS",
+    "BUDGET_EXHAUSTED"
+  ],
+  "real_calls": 26,
+  "fresh_search_evaluations": 16,
+  "tabs": 6
+}

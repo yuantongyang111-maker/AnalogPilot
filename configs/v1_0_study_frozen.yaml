@@ -1,0 +1,73 @@
+# v1.0 prospective campaign. Commit before generating any new labels.
+id: analogpilot_v1_0
+baseline_commit: dded1145051e2132e545184d806ef6a4c34b82b4
+domain: configs/smc_mvp_space.yaml
+protocol: single_condition_v3_400ppd
+conditions: {process: tt, voltage: 1.8, temperature_c: 27}
+maximum_new_spice_attempts: 2000
+maximum_wall_seconds: 86400
+reserved_final_attempts: 500
+workers: 4
+data:
+  base_dataset: datasets/pilot64_mvp_v3
+  base_training_ok: 35
+  training_sizes: [35, 64, 128, 256]
+  new_training_ok_target: 221
+  training_attempt_cap: 320
+  validation_ok_target: 32
+  validation_attempt_cap: 48
+  calibration_ok_target: 32
+  calibration_attempt_cap: 48
+  test_attempts: 80
+  test_strata: {iid: 50, predicted_constraint_boundary: 20, near_historical_ambiguity: 10}
+  seeds: {training: 91001, validation: 91002, calibration: 91003, test: 91004}
+  sample_training: sobol
+  accepted_subset_rule: first_measurement_valid_in_frozen_order_never_metric_ranked
+  no_old_validation_or_test_for_tuning: true
+  test_labels_only_after_selection_and_calibration_freeze: true
+models:
+  kinds: [gp, xgboost, mlp]
+  seeds: [0, 1, 2, 3, 4]
+  unchanged_hyperparameters: src/analogpilot/surrogate/models.py
+  reuse_fitted_35_point_baselines: true
+  prospective_new_fits: 45
+  scaling_denominator: frozen_original_35_train_physical_target_std
+  production_candidates: [gp_n64, gp_n128, gp_n256]
+  primary_seed: 0
+  minimum_relative_validation_improvement: 0.05
+  max_constraint_validation_rmse_ratio: 1.10
+  constraint_targets: [gain_db, ugbw_hz, phase_margin_deg, offset_v]
+  tie_break: validation_mean_nrmse_then_smaller_training_size
+  blind_veto:
+    max_mean_nrmse_ratio: 0.95
+    max_constraint_rmse_ratio: 1.10
+    max_valid_subgroup_point_false_passes: 0
+    full_population_numeric_false_passes_no_more_than_baseline: true
+    never_select_another_model_from_test: true
+  calibration: {alpha: 0.05, score: max_five_gp_standardized_residuals, default: opt_in_only}
+  optional_512: false
+  optional_512_reason: protect_3_specs_x5_seeds_formal_budget_first; reconsider_only_in_new_frozen_campaign
+optimization:
+  methods: [random, sobol, bo, bo_status]
+  seeds: [100, 101, 102, 103, 104]
+  search_budget: 24
+  shared_initial_points: 8
+  final_verification_budget: 1
+  base_spec_existing_cold_calls_reused: 500
+  new_two_specs_cold_attempt_cap: 1000
+  warm_methods: [bo, bo_status]
+  warm_search_budget: 24
+  warm_new_spec: medium
+  warm_new_spec_attempt_cap: 250
+  status_memory: {bandwidth: 0.3, exponent: 2}
+  deployment_minimum_paired_power_wins: 11
+  deployment_no_success_rate_regression: true
+  no_posthoc_spec_relaxation: true
+  algorithm_pilot_attempt_cap: 0
+  pilot_evidence: existing_frozen_state_memory_pilot_and_cold_warm_runs
+acceptance:
+  minimum_unique_agent_tasks: 30
+  agent_modes: [deterministic, plain, rag, rag_history]
+  agent_and_pvt_and_ui_attempt_cap: 214
+  calibration_not_automatic_production: true
+  no_paid_services: true

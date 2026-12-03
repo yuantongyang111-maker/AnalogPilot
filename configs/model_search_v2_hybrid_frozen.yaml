@@ -1,0 +1,15 @@
+# Second hypothesis after development-only negative R1; no new test labels exist.
+round: 2
+hypothesis: metric_specific_representations_avoid_single_kernel_constraint_regression
+source_development: experiments/model_search_v2/development.json
+source_selection_negative: experiments/model_search_v2/selection.json
+per_target_eligibility:
+  max_cv_rmse_ratio_vs_matern: 0.95
+  max_validation_rmse_ratio_vs_matern: 0.95
+  otherwise_keep_matern: true
+per_target_selection: validation_rmse_then_cv_rmse_then_fixed_variant_order
+overall_gates: unchanged_5percent_mean_improvement_and_1point10_constraint_rmse
+test: same56_unlabeled_preassigned_designs
+after_test: veto_only_never_reselect_or_retune
+refit_member_rules: same_fixed_hyperparameters_with_selected_target_map
+no_added_simulation_budget: true

@@ -1,0 +1,47 @@
+{
+  "count": 64,
+  "status_counts": {
+    "ok": 59,
+    "failed": 5
+  },
+  "failure_reasons": {
+    "Missing measurement: ugbw_hz": 5
+  },
+  "wall_s": 30.1614568,
+  "simulation_sum_s": 119.98291549999999,
+  "workers": 4,
+  "seed": 42,
+  "successful_designs": 59,
+  "unique_designs": 64,
+  "diagnostic_feasible_count": 24,
+  "diagnostic_only_specs": {
+    "gain_db_min": 80,
+    "ugbw_hz_min": 1000000.0,
+    "pm_deg_range": [
+      60,
+      120
+    ]
+  },
+  "metric_ranges": {
+    "gain_db": {
+      "min": 41.7184,
+      "max": 152.2
+    },
+    "ugbw_hz": {
+      "min": 54065.9,
+      "max": 25281500.0
+    },
+    "phase_margin_deg": {
+      "min": -168.682,
+      "max": 165.563
+    },
+    "power_mw": {
+      "min": 0.02842689755071,
+      "max": 3.385776822853
+    }
+  },
+  "pdk_hash": "4798daa6b838e57decf61563ccb5c384bb2cca447a14ee6bb3b4e382dceb50ae",
+  "circuit_hash": "27157bc84bc69ddb914c06f1fc1694a83a1f19ecaf4ea9094b27eea3f207f314",
+  "records_sha256": "6c3ef5cab22245e3ad75fb831caa390023bc808029621fdf4cb983dacc1cea17",
+  "gate": "QA pending; no automatic training authorization"
+}

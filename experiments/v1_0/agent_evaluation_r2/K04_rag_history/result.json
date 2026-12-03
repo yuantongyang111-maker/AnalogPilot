@@ -1,0 +1,30 @@
+{
+  "status": "model_format_error",
+  "raw_message": {
+    "role": "assistant",
+    "content": "本SMC测试台功耗由供电电流换算成mW的方法是：\\[ \\text{power\\_mw} = -VDD \\times i(\\text{vvdddc}) \\times 1000 \\]，其中电压单位为V，电流单位为A，乘以1000转换成mW。\n\n需要注意以下几点：\n1. 电压单位为V，电流单位为A。\n2. 不要把多个测试副本的总电流当作单个放大器的功耗。\n3. 功耗计算公式是本测试台定义，不能直接套用其他拓扑。\n\n以上信息来自知识库文件 `knowledge/eda_reference_v1.md` 中的描述。"
+  },
+  "usage": [
+    {
+      "prompt_tokens": 3265,
+      "completion_tokens": 149,
+      "total_tokens": 3414,
+      "inference_s": 3.746404699999971,
+      "raw_output": "本SMC测试台功耗由供电电流换算成mW的方法是：\\[ \\text{power\\_mw} = -VDD \\times i(\\text{vvdddc}) \\times 1000 \\]，其中电压单位为V，电流单位为A，乘以1000转换成mW。\n\n需要注意以下几点：\n1. 电压单位为V，电流单位为A。\n2. 不要把多个测试副本的总电流当作单个放大器的功耗。\n3. 功耗计算公式是本测试台定义，不能直接套用其他拓扑。\n\n以上信息来自知识库文件 `knowledge/eda_reference_v1.md` 中的描述。",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "real_llm_used": true,
+  "reported_as_verified_performance": false,
+  "claims": [],
+  "tool_attempts": 1,
+  "tool_errors": 1,
+  "mode": "rag_history",
+  "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+  "wall_s": 3.749505400075577,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\K04_rag_history",
+  "scope": "Knowledge/diagnosis only; never a release report. Quote membership is not semantic citation accuracy."
+}

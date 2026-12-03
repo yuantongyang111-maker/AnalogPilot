@@ -1,0 +1,19 @@
+{
+  "kind": "validate",
+  "mode": "deterministic",
+  "tool_result": {
+    "status": "error",
+    "error_type": "ValueError",
+    "error": "Unknown parameters: ['unknown_parameter']"
+  },
+  "real_calls": 0,
+  "real_llm_used": false,
+  "usage": [],
+  "tool_attempts": 1,
+  "tool_errors": 0,
+  "tool_events": [],
+  "wall_s": 0.43233239999972284,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\P05_deterministic",
+  "reported_as_verified_performance": false,
+  "note": "An expected illegal-parameter rejection is correct handling, not a legal feasible circuit."
+}

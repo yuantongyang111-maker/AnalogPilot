@@ -1,0 +1,9 @@
+{
+  "facts": [
+    true,
+    true,
+    false
+  ],
+  "scope": "Literal frozen rubric only, not expert semantic accuracy",
+  "answer": "测量分类C，证据原因：no_unity_gain_crossing_in_swept_range。检查缺失/多次交越和原始AC波形，不填0、不只取第一次交越声称稳定。保留原始日志与波形；任何重试都计入真实仿真预算。"
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01T00:11:55.1781730+08:00",
+  "cpu": {
+    "Name": "AMD Ryzen 9 7900X 12-Core Processor            ",
+    "NumberOfCores": 12,
+    "NumberOfLogicalProcessors": 24
+  },
+  "os": {
+    "Caption": "Microsoft Windows 10 专业版",
+    "Version": "10.0.19045",
+    "TotalVisibleMemorySize": 49477664,
+    "FreePhysicalMemory": 17285724
+  }
+}

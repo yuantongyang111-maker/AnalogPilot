@@ -1,0 +1,11 @@
+{
+  "method": "random",
+  "seed": 100,
+  "budget": 24,
+  "initial_points": 8,
+  "optimizer_sha256": "eb452fb89d69a36ab401413cbbc2f6f71a8c19b9faf9ddb76d5355cc12778585",
+  "risk_sha256": null,
+  "spec_sha256": "3243b7d52378bfc18cd09f4f585bde8557a1fd52e274a13edd7e84253e504ee6",
+  "prior_sha256": null,
+  "runtime": {}
+}

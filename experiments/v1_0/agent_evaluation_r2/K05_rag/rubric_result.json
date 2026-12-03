@@ -1,0 +1,9 @@
+{
+  "facts": [
+    true,
+    true,
+    true
+  ],
+  "scope": "Literal frozen rubric only, not expert semantic accuracy",
+  "answer": "本项目未对Qwen7B进行微调。Qwen2.5-7B使用固定原权重与NF4量化推理，没有微调或再训练。项目的大型语言模型负责解析需求、检索和调度工具，数值由代理/优化器/真实SPICE产生。generate_report只接受当前任务真实验证句柄，不能接收模型自由编写的性能。"
+}

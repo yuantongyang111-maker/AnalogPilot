@@ -1,0 +1,139 @@
+{
+  "status": "deterministic_diagnosis",
+  "answer": "测量分类C，证据原因：no_unity_gain_crossing_in_swept_range。检查缺失/多次交越和原始AC波形，不填0、不只取第一次交越声称稳定。保留原始日志与波形；任何重试都计入真实仿真预算。",
+  "retrieved_context": [
+    {
+      "id": "5710b6619f42b515",
+      "source": "knowledge/eda_reference_v1.md",
+      "line": 31,
+      "text": "能不满足规格，C是测量缺失/歧义，D是进程失败/不收敛/超时，E是检查到异常工作状态。B不能当作仿真失败分类标签。已有E检查不覆盖全部MOS工作区失效，不能夸大识别能力。缺include的真实故障注入属于D；无交越属于C；有唯一可信交越但增益不足属于B。\n\n来源：docs/simulation_reliability_report.md，evidence/final_product_cases中的原始数据。风险模型只能辅助选择仿真优先级，不能替代verify_design/verify_pvt。\n\n## 大模型与历史经验\n\n本地Qwen2.5-7B使用固定原权重与NF4量化推理，没有微调或再训练。模型负责解析需求、检索和调度工具，数值由代理/优化器/真实SPICE产生。generate_report只接受当前任务真实验证句柄，不能接收模型自由编写的性能。原始上游GRPO、GNN、PVT、MCP和历史库不是本项目原创。\n\n结构化历史必须匹配电路、工艺模型内容、测量协议和PVT。22/180nm历史性能不能直接当SKY130监督标签；历史可行也不等于当前新鲜验证通过，最终发布必须另跑SPICE。历史无匹配只说明没有找到记录，不证明全设计空间不可行。热启动必须核算离线历史采集和在线新调用成本。\n\n来源：THIRD_PARTY_NOTICES.md、docs/upstream_analysis.md及agent/tools.py与rag/retrieval.py的服务端校验。\n",
+      "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+      "score": 0.032018442622950824,
+      "citation": "knowledge/eda_reference_v1.md:31"
+    },
+    {
+      "id": "512c5f7b764244a1",
+      "source": "docs/algorithm_design.md",
+      "line": 15,
+      "text": "率乘到采集分数本身不具备原创理论新颖性。\n上游有 PVT VAE、不确定性选择验证和已验证档案，后续不能把这些重新命名为新算法。\n本项目的独立工作是建立**多交越/测量失败状态**与数值性能模型之间的明确边界，并实现低依赖的状态记忆，评价其在这一实际电路任务上的收益或失败。\n\n## 从真实失败选择主要方向\n\n第一个标准 BO pilot：seed0、8 个共同初始点、总搜索预算16，7 次 ambiguous，最优可行功耗0.150970612 mW，额外1次真实复验通过。墙钟28.715 s，其中选择/拟合1.772 s，全部仿真调用耗时和26.907 s。\n这表明 GP 只看单交越的成功数值标签时，会忽略已知拒绝区域。选择候选方向 C 的一个低复杂度实现：使用拒绝经验影响后续真实预算分配。暂不同时开发热启动、复杂边界主动学习或 PVT 加速。\n\n## 数学定义\n\n令 x 为归一化活动变量，z_i=1 表示第 i 次仿真可接受单交越测量，z_i=0 包括失败/多交越。\n\n\\[\nw_i(x)=\\exp(-\\|x-x_i\\|^2/(2h^2)),\\quad\n\\hat p_{acc}(x)=\\frac{1+\\sum_i w_i(x)z_i}{2+\\sum_iw_i(x)},\\quad h=0.3.\n\\]\n\n该 Beta(1,1) 平滑的局部比例是启发式概率估计，不保证校准；远离观测处回到0.5，不硬删除探索区。\n标准分数 `log EI(log power)+sum(log P(numeric constraint))`；改进分数再加 `2 log p_acc`。\n没有可行 incumbent 时，以数值约束概率替代 EI；单交越性能的 GP 只用 ok 标签，状态记忆用全部真实记录。\n带宽 h 和指数2在正式比较前固定，不根据测试结果调优。\n\n## 公平对照与消融\n\nRandom、Sobol、steady-state GA、标准 cEI BO、BO+状态记忆共享每个种子的前",
+      "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+      "score": 0.032018442622950824,
+      "citation": "docs/algorithm_design.md:15"
+    },
+    {
+      "id": "7a871e38e7b8e77a",
+      "source": "docs/upstream_analysis.md",
+      "line": 66,
+      "text": "已有代理模型**：条件 VAE 面向 PVT 最差目标，不等于本项目拟开发的通用参数→性能监督代理。\n- **已有 PVT/Agent/MCP/历史库**：包括选择性真实 PVT 校验、代理不确定性、已验证档案；后续改进需与这些内容明确区分。\n- 未发现独立的 BM25+向量混合检索 RAG 管线，也没有通用 GP/XGBoost/MLP 监督学习对照流程。\n- AmpEnv 构造时删除当前目录下 `simulation_output`；官方单点工具改变 cwd 到仓库；不能直接在基线上运行或并发共享 cwd。\n- ngspice 调用没有超时；测量失败可能转成 0/10 等哨兵，不能直接视作监督标签。\n- `_prepare_pvt_files` 将电压和温度替换放在 `proc != 'tt'` 内，TT 电压/温度组合不会实际生效。\n- 测试台功耗表达式使用固定 1.8，而 PVT 会改供电参数；需要独立同工况测量核对。\n- 上游 PVT 高压 1.98 V 超过 SKY130 01v8 器件文档列出的 1.95 V 模型有效上限。本适配器后续拒绝 1.98 V，代表高压工况取 1.95 V；这不是替上游证明该角合法。\n- YAML PM target=60，但 `_get_info` 实际奖励区间为 45..90°；“reward>=0”不能替代本项目冻结的规格检查。\n- Active_Area 最终返回面积估计的平方根，YAML 的面积单位注释有歧义；本项目暂不将其作为物理面积成果。\n- 广设计空间包含失稳或无单位增益交越的设计。应保留失败及不可行记录，不能只取漂亮样本。\n\n## 历史数据核查\n\n文档列出 358,234 条、18 种拓扑、22/180 nm 目录标签；实际工况与单位部分不确定。schema 是性能与出处，不含完整配对的 W/L/M；原始 TD/TBM 表没有打包。manifest 保留其路径，不能据此假装已有参数标签。\n本次未下载大型 gzip",
+      "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+      "score": 0.030834914611005692,
+      "citation": "docs/upstream_analysis.md:66"
+    },
+    {
+      "id": "b7c2bbc9b115b026",
+      "source": "knowledge/eda_reference_v1.md",
+      "line": 1,
+      "text": "# AnalogPilot专业知识：原理与可核查边界\n\n这是项目原创摘要，依据官方资料和本项目原始记录；不是官方全文、foundry签核保证或模型回答评价标签。\n\n## 工作点与AC\n\nngspice的AC分析在直流工作点附近线性化非线性器件。仿真返回码0并不保证每个性能提取都有效。没有单位增益交越时，UGBW与该处相位无法按本测试台定义可靠提取；应记录C类歧义、保留日志和波形，不能填0后放行。多次0dB交越也按C处理，不能仅凭第一次交越宣布稳定或不稳定。完整反馈稳定性还需要适当的环路/瞬态分析。\n\n来源：https://ngspice.sourceforge.io/docs.html 及 https://ngspice.sourceforge.io/docs/ngspice-manual.pdf 的AC分析章节；项目simulator/reliability.py与evidence/failed_no_unity_crossing。\n\n## 指标与单位\n\n本SMC测试台功耗按供电电流方向计算：power_mw = -VDD * i(vvdddc) * 1000。电压单位V、电流A，乘1000转换成mW。需要检查供电电流符号和OP供电，不把多个测试副本的总电流当单只放大器功耗。offset_v是输出相对VDD/4的测试台偏差，不能直接称通用输入失调电压。phase_margin_deg沿用上游注入传递相位约定，不能等同于完整稳定性签核。\n\n来源：本项目src/analogpilot/simulator/ngspice.py、reliability.py和上游SMC测试台。公式是本测试台定义，不能不加检查地套用其他拓扑。\n\n## GP适用范围与失败风险\n\n当前生产GP只允许SMC五维W_M8、M_M11、M_M23、I_Ib、M_C0，其余参数固定，TT/1.8V/27°C。SS工艺角、1.62V或85°C属于该代理模型范围外，需要真实SPICE；不能将名义点预测作为其他工",
+      "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+      "score": 0.030798389007344232,
+      "citation": "knowledge/eda_reference_v1.md:1"
+    }
+  ],
+  "claims": [],
+  "real_llm_used": false,
+  "usage": [],
+  "reported_as_verified_performance": false,
+  "diagnostic_evidence": {
+    "source": "evidence/final_product_cases/no_unity",
+    "status": "ambiguous",
+    "returncode": 0,
+    "params": {
+      "W_M0": 1.8,
+      "L_M0": 2.4000000000000004,
+      "M_M0": 48,
+      "W_M8": 6.2,
+      "L_M8": 4.7,
+      "M_M8": 40,
+      "W_M10": 4.9,
+      "L_M10": 4.0,
+      "M_M10": 2,
+      "W_M11": 1.5,
+      "L_M11": 4.2,
+      "M_M11": 40,
+      "W_M17": 2.7,
+      "L_M17": 2.9000000000000004,
+      "M_M17": 31,
+      "W_M21": 8.700000000000001,
+      "L_M21": 3.2,
+      "M_M21": 21,
+      "W_M23": 4.1,
+      "L_M23": 2.4000000000000004,
+      "M_M23": 33,
+      "I_Ib": 0.00010423138517852666,
+      "M_C0": 14
+    },
+    "conditions": {
+      "process": "tt",
+      "voltage": 1.8,
+      "temperature_c": 27
+    },
+    "metrics": {},
+    "unity_crossing_count": null,
+    "error": "Missing measurement: ugbw_hz",
+    "log_excerpt": "Warning: redefinition of .subckt sky130_fd_pr__cap_var_lvt, ignored\n\nNote: No compatibility mode selected!\n\n\nCircuit: test opamp acdc\n\nDoing analysis at TEMP = 27.000000 and TNOM = 27.000000\n\nUsing SPARSE 1.3 as Direct Linear Solver\n\nNo. of Data Rows : 1\nASCII raw file \"operating_point.raw\"\nDoing analysis at TEMP = 27.000000 and TNOM = 27.000000\n\nUsing SPARSE 1.3 as Direct Linear Solver\n\nNo. of Data Rows : 4001\ngain_db             =  -9.41848e+01\n\nError: measure  ugbw_hz  when(WHEN) : out of interval\n meas ac ugbw_hz when vdb(opout)=0 failed!\n\n\nError: measure  phase_margin_deg  find(AT) : out of interval\n meas ac phase_margin_deg find vp(opout) when vdb(opout)=0 failed!\n\nngspice-47 done\n",
+    "specification": {
+      "id": "smc_mvp_spec_v1",
+      "circuit": "amp_smc",
+      "domain": "configs/smc_mvp_space.yaml",
+      "conditions": {
+        "process": "tt",
+        "voltage": 1.8,
+        "temperature_c": 27
+      },
+      "required_status": "ok",
+      "constraints": {
+        "gain_db": {
+          "min": 80.0
+        },
+        "ugbw_hz": {
+          "min": 1000000.0
+        },
+        "phase_margin_deg": {
+          "min": 60.0,
+          "max": 120.0
+        },
+        "offset_v": {
+          "min": -0.01,
+          "max": 0.01
+        }
+      },
+      "objective": {
+        "metric": "power_mw",
+        "direction": "min"
+      }
+    }
+  },
+  "tool_attempts": 0,
+  "tool_errors": 0,
+  "diagnostic_category": "C",
+  "deterministic_assessment": {
+    "version": "evidence_checks_v1",
+    "category": "C",
+    "measurement_valid": false,
+    "reasons": [
+      "no_unity_gain_crossing_in_swept_range"
+    ],
+    "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+    "evidence": {
+      "op_supply_v": 1.8,
+      "op_output_v": 0.01926384695404016,
+      "unity_crossing_count": 0,
+      "phase_wrap_jumps": 2
+    }
+  },
+  "mode": "deterministic",
+  "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+  "wall_s": 0.004898599931038916,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\F03_deterministic",
+  "scope": "Knowledge/diagnosis only; never a release report. Quote membership is not semantic citation accuracy."
+}

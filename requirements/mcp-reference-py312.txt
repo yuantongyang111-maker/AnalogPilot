@@ -1,0 +1,2 @@
+# Optional separate tools/mcp_py312 target: keep v1 FastMCP for unchanged upstream server.
+mcp==1.26.0

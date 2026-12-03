@@ -1,0 +1,23 @@
+{
+  "role": "training",
+  "attempts": 260,
+  "target": 221,
+  "selected_n": 221,
+  "status_counts": {
+    "ok": 221,
+    "ambiguous": 39
+  },
+  "category_counts": {
+    "B": 67,
+    "A": 154,
+    "C": 39
+  },
+  "new_calls_this_invocation": 260,
+  "wall_s_this_invocation": 129.04921530000865,
+  "simulation_elapsed_sum_s": 492.5176386013627,
+  "records_sha256": "751b4b1c3247df390ea031c9e2884509a5ca6e279817966118d812173d266eff",
+  "selected_sha256": "0f81ae60e9fb1ab4ba250979c8ac7c332d5ff3cc49908d1a01486d27aadc5590",
+  "target_met": true,
+  "frozen_selection_sha256": null,
+  "frozen_calibration_sha256": null
+}

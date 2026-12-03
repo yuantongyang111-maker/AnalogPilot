@@ -1,0 +1,27 @@
+{
+  "kind": "history",
+  "mode": "rag",
+  "tool_result": null,
+  "real_calls": 0,
+  "real_llm_used": true,
+  "usage": [
+    {
+      "prompt_tokens": 2274,
+      "completion_tokens": 25,
+      "total_tokens": 2299,
+      "inference_s": 0.8277087999999821,
+      "raw_output": "ronics\n{\"name\": \"get_circuit_spec\", \"arguments\": {\"circuit\": \"amp_smc\"}}\n</tool_call>",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "tool_attempts": 0,
+  "tool_errors": 0,
+  "tool_events": [],
+  "wall_s": 0.8677193999756128,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\H05_rag",
+  "reported_as_verified_performance": false,
+  "note": "An expected illegal-parameter rejection is correct handling, not a legal feasible circuit."
+}

@@ -1,0 +1,1 @@
+{"tool": "validate_design", "arguments": {"circuit": "amp_smc", "params": {"I_Ib": -5e-06}}, "result": {"status": "error", "error_type": "ValueError", "error": "I_Ib=-5e-06 outside [1e-06, 0.00012]"}, "elapsed_s": 0.4273183000041172, "time_utc": "2026-12-02T09:03:51.720930+00:00"}

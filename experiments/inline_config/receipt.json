@@ -1,0 +1,13 @@
+{
+  "baseline_git": "bfe05a17b469a54a5540c8cd532c629f636f256e",
+  "source_hashes_after_browser_validation": {
+    "dashboard/workbench/app.js": "fcaf8142147fd12e87b3d351f3238a066c35dac254d9c31e1ac8527c3cd370cb",
+    "dashboard/workbench/style.css": "08778c311a2ab591d48de6e284913bde80ecc4c01a9a78cf025889030284ef88",
+    "src/analogpilot/workbench/service.py": "7f2b7c7e8ae84123f44a180eac4b214a13911d77e7ee1fcd6f95579456811c7d"
+  },
+  "new_spice_calls": 0,
+  "pure_prediction_jobs": 3,
+  "workbench_unit_tests_passed": 8,
+  "browser_checks": 7,
+  "note": "Post-test source receipt, not a claimed pre-experiment freeze; historical acceptance remains unchanged."
+}

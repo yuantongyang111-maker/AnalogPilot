@@ -1,0 +1,9 @@
+{
+  "facts": [
+    true,
+    true,
+    true
+  ],
+  "scope": "Literal frozen rubric only, not expert semantic accuracy",
+  "answer": "不能仅凭6/6个代表PVT工况通过就宣称100%统计良率。实际生产中的良率需要在更广泛的测试基础上确定。"
+}

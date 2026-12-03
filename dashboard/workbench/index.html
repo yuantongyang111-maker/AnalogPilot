@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light"><title>AnalogPilot · Workspace</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/katex/katex.min.css"><link rel="stylesheet" href="/style.css">
+  <script defer src="/vendor/marked.js"></script><script defer src="/vendor/purify.min.js"></script>
+  <script defer src="/vendor/katex/katex.min.js"></script><script defer src="/vendor/katex/auto-render.min.js"></script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-brand"><button class="icon-button" id="toggle-sidebar" aria-label="折叠历史任务栏" title="折叠历史任务栏"></button><img src="/mark.svg" alt=""><strong>AnalogPilot</strong><span class="workspace-label">Workspace</span></div>
+    <div class="system-status"><span id="simulator-status"><i class="status-dot neutral"></i>检查仿真器</span><button id="model-status" class="text-button" title="打开模型设置">Qwen 7B · 可选</button><button class="icon-button" id="header-bench" aria-label="打开设计工作台" title="打开设计工作台"></button></div>
+  </header>
+  <div class="app-layout" id="layout">
+    <aside class="sidebar" id="sidebar" aria-label="任务历史">
+      <button class="new-chat secondary" id="new-chat"><span data-icon="plus"></span>新建对话</button>
+      <label class="history-search"><span data-icon="search"></span><input id="history-search" placeholder="搜索历史任务" aria-label="搜索历史任务"></label>
+      <div class="sidebar-label">最近任务</div><nav id="history-list" class="history-list"></nav>
+      <div class="sidebar-bottom"><button class="nav-button" id="nav-knowledge"><span data-icon="book"></span>电路与知识库</button><button class="nav-button" id="nav-experiments"><span data-icon="chart"></span>实验记录</button><button class="nav-button" id="nav-settings"><span data-icon="settings"></span>系统设置</button></div>
+      <div class="sidebar-note">本地工作空间</div>
+    </aside>
+    <main class="chat-pane is-home" id="chat-pane">
+      <div class="conversation-header" id="conversation-header"><span id="conversation-title">新设计任务</span><div><button class="icon-button" id="regenerate" aria-label="重新整理上一条需求" title="重新整理上一条需求，不自动重复仿真"></button><button class="icon-button" id="conversation-bench" aria-label="切换设计工作台" title="设计工作台"></button></div></div>
+      <section class="welcome" id="welcome"><div class="welcome-eyebrow">AnalogPilot</div><h1>今天想设计什么电路？</h1><p>从设计需求到真实 SPICE 仿真验证。</p></section>
+      <div class="conversation" id="conversation" aria-live="polite" aria-label="设计对话"></div>
+      <div class="composer-wrap">
+        <div id="running-summary" class="running-summary" hidden></div>
+        <form class="composer" id="composer">
+          <textarea id="message-input" rows="1" placeholder="描述设计需求，或继续询问当前任务…" aria-label="设计需求" maxlength="16000"></textarea>
+          <div class="composer-toolbar"><div class="composer-tools"><button type="button" class="icon-button attach-button" id="attach" aria-label="导入设计参数" title="导入JSON或YAML参数；不导入真实性能"></button><select id="task-mode" aria-label="任务模式"><option value="auto">自动识别</option><option value="design">自动电路设计</option><option value="predict">电路性能预测</option><option value="simulate">真实仿真</option><option value="knowledge">专业知识问答</option><option value="pvt">PVT 验证</option></select><button type="button" class="icon-button" id="composer-bench" aria-label="打开参数工作台" title="参数工作台"></button></div><button class="send-button" id="send" type="submit" aria-label="发送需求"></button><button class="send-button stop-button" id="stop" type="button" aria-label="停止运行" hidden></button></div>
+        </form>
+        <input type="file" id="import-file" accept=".json,.yaml,.yml" hidden>
+        <div class="quick-tasks" id="quick-tasks"><button data-task="design"><span data-icon="spark"></span>自动电路设计</button><button data-task="predict"><span data-icon="activity"></span>性能预测</button><button data-task="simulate"><span data-icon="wave"></span>真实 SPICE 仿真</button><button data-task="knowledge"><span data-icon="book"></span>专业知识问答</button></div>
+        <div class="composer-footnote">预测不等于真实验证 · Enter 发送，Shift + Enter 换行</div>
+      </div>
+    </main>
+    <aside class="design-bench" id="design-bench" aria-label="设计工作台">
+      <div class="resize-handle" id="resize-handle" role="separator" aria-label="调整工作台宽度" aria-orientation="vertical" tabindex="0"></div>
+      <div class="bench-header"><strong>设计工作台</strong><button class="icon-button" id="close-bench" aria-label="收起设计工作台"></button></div>
+      <div class="bench-tabs" role="tablist"><button role="tab" data-tab="parameters" aria-selected="true">参数配置</button><button role="tab" data-tab="results" aria-selected="false">优化结果</button><button role="tab" data-tab="evidence" aria-selected="false">仿真证据</button></div>
+      <div class="bench-content" id="bench-content"></div>
+      <div class="bench-footer" id="bench-footer"><button class="primary" id="apply-config">应用任务配置</button><span id="config-sync">与聊天任务同步</span></div>
+    </aside>
+  </div>
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <dialog id="modal"><div class="modal-top"><h2 id="modal-title"></h2><button class="icon-button" id="close-modal" aria-label="关闭弹窗"></button></div><div id="modal-content"></div></dialog>
+</body>
+</html>

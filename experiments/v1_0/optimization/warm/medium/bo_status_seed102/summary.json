@@ -1,0 +1,26 @@
+{
+  "method": "bo_status",
+  "seed": 102,
+  "budget": 24,
+  "initial_points": 8,
+  "real_simulation_calls": 25,
+  "prior_data_calls": 64,
+  "prior_dataset": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\prior64.jsonl",
+  "unamortized_total_calls": 89,
+  "failed_or_ambiguous": 12,
+  "feasible_count": 11,
+  "best_power_mw": 0.1374730932267,
+  "verified_feasible": true,
+  "model_and_selection_s": 7.76160009985324,
+  "wall_s": 54.85314419993665,
+  "simulation_elapsed_sum_s": 46.907506100367755,
+  "spec_sha256": "81322bbe6419109653b72a0cac36e82fab8b61622b555c40a4359e4962fcaa7a",
+  "domain_sha256": "c57a63b6f7469f73b8f20aa0a353b5fca63c7d0972e60c58429a56adaca157c5",
+  "scenario": "warm_history",
+  "resumed": false,
+  "risk_model": null,
+  "status_counts": {
+    "ok": 12,
+    "ambiguous": 12
+  }
+}

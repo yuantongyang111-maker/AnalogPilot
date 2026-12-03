@@ -1,0 +1,10 @@
+{
+  "stopped_at": "2026-12-02T16:49:37.4391877+08:00",
+  "worker_pids": [
+    30364
+  ],
+  "reason": "Withdrawn formal agent evaluation: executor accepted9search while immutable intent budget8. Correctness fix, not favorable prompt/model retuning.",
+  "original_run_preserved": true,
+  "evaluator_pid": 52612,
+  "no_spice_child_at_stop": true
+}

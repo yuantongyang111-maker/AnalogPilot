@@ -1,0 +1,746 @@
+{
+  "results": [
+    {
+      "method": "bo_matern",
+      "seed": 200,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 3,
+      "statuses": {
+        "ambiguous": 3
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "matern",
+        "matern",
+        "matern",
+        "matern"
+      ],
+      "model_and_selection_s": 20.102408900042064,
+      "wall_s": 27.339350300026126,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 6.699125400045887,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 6.969643499935046,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 6.294408299960196,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "de_matern",
+      "seed": 200,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 2,
+      "statuses": {
+        "ambiguous": 2,
+        "ok": 1
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "matern",
+        "matern",
+        "matern",
+        "matern"
+      ],
+      "model_and_selection_s": 19.860772099928,
+      "wall_s": 27.347947699949145,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 6.677261899923906,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 6.98714750004001,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 5.884031800087541,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 257
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "de_selected",
+      "seed": 200,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 3,
+      "statuses": {
+        "ambiguous": 3
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "residual_rbf",
+        "residual_rbf",
+        "residual_rbf",
+        "matern"
+      ],
+      "model_and_selection_s": 29.416331400047056,
+      "wall_s": 36.7570490000071,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 9.772605000063777,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 9.750018099904992,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 9.396795899956487,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "bo_matern",
+      "seed": 201,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 3,
+      "statuses": {
+        "ambiguous": 3
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "matern",
+        "matern",
+        "matern",
+        "matern"
+      ],
+      "model_and_selection_s": 18.385725300060585,
+      "wall_s": 25.75091289996635,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 6.1956842000363395,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 5.830768799991347,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 6.251019499963149,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "de_matern",
+      "seed": 201,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 2,
+      "statuses": {
+        "ambiguous": 2,
+        "ok": 1
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "matern",
+        "matern",
+        "matern",
+        "matern"
+      ],
+      "model_and_selection_s": 18.193843099987134,
+      "wall_s": 25.620554400025867,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 6.136937199975364,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 5.685236599994823,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 6.0145075001055375,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 257
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "de_selected",
+      "seed": 201,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 3,
+      "statuses": {
+        "ambiguous": 3
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "residual_rbf",
+        "residual_rbf",
+        "residual_rbf",
+        "matern"
+      ],
+      "model_and_selection_s": 30.707890499965288,
+      "wall_s": 37.90753850003239,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 10.241832799976692,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 9.729137500049546,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 10.249238699907437,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "bo_matern",
+      "seed": 202,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 2,
+      "statuses": {
+        "ok": 1,
+        "ambiguous": 2
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "matern",
+        "matern",
+        "matern",
+        "matern"
+      ],
+      "model_and_selection_s": 15.428484599920921,
+      "wall_s": 22.58743830001913,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 5.678124199970625,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 4.651853399933316,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 257
+        },
+        {
+          "step": 3,
+          "fit_s": 4.98542839998845,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 257
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "de_matern",
+      "seed": 202,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 3,
+      "statuses": {
+        "ambiguous": 3
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "matern",
+        "matern",
+        "matern",
+        "matern"
+      ],
+      "model_and_selection_s": 17.127426100196317,
+      "wall_s": 24.506852800026536,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 5.771691800095141,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 5.280671500018798,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 5.736424300004728,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 256
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "de_selected",
+      "seed": 202,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 3,
+      "statuses": {
+        "ambiguous": 3
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "residual_rbf",
+        "residual_rbf",
+        "residual_rbf",
+        "matern"
+      ],
+      "model_and_selection_s": 28.28550220001489,
+      "wall_s": 35.549943699967116,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 9.490132300066762,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 9.39965909998864,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 8.945744799915701,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "bo_matern",
+      "seed": 203,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 3,
+      "statuses": {
+        "ambiguous": 3
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "matern",
+        "matern",
+        "matern",
+        "matern"
+      ],
+      "model_and_selection_s": 14.298033099854365,
+      "wall_s": 21.635829200036824,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 5.27007140009664,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 4.180300600011833,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 4.734599299961701,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "de_matern",
+      "seed": 203,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 3,
+      "statuses": {
+        "ambiguous": 3
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "matern",
+        "matern",
+        "matern",
+        "matern"
+      ],
+      "model_and_selection_s": 14.48008090001531,
+      "wall_s": 21.754916499950923,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 4.66752150002867,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 4.167656599893235,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 5.3139060999965295,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 256
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "de_selected",
+      "seed": 203,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 3,
+      "statuses": {
+        "ambiguous": 3
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "residual_rbf",
+        "residual_rbf",
+        "residual_rbf",
+        "matern"
+      ],
+      "model_and_selection_s": 24.397856099996716,
+      "wall_s": 31.510573799954727,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 7.934487399994396,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 7.944417900056578,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 8.088437700062059,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "bo_matern",
+      "seed": 204,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 3,
+      "statuses": {
+        "ambiguous": 3
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "matern",
+        "matern",
+        "matern",
+        "matern"
+      ],
+      "model_and_selection_s": 14.029748599976301,
+      "wall_s": 21.246222399990074,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 4.870879899943247,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 4.45132539991755,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 4.597179000033066,
+          "model": "bo_matern",
+          "member_fits": 1,
+          "training_n": 256
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "de_matern",
+      "seed": 204,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1138068776307,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 2,
+      "statuses": {
+        "ambiguous": 2,
+        "ok": 1
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "matern",
+        "matern",
+        "matern",
+        "matern"
+      ],
+      "model_and_selection_s": 14.028635899885558,
+      "wall_s": 21.437232799944468,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 4.619183799950406,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 4.802990399999544,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 4.288688800064847,
+          "model": "de_matern",
+          "member_fits": 1,
+          "training_n": 257
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    },
+    {
+      "method": "de_selected",
+      "seed": 204,
+      "search_calls": 3,
+      "real_calls": 4,
+      "verified_feasible": true,
+      "best_power_mw": 0.1576821239998,
+      "initial_prior_best_mw": 0.1576821239998,
+      "failed_or_ambiguous": 3,
+      "statuses": {
+        "ambiguous": 3
+      },
+      "prior_records": 295,
+      "shared_offline_history_not_free": true,
+      "target_variants": [
+        "matern",
+        "residual_rbf",
+        "residual_rbf",
+        "residual_rbf",
+        "matern"
+      ],
+      "model_and_selection_s": 25.755652599968016,
+      "wall_s": 32.624007800011896,
+      "fits": [
+        {
+          "step": 1,
+          "fit_s": 9.236533100018278,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        },
+        {
+          "step": 2,
+          "fit_s": 8.630894000059925,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        },
+        {
+          "step": 3,
+          "fit_s": 7.42496120010037,
+          "model": "de_selected",
+          "member_fits": 2,
+          "training_n": 256
+        }
+      ],
+      "source_sha256": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+      "scope": "Three adaptive warm calls plus fresh final, five seeds, one frozen nominal spec; not a cold-start or universal win claim"
+    }
+  ],
+  "actual_calls": 60,
+  "all_failures_retained": true,
+  "freeze_sha256": "9c6470e1f2e0f4a7a584051b13ffd0303e6211580e62e702e5341e547f78693e"
+}

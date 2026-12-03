@@ -1,0 +1,40 @@
+{
+  "result_state": "INVALID_REQUEST",
+  "extraction": {
+    "request": "帮我设计高增益、低功耗的放大器，具体指标还不清楚。",
+    "message": {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "local_107_0",
+          "type": "function",
+          "function": {
+            "name": "submit_spec",
+            "arguments": "{\"is_supported\": false, \"reason\": \"用户未提供明确的设计要求\", \"circuit\": null, \"gain_db_min\": null, \"ugbw_hz_min\": null, \"phase_margin_min\": null, \"offset_abs_max_v\": null, \"process\": null, \"voltage\": null, \"temperature_c\": null, \"power_mw_max\": null, \"max_real_calls\": null, \"pvt_conditions\": null, \"needs_clarification\": true}"
+          }
+        }
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1087,
+      "completion_tokens": 114,
+      "total_tokens": 1201,
+      "inference_s": 2.69230970000001,
+      "raw_output": "<tool_call>\n{\"name\": \"submit_spec\", \"arguments\": {\"is_supported\": false, \"reason\": \"用户未提供明确的设计要求\", \"circuit\": null, \"gain_db_min\": null, \"ugbw_hz_min\": null, \"phase_margin_min\": null, \"offset_abs_max_v\": null, \"process\": null, \"voltage\": null, \"temperature_c\": null, \"power_mw_max\": null, \"max_real_calls\": null, \"pvt_conditions\": null, \"needs_clarification\": true}}\n</tool_call>",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    },
+    "status": "unsupported",
+    "fields": {
+      "is_supported": false,
+      "reason": "用户未提供明确的设计要求",
+      "needs_clarification": true
+    },
+    "intent": null,
+    "reason": "用户未提供明确的设计要求"
+  },
+  "real_llm_used": true
+}

@@ -1,0 +1,2 @@
+# Optional independently verified Windows artifact; use --no-deps --require-hashes.
+bitsandbytes==0.45.5 --hash=sha256:ed1c61b91d989d6a33fd05737d6edbf5086d8ebc89235ee632c7a19144085da2

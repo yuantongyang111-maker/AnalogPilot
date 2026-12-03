@@ -1,0 +1,1 @@
+{"tool": "validate_design", "arguments": {"circuit": "amp_smc", "params": {"W_M8": 1000}}, "result": {"status": "error", "error_type": "ValueError", "error": "W_M8=1000.0 outside [0.5, 10.0]"}, "elapsed_s": 0.4280736999353394, "time_utc": "2026-12-02T09:04:04.059262+00:00"}

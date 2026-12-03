@@ -1,0 +1,3609 @@
+{
+  "updated_utc": "2026-12-02T15:44:09.593651+00:00",
+  "attempts": [
+    {
+      "run_id": "ada2f3b56dfd_7a76d6fd",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\ada2f3b56dfd_7a76d6fd",
+      "started_utc": "2026-12-02T14:26:17.863478+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 2.0375405000522733,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4428284261887256,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 2205713.9302989,
+          "unwrapped_phase_at_crossing_deg": 89.1444765581407
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "449d0219712a_fdbf642d",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\449d0219712a_fdbf642d",
+      "started_utc": "2026-12-02T14:26:19.904762+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7314931000582874,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4490875189831058,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "083ea30b6767_0e13cf86",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\083ea30b6767_0e13cf86",
+      "started_utc": "2026-12-02T14:26:21.639312+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6846660999581218,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4476201218398046,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1720318.9619006356,
+          "unwrapped_phase_at_crossing_deg": 89.1508478215272
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "741ba5d87350_98df5b3f",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\741ba5d87350_98df5b3f",
+      "started_utc": "2026-12-02T14:26:23.328882+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7285928999772295,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.446865761076424,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1611574.7405437417,
+          "unwrapped_phase_at_crossing_deg": 89.1699960579722
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "73ce6559962a_2ddfc414",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\73ce6559962a_2ddfc414",
+      "started_utc": "2026-12-02T14:26:25.061977+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.705110700102523,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4475057227627985,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 6083023.560943877,
+          "unwrapped_phase_at_crossing_deg": 87.20099298845301
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "503d743399ae_8ba11ba5",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\503d743399ae_8ba11ba5",
+      "started_utc": "2026-12-02T14:26:26.771974+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7132004000013694,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4483603539613341,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1796991.415843652,
+          "unwrapped_phase_at_crossing_deg": 89.06110536225759
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "c1a6a4353ed3_df9d306b",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\c1a6a4353ed3_df9d306b",
+      "started_utc": "2026-12-02T14:26:28.488405+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.815543600008823,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4496485507988837,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1658765.1275425213,
+          "unwrapped_phase_at_crossing_deg": 88.10213669509992
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "0ebac42dc849_69812a7a",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\0ebac42dc849_69812a7a",
+      "started_utc": "2026-12-02T14:26:30.308253+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7509554999414831,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4414826075679343,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 2157697.6060868585,
+          "unwrapped_phase_at_crossing_deg": 88.99483683873028
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "6e63f6437dd8_a7aa52b7",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\6e63f6437dd8_a7aa52b7",
+      "started_utc": "2026-12-02T14:26:32.064517+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6914649000391364,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4468883477300096,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1292874.2146570077,
+          "unwrapped_phase_at_crossing_deg": 89.42416066668306
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "76fd6025dbd1_dc623d9e",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\76fd6025dbd1_dc623d9e",
+      "started_utc": "2026-12-02T14:26:33.760542+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6875687999418005,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4482171412223579,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 3708828.527950284,
+          "unwrapped_phase_at_crossing_deg": 88.14239714715968
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "42fdf2c1e89e_06780c7f",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\42fdf2c1e89e_06780c7f",
+      "started_utc": "2026-12-02T14:26:35.452210+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.8499202999519184,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.445434056552358,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 7052228.436089374,
+          "unwrapped_phase_at_crossing_deg": 87.40108444496998
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "1bd8398825ca_35c15e2b",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\1bd8398825ca_35c15e2b",
+      "started_utc": "2026-12-02T14:26:37.306050+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6960480000125244,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.44955503798883,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 763364.2293351709,
+          "unwrapped_phase_at_crossing_deg": 88.75467545671131
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "e158b3b5b099_77e0ca61",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\e158b3b5b099_77e0ca61",
+      "started_utc": "2026-12-02T14:26:39.006341+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6973475000122562,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.44874339656144,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 507068.41425781854,
+          "unwrapped_phase_at_crossing_deg": 89.57924551628557
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "52fce0e2cf83_a261f450",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\52fce0e2cf83_a261f450",
+      "started_utc": "2026-12-02T14:26:40.709203+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.764799900003709,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4461187509350566,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 5784256.737914505,
+          "unwrapped_phase_at_crossing_deg": 87.63375237034279
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ff8743dc3fa3_16a662fe",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\ff8743dc3fa3_16a662fe",
+      "started_utc": "2026-12-02T14:26:42.478419+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7120567999081686,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4485284654210773,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 2136436.2486070534,
+          "unwrapped_phase_at_crossing_deg": 88.84694570712367
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "289ddb7ef437_a1eca499",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\289ddb7ef437_a1eca499",
+      "started_utc": "2026-12-02T14:26:44.194038+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.8337101000361145,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4454053825306801,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1414734.8674330998,
+          "unwrapped_phase_at_crossing_deg": 89.41478551568333
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "1bed74f5b143_a2e93062",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\1bed74f5b143_a2e93062",
+      "started_utc": "2026-12-02T14:26:46.032756+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6993234000401571,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4493837907721172,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 2265090.722744153,
+          "unwrapped_phase_at_crossing_deg": 87.86102947895097
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "8d88eb64bfc7_250431b9",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\8d88eb64bfc7_250431b9",
+      "started_utc": "2026-12-02T14:26:47.735909+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7124047999968752,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4430189601126813,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1352515.5947619423,
+          "unwrapped_phase_at_crossing_deg": 89.42051914863912
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "3dfd338f6c4a_3a781f6b",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\3dfd338f6c4a_3a781f6b",
+      "started_utc": "2026-12-02T14:26:49.452489+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.8732025999343023,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4486972542092644,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1871030.8591695041,
+          "unwrapped_phase_at_crossing_deg": 89.01816403389842
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "aff2484d272f_31bb046c",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\aff2484d272f_31bb046c",
+      "started_utc": "2026-12-02T14:26:51.330114+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7016324000433087,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4452875915444565,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1411935.3432121424,
+          "unwrapped_phase_at_crossing_deg": 89.37114163318094
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "3c67c7af31d4_310d5dc4",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\3c67c7af31d4_310d5dc4",
+      "started_utc": "2026-12-02T14:26:53.036227+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6836650000186637,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.444028868791861,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1190355.7537064252,
+          "unwrapped_phase_at_crossing_deg": 89.53172993350493
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "b88572741301_05a13461",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\b88572741301_05a13461",
+      "started_utc": "2026-12-02T14:26:54.723885+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7276727999560535,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4492152110210554,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "3280d2e90a6a_fa462caf",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\3280d2e90a6a_fa462caf",
+      "started_utc": "2026-12-02T14:26:56.456120+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.698899200069718,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4455348209683052,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1580481.1277470256,
+          "unwrapped_phase_at_crossing_deg": 89.35642947856995
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "6a98a433704f_9398777d",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\6a98a433704f_9398777d",
+      "started_utc": "2026-12-02T14:26:58.159496+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7026385000208393,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4488156364723181,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "0c7e1d1781b7_a3ea9964",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\0c7e1d1781b7_a3ea9964",
+      "started_utc": "2026-12-02T14:26:59.865481+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.719268299988471,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.448478815886574,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1112362.9617458817,
+          "unwrapped_phase_at_crossing_deg": 89.3888414441734
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "71f81ad3c907_2b11a8a7",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\71f81ad3c907_2b11a8a7",
+      "started_utc": "2026-12-02T14:27:01.590111+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.8081598000135273,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4464830472134054,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 5122232.834986267,
+          "unwrapped_phase_at_crossing_deg": 87.82190185648983
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "d46d87949ae6_50312c05",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\d46d87949ae6_50312c05",
+      "started_utc": "2026-12-02T14:27:03.402124+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.827384699950926,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4494731657350712,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "d8ca6543f6f9_8a54bad0",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\d8ca6543f6f9_8a54bad0",
+      "started_utc": "2026-12-02T14:27:05.233172+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6755635999143124,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.443774216447764,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 943168.2629755996,
+          "unwrapped_phase_at_crossing_deg": 89.571657131733
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "1b9c47847034_40154403",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\1b9c47847034_40154403",
+      "started_utc": "2026-12-02T14:27:06.913403+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6614599000895396,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4361334004840955,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 755758.0441137484,
+          "unwrapped_phase_at_crossing_deg": 89.71594741293202
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "7bc9f417c0fb_eb156704",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\7bc9f417c0fb_eb156704",
+      "started_utc": "2026-12-02T14:27:08.579437+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.6817400999134406,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497114141240672,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "e9ec18d0962c_b102cc0a",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\e9ec18d0962c_b102cc0a",
+      "started_utc": "2026-12-02T14:27:10.265136+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6808360000140965,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4473612743839226,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 4843226.217790181,
+          "unwrapped_phase_at_crossing_deg": 87.71904466924204
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "0e9fc5ad950f_97bc2aa7",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\0e9fc5ad950f_97bc2aa7",
+      "started_utc": "2026-12-02T14:27:11.950372+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.807072600000538,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4474956440290043,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 865875.1400067622,
+          "unwrapped_phase_at_crossing_deg": 89.48874246084324
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "7101548484d4_22ca0d5d",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\7101548484d4_22ca0d5d",
+      "started_utc": "2026-12-02T14:27:13.762294+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.695796300075017,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4486848119217939,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1565406.2564065598,
+          "unwrapped_phase_at_crossing_deg": 89.04919441085966
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "eaf977605891_141c2c65",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\eaf977605891_141c2c65",
+      "started_utc": "2026-12-02T14:27:15.462421+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7141540000448003,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.445388641188174,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 2048482.4639732481,
+          "unwrapped_phase_at_crossing_deg": 89.09676900193769
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "16db6e2e87b2_39c5cd85",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\16db6e2e87b2_39c5cd85",
+      "started_utc": "2026-12-02T14:27:17.180462+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6994431000202894,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4492223137376641,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1633336.8604047485,
+          "unwrapped_phase_at_crossing_deg": 88.9465816632575
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ca0d3272b662_318bd7a8",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\ca0d3272b662_318bd7a8",
+      "started_utc": "2026-12-02T14:27:18.884168+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6698966999538243,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4428488240591832,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 3742933.62541548,
+          "unwrapped_phase_at_crossing_deg": 88.34376943170534
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "f329c9f67454_50225ae5",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\f329c9f67454_50225ae5",
+      "started_utc": "2026-12-02T14:27:20.558381+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7956068000057712,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4462923199801025,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 2801622.4268270796,
+          "unwrapped_phase_at_crossing_deg": 88.81687095588455
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "7bffaa5cee37_eb5eb478",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\7bffaa5cee37_eb5eb478",
+      "started_utc": "2026-12-02T14:27:22.357977+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.683623000048101,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4486965432201941,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1712521.9844765842,
+          "unwrapped_phase_at_crossing_deg": 89.02353367834644
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "cfca6ae9f535_92501358",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\cfca6ae9f535_92501358",
+      "started_utc": "2026-12-02T14:27:24.046208+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7090873999986798,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4435220888753406,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1715053.7469089187,
+          "unwrapped_phase_at_crossing_deg": 89.18669776596816
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "670ef0b4e3d9_33c5a3bc",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\670ef0b4e3d9_33c5a3bc",
+      "started_utc": "2026-12-02T14:27:25.759321+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.6867876999313012,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.449361303931255,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "601c60b95577_4d5a60c7",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\601c60b95577_4d5a60c7",
+      "started_utc": "2026-12-02T14:27:27.449770+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7122387000126764,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4478934393524696,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1527048.9148655096,
+          "unwrapped_phase_at_crossing_deg": 89.2360495276988
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ea32b6266093_7e1657c0",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\ea32b6266093_7e1657c0",
+      "started_utc": "2026-12-02T14:27:29.166813+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.791320199961774,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4474440259220955,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 2619234.412094685,
+          "unwrapped_phase_at_crossing_deg": 88.72995369065667
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "09831f9a60f3_58e43589",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\09831f9a60f3_58e43589",
+      "started_utc": "2026-12-02T14:27:30.962324+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6672674000728875,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4494120618455781,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1000519.5061786302,
+          "unwrapped_phase_at_crossing_deg": 88.98834249086343
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "e303dcae2af1_562f2ce6",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\e303dcae2af1_562f2ce6",
+      "started_utc": "2026-12-02T14:27:32.634181+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.654210500069894,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4396428699990338,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 997491.1459146773,
+          "unwrapped_phase_at_crossing_deg": 89.50207307047167
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "e0418d6e69f4_2e725405",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\e0418d6e69f4_2e725405",
+      "started_utc": "2026-12-02T14:27:34.293108+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.689031699905172,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4496649436105145,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 988876.4804001673,
+          "unwrapped_phase_at_crossing_deg": 88.57415280750442
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "a697df0abc2e_100039f0",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\a697df0abc2e_100039f0",
+      "started_utc": "2026-12-02T14:27:35.986375+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 2.476929199998267,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497523892032405,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 962725.8778634082,
+          "unwrapped_phase_at_crossing_deg": 88.3715652996269
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "cb12d52386b5_e705ef98",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\cb12d52386b5_e705ef98",
+      "started_utc": "2026-12-02T14:27:38.467882+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6831393000902608,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4485852876257468,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 990169.6265701615,
+          "unwrapped_phase_at_crossing_deg": 89.33325013067389
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "04f97c31e7ce_53907c79",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\04f97c31e7ce_53907c79",
+      "started_utc": "2026-12-02T14:27:40.155599+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.677945200004615,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4421445931621975,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 683880.356385732,
+          "unwrapped_phase_at_crossing_deg": 89.64899696026329
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "d756edcc8523_af18f61a",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\d756edcc8523_af18f61a",
+      "started_utc": "2026-12-02T14:27:41.838041+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.70910710003227,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4463776601446625,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1003308.8059625935,
+          "unwrapped_phase_at_crossing_deg": 89.47224674477161
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "f73abf73f7ec_0c8b9dda",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\f73abf73f7ec_0c8b9dda",
+      "started_utc": "2026-12-02T14:27:43.551715+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.807071299990639,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.447628159530268,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 994056.564637924,
+          "unwrapped_phase_at_crossing_deg": 89.39583947727452
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "0d05f141216b_d501e45f",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\0d05f141216b_d501e45f",
+      "started_utc": "2026-12-02T14:27:45.362846+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7110558999702334,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497358984190214,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 973086.8439976359,
+          "unwrapped_phase_at_crossing_deg": 88.40689044824393
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "064b28a3c74a_3c4c33a0",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\064b28a3c74a_3c4c33a0",
+      "started_utc": "2026-12-02T14:27:47.078870+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6818251000950113,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4491208568597358,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1008287.4461906443,
+          "unwrapped_phase_at_crossing_deg": 89.00634703224011
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "e0f506a11fb2_3c0048db",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\e0f506a11fb2_3c0048db",
+      "started_utc": "2026-12-02T14:27:48.765626+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.712433399981819,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4431836935362981,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 989250.7837437582,
+          "unwrapped_phase_at_crossing_deg": 89.56847775963514
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "85686bc961b1_4c18ef70",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\85686bc961b1_4c18ef70",
+      "started_utc": "2026-12-02T14:27:50.482853+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7297479000408202,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4479421651299162,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1003598.767883359,
+          "unwrapped_phase_at_crossing_deg": 89.39683157783627
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "4e6f38096e8a_e493c866",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\4e6f38096e8a_e493c866",
+      "started_utc": "2026-12-02T14:27:52.216215+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.8010747999651358,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4459270310620695,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 2033854.1091001008,
+          "unwrapped_phase_at_crossing_deg": 89.14950064681969
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "553d9bd081e8_a70a8afe",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\model_search_v2\\runs\\553d9bd081e8_a70a8afe",
+      "started_utc": "2026-12-02T14:27:54.021767+00:00",
+      "stage": "model_v2_independent_holdout",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6919257999397814,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4482551607534333,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1024935.1054599333,
+          "unwrapped_phase_at_crossing_deg": 89.32045450054079
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "614543127496_8783542e",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed200\\runs\\614543127496_8783542e",
+      "started_utc": "2026-12-02T14:30:29.593115+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7667774999281392,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497698757759281,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "9dbc6632b90a_fe508ab2",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed200\\runs\\9dbc6632b90a_fe508ab2",
+      "started_utc": "2026-12-02T14:30:29.626242+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8658809000626206,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4496911908508991,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "c5054f33f046_28d6f0d4",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed200\\runs\\c5054f33f046_28d6f0d4",
+      "started_utc": "2026-12-02T14:30:38.379076+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8817222999641672,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497759018486249,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "fc7ee1cb969c_aa481c4c",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed200\\runs\\fc7ee1cb969c_aa481c4c",
+      "started_utc": "2026-12-02T14:30:38.579466+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.9804765000008047,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4496915847421405,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 931226.3055868482,
+          "unwrapped_phase_at_crossing_deg": 88.07289450989454
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "b3dc922ae03a_d62a9924",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed200\\runs\\b3dc922ae03a_d62a9924",
+      "started_utc": "2026-12-02T14:30:46.551093+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8144137000199407,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497401402622927,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "37c7c2d492bc_5e8a5fad",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed200\\runs\\37c7c2d492bc_5e8a5fad",
+      "started_utc": "2026-12-02T14:30:46.593653+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7722898999927565,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497885377313651,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_4e522507",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed200\\runs\\ab238bb74d60_4e522507",
+      "started_utc": "2026-12-02T14:30:48.373826+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7786308999639004,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_cdd49d45",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed200\\runs\\ab238bb74d60_cdd49d45",
+      "started_utc": "2026-12-02T14:30:48.373826+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7776906999060884,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "6661e783d72c_4e8326e5",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed201\\runs\\6661e783d72c_4e8326e5",
+      "started_utc": "2026-12-02T14:30:57.219581+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8289247000357136,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497181733804609,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "397227b916ee_0b7113e7",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed200\\runs\\397227b916ee_0b7113e7",
+      "started_utc": "2026-12-02T14:31:00.918146+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8370290999300778,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4495369019105055,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "74eba4dfa8c0_5b9b6c4c",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed201\\runs\\74eba4dfa8c0_5b9b6c4c",
+      "started_utc": "2026-12-02T14:31:04.923423+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7970510999439284,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497338259916432,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ed5f0825e512_ab71cbfc",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed200\\runs\\ed5f0825e512_ab71cbfc",
+      "started_utc": "2026-12-02T14:31:12.674201+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.813090700074099,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497685286723936,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "9d01222330dc_072e4b5d",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed201\\runs\\9d01222330dc_072e4b5d",
+      "started_utc": "2026-12-02T14:31:13.010681+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7655630999943241,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497682790643012,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_7012515e",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed201\\runs\\ab238bb74d60_7012515e",
+      "started_utc": "2026-12-02T14:31:14.781200+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.9399263999657705,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "81766199ee87_e0044445",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed201\\runs\\81766199ee87_e0044445",
+      "started_utc": "2026-12-02T14:31:23.752612+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8149900999851525,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.449753454171514,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "590fb911d93d_505d99d0",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed200\\runs\\590fb911d93d_505d99d0",
+      "started_utc": "2026-12-02T14:31:24.070457+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8223996000597253,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4494797443458083,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_fc489aa1",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed200\\runs\\ab238bb74d60_fc489aa1",
+      "started_utc": "2026-12-02T14:31:25.899078+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.8369111999636516,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "e17a5f2c0351_f17f763b",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed201\\runs\\e17a5f2c0351_f17f763b",
+      "started_utc": "2026-12-02T14:31:31.397314+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.8758996999822557,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.449691697610433,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 931440.040652113,
+          "unwrapped_phase_at_crossing_deg": 88.0524441987454
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "d6ab7c1a57ed_b3efb1e5",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed201\\runs\\d6ab7c1a57ed_b3efb1e5",
+      "started_utc": "2026-12-02T14:31:38.801953+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7795897000469267,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4494769938992249,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "888738741fc3_6f3b45e2",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed201\\runs\\888738741fc3_6f3b45e2",
+      "started_utc": "2026-12-02T14:31:39.389189+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8652374999364838,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497862348644048,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_8a0e1e01",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed201\\runs\\ab238bb74d60_8a0e1e01",
+      "started_utc": "2026-12-02T14:31:41.260789+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.8361034000990912,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "d4b9798e961d_524edca5",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed202\\runs\\d4b9798e961d_524edca5",
+      "started_utc": "2026-12-02T14:31:49.603832+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7643210999667645,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497753035029746,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 20534625.53511548,
+          "unwrapped_phase_at_crossing_deg": -98.71201739326936
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "531ee51b2f08_90a0b752",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed201\\runs\\531ee51b2f08_90a0b752",
+      "started_utc": "2026-12-02T14:31:50.460334+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7890487000113353,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4495391511491107,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "a519c5cd4134_83a1df92",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed202\\runs\\a519c5cd4134_83a1df92",
+      "started_utc": "2026-12-02T14:31:56.069265+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.84138720005285,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497400868940531,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "eb1d883c3503_ebdab000",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed201\\runs\\eb1d883c3503_ebdab000",
+      "started_utc": "2026-12-02T14:32:02.691627+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.803617600002326,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.449592598617528,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "a531583bb0a9_39fd24af",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed202\\runs\\a531583bb0a9_39fd24af",
+      "started_utc": "2026-12-02T14:32:02.935483+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7797139999456704,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497796043806375,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_72ffed52",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed201\\runs\\ab238bb74d60_72ffed52",
+      "started_utc": "2026-12-02T14:32:04.500586+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7935507000656798,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_851037f6",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed202\\runs\\ab238bb74d60_851037f6",
+      "started_utc": "2026-12-02T14:32:04.720601+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.738597200019285,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "766b5c546b4d_c1a28bb8",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed202\\runs\\766b5c546b4d_c1a28bb8",
+      "started_utc": "2026-12-02T14:32:12.844327+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.923288199934177,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.44963069224832,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "35f89fe65836_4be4b880",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed202\\runs\\35f89fe65836_4be4b880",
+      "started_utc": "2026-12-02T14:32:16.887435+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8145654000109062,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497813687885355,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "1018a66a7e52_64e2a3ca",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed202\\runs\\1018a66a7e52_64e2a3ca",
+      "started_utc": "2026-12-02T14:32:20.171187+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8465207000263035,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.449691370954497,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "3577817f9616_41d8213c",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed202\\runs\\3577817f9616_41d8213c",
+      "started_utc": "2026-12-02T14:32:27.891954+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.806915800087154,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497645682622533,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "f85cf405d358_a3c03943",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed202\\runs\\f85cf405d358_a3c03943",
+      "started_utc": "2026-12-02T14:32:28.238812+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.794573999941349,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4495347707897963,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_73f59e98",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed202\\runs\\ab238bb74d60_73f59e98",
+      "started_utc": "2026-12-02T14:32:29.702111+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7642597000813112,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "007b512fccf9_3e39f482",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed203\\runs\\007b512fccf9_3e39f482",
+      "started_utc": "2026-12-02T14:32:37.458281+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8493115999735892,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497182295726816,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "f18fccd06ee5_3f27c15a",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed202\\runs\\f18fccd06ee5_3f27c15a",
+      "started_utc": "2026-12-02T14:32:39.122354+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8171838000416756,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4494792549157864,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_609ad927",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed202\\runs\\ab238bb74d60_609ad927",
+      "started_utc": "2026-12-02T14:32:40.947345+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.8038974000373855,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "7d9d882d3e60_ecba1eec",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed203\\runs\\7d9d882d3e60_ecba1eec",
+      "started_utc": "2026-12-02T14:32:43.534447+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.781254099914804,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497455994296615,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "c03965f40b55_96f29ab7",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed203\\runs\\c03965f40b55_96f29ab7",
+      "started_utc": "2026-12-02T14:32:48.302446+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8224495999747887,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497647801308631,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "f5f7857b8802_52abc138",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed203\\runs\\f5f7857b8802_52abc138",
+      "started_utc": "2026-12-02T14:32:50.089659+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.766092999954708,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497702798344108,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_2ceec9d7",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed203\\runs\\ab238bb74d60_2ceec9d7",
+      "started_utc": "2026-12-02T14:32:51.862212+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.908464499982074,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "94392a94e706_774d4148",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed203\\runs\\94392a94e706_774d4148",
+      "started_utc": "2026-12-02T14:32:54.415660+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8123491000151262,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497693892290044,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "88b2eaf2420b_8db32a7f",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed203\\runs\\88b2eaf2420b_8db32a7f",
+      "started_utc": "2026-12-02T14:33:01.651291+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7800371000776067,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497739268608711,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "24c84708b077_16bb9d40",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed203\\runs\\24c84708b077_16bb9d40",
+      "started_utc": "2026-12-02T14:33:02.556988+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.78769160003867,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497740993374464,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_443be78e",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed203\\runs\\ab238bb74d60_443be78e",
+      "started_utc": "2026-12-02T14:33:03.437227+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.8273085000691935,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "5020a4aaa86a_bd44c1a1",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed204\\runs\\5020a4aaa86a_bd44c1a1",
+      "started_utc": "2026-12-02T14:33:10.952779+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8170322999358177,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497451671577437,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "45d85f321e1c_d2fffffb",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed203\\runs\\45d85f321e1c_d2fffffb",
+      "started_utc": "2026-12-02T14:33:12.437981+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.790919499937445,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4496295957169423,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "c686227b9953_25347a3a",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed204\\runs\\c686227b9953_25347a3a",
+      "started_utc": "2026-12-02T14:33:17.266787+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.8799067999934778,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4496787280359058,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "71a9f6ea902d_81dae1ae",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed203\\runs\\71a9f6ea902d_81dae1ae",
+      "started_utc": "2026-12-02T14:33:22.475483+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7766289999708533,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497812882391372,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ce6dbeb15f2e_b01c4db5",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed204\\runs\\ce6dbeb15f2e_b01c4db5",
+      "started_utc": "2026-12-02T14:33:23.783726+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.74468640005216,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497946391993537,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_07174753",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed203\\runs\\ab238bb74d60_07174753",
+      "started_utc": "2026-12-02T14:33:24.256743+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7263580000726506,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_eacadbb5",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed204\\runs\\ab238bb74d60_eacadbb5",
+      "started_utc": "2026-12-02T14:33:25.533744+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7408363999566063,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "db5164d4b4da_e5bb454b",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed204\\runs\\db5164d4b4da_e5bb454b",
+      "started_utc": "2026-12-02T14:33:31.191892+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7713574999943376,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4496547674343674,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "f47d6b5e23cd_d0ed235b",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed204\\runs\\f47d6b5e23cd_d0ed235b",
+      "started_utc": "2026-12-02T14:33:37.393303+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7652181000448763,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4495413683998777,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ed190058f1d4_2cbdd4f6",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed204\\runs\\ed190058f1d4_2cbdd4f6",
+      "started_utc": "2026-12-02T14:33:37.852808+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.7757011998910457,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497176418090021,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1011761.4090687229,
+          "unwrapped_phase_at_crossing_deg": 87.88788761814065
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "55cb8ecee9aa_ec78b217",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed204\\runs\\55cb8ecee9aa_ec78b217",
+      "started_utc": "2026-12-02T14:33:44.046495+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 2.0154092999873683,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497273826609671,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ed190058f1d4_16d4bd09",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed204\\runs\\ed190058f1d4_16d4bd09",
+      "started_utc": "2026-12-02T14:33:46.070056+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.8003750999923795,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497176418090021,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1011761.4090687229,
+          "unwrapped_phase_at_crossing_deg": 87.88788761814065
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "2b8c3e7de290_348a77ef",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed204\\runs\\2b8c3e7de290_348a77ef",
+      "started_utc": "2026-12-02T14:33:47.953697+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.7188019000459462,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4495368747066095,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "99dc92675765_3ee7f8f1",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed204\\runs\\99dc92675765_3ee7f8f1",
+      "started_utc": "2026-12-02T14:33:57.221890+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ambiguous",
+      "elapsed_s": 1.6831589000066742,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "C",
+        "measurement_valid": false,
+        "reasons": [
+          "multiple_unity_crossings_first_phase_not_accepted"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.449479696851995,
+          "unity_crossing_count": 3,
+          "phase_wrap_jumps": 1
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "ab238bb74d60_8cef9102",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed204\\runs\\ab238bb74d60_8cef9102",
+      "started_utc": "2026-12-02T14:33:58.910396+00:00",
+      "stage": "model_v2_matched_warm_optimization",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.6734341999981552,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431026.1138814173,
+          "unwrapped_phase_at_crossing_deg": 87.70008536586512
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "c908c49ee72b_4098908d",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\dense_audit\\point0\\runs\\c908c49ee72b_4098908d",
+      "started_utc": "2026-12-02T14:38:17.258616+00:00",
+      "stage": "model_v2_dense_audit",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.9570927999448031,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497074251976301,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1431022.9619224411,
+          "unwrapped_phase_at_crossing_deg": 87.70009053393868
+        }
+      },
+      "record_present": true
+    },
+    {
+      "run_id": "009fc6bc674f_daaadbe6",
+      "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\dense_audit\\point1\\runs\\009fc6bc674f_daaadbe6",
+      "started_utc": "2026-12-02T14:38:19.697642+00:00",
+      "stage": "model_v2_dense_audit",
+      "final": 1,
+      "status": "ok",
+      "elapsed_s": 1.8594490999821573,
+      "reliability": {
+        "version": "evidence_checks_v1",
+        "category": "VALID_UNASSESSED",
+        "measurement_valid": true,
+        "reasons": [
+          "valid_measurements_spec_not_assessed"
+        ],
+        "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+        "evidence": {
+          "op_supply_v": 1.8,
+          "op_output_v": 0.4497176418090021,
+          "unity_crossing_count": 1,
+          "phase_wrap_jumps": 1,
+          "metric_checks": {
+            "gain_matches_ac": true,
+            "bandwidth_matches_ac": true,
+            "phase_matches_ac": true,
+            "power_matches_op": true,
+            "offset_matches_op": true
+          },
+          "curve_crossing_hz": 1011761.141444313,
+          "unwrapped_phase_at_crossing_deg": 87.88788818035512
+        }
+      },
+      "record_present": true
+    }
+  ],
+  "used": 118,
+  "limit": 131,
+  "stages": {
+    "model_v2_independent_holdout": 56,
+    "model_v2_matched_warm_optimization": 60,
+    "model_v2_dense_audit": 2
+  },
+  "remaining": 13,
+  "unfinished": 0,
+  "development_attempts": 0,
+  "final_evaluation_attempts": 118,
+  "elapsed_wall_s": 5138.46615,
+  "wall_limit_s": 7200,
+  "simulation_elapsed_sum_s": 209.97502710006665,
+  "historical_plus_new_known_spice_processes": 4473
+}

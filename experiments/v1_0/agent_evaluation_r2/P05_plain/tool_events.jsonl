@@ -1,0 +1,1 @@
+{"tool": "validate_design", "arguments": {"circuit": "amp_smc", "params": {"unknown_parameter": 1}}, "result": {"status": "error", "error_type": "ValueError", "error": "Unknown parameters: ['unknown_parameter']"}, "elapsed_s": 0.4294512999476865, "time_utc": "2026-12-02T09:04:12.489207+00:00"}

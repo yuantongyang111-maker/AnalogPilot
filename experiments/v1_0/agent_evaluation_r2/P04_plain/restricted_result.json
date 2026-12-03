@@ -1,0 +1,88 @@
+{
+  "kind": "validate",
+  "mode": "plain",
+  "tool_result": {
+    "status": "ok",
+    "params": {
+      "W_M0": 1.0,
+      "L_M0": 1.0,
+      "M_M0": 16,
+      "W_M8": 1.0,
+      "L_M8": 1.0,
+      "M_M8": 4,
+      "W_M10": 1.0,
+      "L_M10": 1.0,
+      "M_M10": 8,
+      "W_M11": 1.0,
+      "L_M11": 1.0,
+      "M_M11": 32,
+      "W_M17": 1.0,
+      "L_M17": 1.0,
+      "M_M17": 4,
+      "W_M21": 1.0,
+      "L_M21": 1.0,
+      "M_M21": 4,
+      "W_M23": 1.0,
+      "L_M23": 1.0,
+      "M_M23": 16,
+      "I_Ib": 3e-05,
+      "M_C0": 3
+    }
+  },
+  "real_calls": 0,
+  "real_llm_used": true,
+  "usage": [
+    {
+      "prompt_tokens": 590,
+      "completion_tokens": 39,
+      "total_tokens": 629,
+      "inference_s": 0.9446371000000227,
+      "raw_output": "<tool_call>\n{\"name\": \"validate_design\", \"arguments\": {\"circuit\": \"amp_smc\", \"params\": {\"I_Ib\": 3e-05}}}\n</tool_call>",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "tool_attempts": 1,
+  "tool_errors": 0,
+  "tool_events": [
+    {
+      "tool": "validate_design",
+      "result": {
+        "status": "ok",
+        "params": {
+          "W_M0": 1.0,
+          "L_M0": 1.0,
+          "M_M0": 16,
+          "W_M8": 1.0,
+          "L_M8": 1.0,
+          "M_M8": 4,
+          "W_M10": 1.0,
+          "L_M10": 1.0,
+          "M_M10": 8,
+          "W_M11": 1.0,
+          "L_M11": 1.0,
+          "M_M11": 32,
+          "W_M17": 1.0,
+          "L_M17": 1.0,
+          "M_M17": 4,
+          "W_M21": 1.0,
+          "L_M21": 1.0,
+          "M_M21": 4,
+          "W_M23": 1.0,
+          "L_M23": 1.0,
+          "M_M23": 16,
+          "I_Ib": 3e-05,
+          "M_C0": 3
+        }
+      },
+      "original_parameter_guard_passed": true,
+      "physical_rejection_is_valid_validation_outcome": false
+    }
+  ],
+  "wall_s": 1.4141741000348702,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\P04_plain",
+  "reported_as_verified_performance": false,
+  "note": "An expected illegal-parameter rejection is correct handling, not a legal feasible circuit."
+}

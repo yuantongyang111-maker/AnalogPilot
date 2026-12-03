@@ -1,0 +1,193 @@
+{
+  "candidate": "baseline_gp",
+  "seed": 603,
+  "train_n": 35,
+  "validation_n": 8,
+  "fit_s": 0.23093079996760935,
+  "validation_mean_nrmse": 0.17445813891775033,
+  "validation_rmse": {
+    "gain_db": 0.6164313536499336,
+    "ugbw_hz": 304319.1834372761,
+    "phase_margin_deg": 0.41870056291584795,
+    "power_mw": 0.005812442004340131,
+    "offset_v": 4.8478627253581736e-05
+  },
+  "validation_ids": [
+    "9e1f376a96e89e428faad65f503f3ee242c689464842c518238e5c1b62e2a555",
+    "dc4adf54621e652d4fd14e943fc85a5e6fe30c4bdeeb010753511e3966c458ea",
+    "b4a13a18f0eea6f4a0e09fa7c2ba38b6fafdc1fecec538f3c047b4dce3d2573e",
+    "b7fe0ec28b9a4cee215691b36e6ad156416635187851c868111009ae921c64a7",
+    "147bef4384f30268263c818f932c511eb5fabfcfb63ae144e8d112e72ff894d1",
+    "568e42015637d88c7f79a6911ac96f81cbe6da3e1401f23faa0015a04dea1b82",
+    "c6842c298b44d0104e8769fe4f7deca9129b9b6f19ac3f53057c5e4d0b471d61",
+    "382ece4a34f32da9907933b12d9e5b7b0de267786c14becc7955fb6bf5bd3d16"
+  ],
+  "validation_true": [
+    [
+      124.566,
+      1784120.0,
+      87.7551,
+      0.2130427872942,
+      -0.0003567824425773
+    ],
+    [
+      85.9549,
+      5970220.0,
+      87.5384,
+      1.177820138242,
+      -0.003604360854933
+    ],
+    [
+      106.144,
+      3216440.0,
+      88.1644,
+      0.5578272081074,
+      -0.001190287008012
+    ],
+    [
+      102.285,
+      3198060.0,
+      88.4239,
+      0.8118076282317,
+      -0.001283905711671
+    ],
+    [
+      109.917,
+      1178330.0,
+      89.2404,
+      0.4475497148344,
+      -0.001175838990275
+    ],
+    [
+      87.5917,
+      11228300.0,
+      85.0868,
+      1.069593349586,
+      -0.002472804127206
+    ],
+    [
+      104.277,
+      1362500.0,
+      89.2674,
+      0.5757771067054,
+      -0.001698650758681
+    ],
+    [
+      79.7429,
+      2799020.0,
+      88.9136,
+      1.436219291637,
+      -0.00723383497741
+    ]
+  ],
+  "validation_predicted": [
+    [
+      123.36383227246435,
+      1959594.6168014416,
+      88.11591885333151,
+      0.22877454019032484,
+      -0.0003626651048534886
+    ],
+    [
+      85.76625295197485,
+      5872321.291434077,
+      87.70147200974763,
+      1.1761548098931365,
+      -0.003519178330646272
+    ],
+    [
+      106.14732153121159,
+      3197900.7897692416,
+      88.04834014319148,
+      0.5567042945654904,
+      -0.0012004099837813662
+    ],
+    [
+      102.47606306020342,
+      3109143.5132193966,
+      88.45342618759808,
+      0.8128975833225753,
+      -0.0013380070402323322
+    ],
+    [
+      109.70277914129619,
+      1159767.468307823,
+      89.25006423286956,
+      0.4450876174811254,
+      -0.001176405281146901
+    ],
+    [
+      88.68798696378745,
+      10396816.147965191,
+      86.1901085560026,
+      1.0707692543978165,
+      -0.002471219423462777
+    ],
+    [
+      103.75317747845429,
+      1349315.6647188908,
+      89.33723828617681,
+      0.5743738134207775,
+      -0.00169438593339373
+    ],
+    [
+      79.72135670990339,
+      2779727.758779807,
+      88.81822533707701,
+      1.4390744000880802,
+      -0.007141855082067298
+    ]
+  ],
+  "train_ids": [
+    "895fd68eb3746aeeb84720982ce7541b0550b09db369b620540c23f7df46b24f",
+    "c8d9e89f14d496da0482f0a89ef4fca48102cea199befd46b66f463b990adbcc",
+    "32a4116dc8dadff1dfa3a27cef0c730614f3090a2a684d825d96f364eb1bc646",
+    "f2514c93f1c9d572edb804500a8a4c5784d3370f881adaacb5987125e5d957c9",
+    "efbbf7470a877ac28b470d461629208a2867b7b694f147560937b1aa097e016a",
+    "748fdc1aad623e94604aca79840a74cfe7b266f478edabb919dbc7cfc6782721",
+    "b88b8165a1e670e26089391fa297353ef73a57dd9e9a467d291c7ff302261cc5",
+    "33a2489845cc876ea0cebc77b993a5fd4b53823e5df11d49f111349747e6e551",
+    "30f3b55e9df121145ae0f86f38ea4dd9f57b682da14afbd921c1403410b762fd",
+    "604a60526e6df84f0597d00eca3ddc4b5767ca148abd400e01f2d29f57bed27c",
+    "bf76fffdfb043640690ce3e8fd8b9b58be3a4f67bf381200b30e9d52b2ce5d01",
+    "95b8e7380ffe02e6d812c1b2ee97a13d44853a742b3e1498e87a325f70cb6883",
+    "1d51be96254cdff3b15eb0112ccbe3821266f5b3c663278068bc614a373c52db",
+    "8fc188e40d570002b6df8a4bd32e648aea51dad8d4b9ae7212f0c7c5fc4ba589",
+    "6ade2d81a6612dc9defba346dbf071f87cf3bbd64e25ac004e71064eca0d8ce7",
+    "3b06f4e6df61608d36ef2a2c0c292677c033a2130eac2ad60916b13540b4d377",
+    "588b66cb600d34233958aee4d111f8126af9866be7aa80927dd9f254cbe48fcf",
+    "4e481e0a9ee16e4b170bd47d9191287f065f98e3df2245ae5d2229d5b8316e5c",
+    "e88655c41ea319870d71d3ee76f57d37e60be53b3bbdf41d198e6e986cc79980",
+    "c925cd7bec64e085a7486b70f05aca01f78c0828a6c4758de3a004cf747b08cd",
+    "0ba2ed4de8512e147ce598c87321f9434bf010fbc5f5fe035620829b26da0710",
+    "45b1748dd4f543a16a1b679aa89453c987c83132081525bc1988fb02ab723ead",
+    "572142e9f27c303e56bb484c01f1292c88ca9362844304c0f66d0eee0d839ff8",
+    "839c0cd9aa8fbf13f6551efbf6d1255b07def2280c41a14ead00986d5f60c4b5",
+    "e4d14645f7ffa693f55715e5aaa20af1bccb46caa6587ec95c001d95e9eb43b1",
+    "f5c6553312289d3c6e18131fd769a94528fefd6674148d8faed75e0e23cb725a",
+    "86e24c4c9bce250d54228fefa677b4207b1077a190ce951ed407bb5f91c8f5f9",
+    "ab442311590d08091e6f0314e13c9cccbf44836db67f9f92ed8fedd6736e2925",
+    "948681430095c82b1b7fcea803cbd3c385a74a3379a4c56dc291bcd5e8d6f927",
+    "ef27f140c896dd1880989af201b1eaba8879c2de6b73bcf7a481c5abd0aa152f",
+    "cdf699177d741d6a3a55e3ce71bea94e095982d37cef33d652dceb713c24d643",
+    "7b1f64fb79375b0cd1a953b07ae8fa2bd47b65aaf6f6fa556eb2d614143f7d7e",
+    "ef7f89b103eb1dddc3ee1023e3a51732100ddf1a3d9a20a6ce776efeab201406",
+    "a98ca94bbfa42cc656ef193fd33d5e8c6362c3fde9cd40a6ab21b5862bf3ffe4",
+    "33feab6720d25f687a291cdf5bc06d67c9616aafa79eac9bcca5e606a40ceab1"
+  ],
+  "fit_warnings": [
+    "The optimal value found for dimension 4 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 1 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 2 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 4 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 1 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 2 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 4 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value."
+  ]
+}

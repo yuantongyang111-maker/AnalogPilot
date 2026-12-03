@@ -1,0 +1,58 @@
+[
+  {
+    "evaluation": 1,
+    "status": "ok",
+    "feasible": true,
+    "best_power_mw": 0.9315128383297,
+    "wall_s": 1.6973663999233395
+  },
+  {
+    "evaluation": 2,
+    "status": "ok",
+    "feasible": true,
+    "best_power_mw": 0.7526376736193,
+    "wall_s": 3.3859644999029115
+  },
+  {
+    "evaluation": 3,
+    "status": "ok",
+    "feasible": false,
+    "best_power_mw": 0.7526376736193,
+    "wall_s": 5.069834599969909
+  },
+  {
+    "evaluation": 4,
+    "status": "ambiguous",
+    "feasible": false,
+    "best_power_mw": 0.7526376736193,
+    "wall_s": 6.782013299991377
+  },
+  {
+    "evaluation": 5,
+    "status": "ambiguous",
+    "feasible": false,
+    "best_power_mw": 0.7526376736193,
+    "wall_s": 8.637482299935073
+  },
+  {
+    "evaluation": 6,
+    "status": "ok",
+    "feasible": false,
+    "best_power_mw": 0.7526376736193,
+    "wall_s": 10.31053689995315
+  },
+  {
+    "evaluation": 7,
+    "status": "ok",
+    "feasible": true,
+    "best_power_mw": 0.4903970309553,
+    "wall_s": 12.028343599988148
+  },
+  {
+    "evaluation": 8,
+    "status": "ok",
+    "feasible": true,
+    "best_power_mw": 0.4903970309553,
+    "wall_s": 13.707538399961777
+  }
+]

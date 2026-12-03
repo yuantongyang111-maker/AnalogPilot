@@ -1,0 +1,90 @@
+{
+  "circuit": "amp_smc",
+  "circuit_hash": "27157bc84bc69ddb914c06f1fc1694a83a1f19ecaf4ea9094b27eea3f207f314",
+  "ac_points_per_decade": 400,
+  "adapter_source_sha256": "e263115bbf233872f6785d6d802ea78f1bc90e36678f67d1a651e691c2ea96b6",
+  "reliability_version": "evidence_checks_v1",
+  "reliability_source_sha256": "59c7fd6e0a72789fa637bcc4575c3cd87333b34930c74e9ede66c68f598cb66d",
+  "pdk_hash": "4798daa6b838e57decf61563ccb5c384bb2cca447a14ee6bb3b4e382dceb50ae",
+  "adapter": "single_condition_v3_400ppd",
+  "params": {
+    "W_M0": 1.0,
+    "L_M0": 1.0,
+    "M_M0": 16,
+    "W_M8": 2.1,
+    "L_M8": 1.0,
+    "M_M8": 4,
+    "W_M10": 1.0,
+    "L_M10": 1.0,
+    "M_M10": 8,
+    "W_M11": 1.0,
+    "L_M11": 1.0,
+    "M_M11": 24,
+    "W_M17": 1.0,
+    "L_M17": 1.0,
+    "M_M17": 4,
+    "W_M21": 1.0,
+    "L_M21": 1.0,
+    "M_M21": 4,
+    "W_M23": 1.0,
+    "L_M23": 1.0,
+    "M_M23": 22,
+    "I_Ib": 5.1193125685676935e-06,
+    "M_C0": 6
+  },
+  "conditions": {
+    "process": "tt",
+    "voltage": 1.62,
+    "temperature_c": 27.0
+  },
+  "ngspice": "******\n** ngspice-47 : Circuit level simulation program\n** Compiled with KLU Direct Linear Solver\n** The U. C. Berkeley CAD Group\n** Copyright 1985-1994, Regents of the University of California.\n** Copyright 2001-2026, The ngspice team.\n** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html\n** Please file your bug-reports at https://ngspice.sourceforge.io/bugrep.html\n** Creation Date: Aug 11 2026   13:55:25\n******",
+  "executable_hash": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab",
+  "upstream_sha": "10093e3496ef2c7d06494d91d131b0cc5de6c25b",
+  "design_id": "d76b9773a2200565658484d5f3f809cddddd914c6b13b8f0839be651cd90de86",
+  "cache_key": "3050baa84398538402bde9eee1534ff48eefe7b01c3b6c3c0e1e45fa9eecb875",
+  "cache_hit": false,
+  "run_id": "3050baa84398_9f104f66",
+  "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\system_validation\\pvt_all_required\\runs\\3050baa84398_9f104f66",
+  "seed": null,
+  "status": "ambiguous",
+  "metrics": {
+    "gain_db": 123.498,
+    "ugbw_hz": 883278.0,
+    "phase_margin_deg": 88.5047,
+    "power_mw": 0.1112460942646,
+    "offset_v": -0.0003628987927005
+  },
+  "created_utc": "2026-12-02T02:51:30.545499+00:00",
+  "netlist_sha256": "b32d281b7640dc6a3c0117d2fe12e6e9f93f82a6fcb59f3bfcb34fdf6de2cc9e",
+  "command": [
+    "F:\\eda\\AI_EDA_Workspace\\tools\\Spice64\\bin\\ngspice_con.exe",
+    "-b",
+    "-o",
+    "ngspice.log",
+    "testbench.cir"
+  ],
+  "campaign_budget": {
+    "campaign": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1",
+    "attempt_number": 93,
+    "stage": "final_system_validation"
+  },
+  "returncode": 0,
+  "unity_crossing_count": 3,
+  "error": "3 unity crossings; first-crossing PM not accepted as stability label",
+  "elapsed_s": 1.6892596000107005,
+  "reliability": {
+    "version": "evidence_checks_v1",
+    "category": "C",
+    "measurement_valid": false,
+    "reasons": [
+      "multiple_unity_crossings_first_phase_not_accepted"
+    ],
+    "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+    "evidence": {
+      "op_supply_v": 1.62,
+      "op_output_v": 0.4046371012072996,
+      "unity_crossing_count": 3,
+      "phase_wrap_jumps": 1
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Declared after full-space pilot QA, before subspace data/model/optimization runs.
+# This is a five-variable sizing task, not a full 23-dimensional optimization claim.
+circuit: amp_smc
+fixed_overrides: {}
+active_variables:
+  W_M8: [0.5, 3.0]
+  M_M11: [16, 48]
+  M_M23: [8, 24]
+  I_Ib: [0.000005, 0.00006]
+  M_C0: [1, 8]

@@ -1,0 +1,114 @@
+[
+  {
+    "label": "bo_best_400ppd",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_seed104\\runs\\79ed064fe396_cf3dcda1",
+    "status": "ok",
+    "files": {
+      "ac_curve.dat": "2012bb840519db3451ac75af82221d5b12968bd86b532fc5fd85b9c6ac343190",
+      "design.spice": "2c27c8d0fa6aae46abbed30fe16bff2c7ce6dd09eaff5ea05ca406319b7aa177",
+      "metrics_dc.dat": "6e3982af30f6c523606636f2c92b97aedf059603df8f7fc261552b05ebebb36a",
+      "ngspice.log": "042e7e0ecc904472db91df4676a07e41175a42be88f5d2b8cbfb34a4ead3cdbd",
+      "operating_point.raw": "7a740d9b1817e27abf2f431fa4801603dded59a4a6de9c03aecb27f1909c2798",
+      "result.json": "5723a828c0f7aa42a6b0bfc9277a74ad05c040a72efad47fc0aff81d5053e340",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "df5a7131f1b7c60c94b243b71f3ce24dc93b5ea00ad032a27139d3a81da8e6c0"
+    }
+  },
+  {
+    "label": "bo_best_800ppd",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_audit_v3\\runs\\bf79a06ff3a2_75c82bd6",
+    "status": "ok",
+    "files": {
+      "ac_curve.dat": "35ea6953035009f5dcf6c91a08b0f51eb41a93435dc1cbfdd3ba2175c68b93c8",
+      "design.spice": "2c27c8d0fa6aae46abbed30fe16bff2c7ce6dd09eaff5ea05ca406319b7aa177",
+      "metrics_dc.dat": "6e3982af30f6c523606636f2c92b97aedf059603df8f7fc261552b05ebebb36a",
+      "ngspice.log": "ad9f3a76a68ab8a989802501829b72f07deaabe213b400aa36b82466eca8394e",
+      "operating_point.raw": "e086908a597fc18298e14d83e5eceb280d2017f8da075af30da312d0459507fb",
+      "result.json": "455e5d90df1622800480016ef9c42d6880490516899fcd99cf4826dd6b2a6514",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "bca68d10254a37f8feabe4d9b1e1d8b0931ebb15e8baa832c4793aefd9502228"
+    }
+  },
+  {
+    "label": "bo_status_best_400ppd",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_status_seed101\\runs\\a6859faf2efa_d4c57bbc",
+    "status": "ok",
+    "files": {
+      "ac_curve.dat": "d99fc8983ed581e2a18550c58d721db004a54bd93d01e5454018e2edfb7e5282",
+      "design.spice": "cc2279b4f81856d84de58db1c15a1d5a445791cdd8eb4e524808d02d37319e26",
+      "metrics_dc.dat": "a46a3d19d5e9c6e21517ef8b8a8b6e8aab10d9cdca644ad1a2e676d8dae4d580",
+      "ngspice.log": "f64626db829799d6710dbbebec2254b21e273e1d5bdfc8858098de257e216627",
+      "operating_point.raw": "a0be9a4c7010de2419ec960be32cbf1915d0abc77633c27c4ff67083926354a1",
+      "result.json": "5ef1b563b29e945a4443193717a339c551ac36336dc8341f20e6734c2310ebb1",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "0f04c9fc092f8fcfe9f037f64787fec4f4b747e9ac2226eff71b0c71a66660bb"
+    }
+  },
+  {
+    "label": "bo_status_best_800ppd",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_audit_v3\\runs\\c30b94f72867_d110f1c5",
+    "status": "ok",
+    "files": {
+      "ac_curve.dat": "5a17a51f8ee0f84609e504044a462be11ab575ea0c048cc00853a77f45d6d9c9",
+      "design.spice": "cc2279b4f81856d84de58db1c15a1d5a445791cdd8eb4e524808d02d37319e26",
+      "metrics_dc.dat": "a46a3d19d5e9c6e21517ef8b8a8b6e8aab10d9cdca644ad1a2e676d8dae4d580",
+      "ngspice.log": "672cfe5ecc8672728035e2084952b140a262a6b262bbeb9ce772f70717cf2885",
+      "operating_point.raw": "c30ec67f5ffa0584fd539e09f8784b3026a7b79f606ab73fbbc9abf7b75787ac",
+      "result.json": "16bcc891e2ecf96fa301123da1c4812f857cb43added01037a183cccc266f101",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "ac8a9b81ccadbc58e121fa43d6426ff5c9e70749effd2b229e62c2d964e8cbbd"
+    }
+  },
+  {
+    "label": "withdrawn_v2_best_200ppd",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_audit_v1\\runs\\105d20b963d1_2ef356dd",
+    "status": "ambiguous",
+    "files": {
+      "ac_curve.dat": "13e3ceac763b78d8f74422d4a4701e9e107457d29f961131b7933d966510090c",
+      "design.spice": "73559cb8cf24934128f96984b21a2c884b82713df57c6c7a2bbab2eb01fad5ff",
+      "metrics_dc.dat": "aea5660d83be4279e83eaed40c6d4bc52568120fa2fd5804db7536d044808b45",
+      "ngspice.log": "467c312afde72a212eb13b0d9c11a83f5bf90da0222454aeac94338b57db06b8",
+      "operating_point.raw": "812c909cf7b72f52163e89e442750bd1eb90c7a0dd56d2c45a76b1405707f97b",
+      "result.json": "767c71d1d030514cce67f26d0b3d1b54265c7d3b555303219b38d78469c19f7a",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "e63f0fa06f19a6f345877195b2367193b641acca3efd0736ffa1a0ff78c9cab1"
+    }
+  },
+  {
+    "label": "pilot_label_corrected_v3",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\pilot64_mvp_v3\\runs\\287369c067d4_432311fc",
+    "status": "ambiguous",
+    "files": {
+      "ac_curve.dat": "ed2903ddb0fac7f05334cdc34fe6cff54be3ddc2b77d7e48deb8a280055c951a",
+      "design.spice": "08569af8d032ff74b5614b360af620acb433fd2d09f412db1a0878aa7f9ce96e",
+      "metrics_dc.dat": "fd9e4923f2595e550da8523b28f9cfb67d8665969bf53ddd039f09aace210e1a",
+      "ngspice.log": "ce5a99669674f63124c4945528d23dc8200ba39e877951f649ea713cad7c3261",
+      "operating_point.raw": "a56e8f50fe2f4c601ab0587d06e93917fe85f521c75a8abfe3948e934adeb2e8",
+      "result.json": "0c4283c9cc6f4de0289e84f9ba427a094d4f8f5f825c7ff40a58087fbc94efed",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "a9e2f380e118b0065eab8c0e3278eef9b23a8093ac62c0f2923bcc8635460694"
+    }
+  },
+  {
+    "label": "failed_no_unity_crossing",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\pilot64\\runs\\3af81af82e05_c41b3885",
+    "status": "failed",
+    "files": {
+      "ac_curve.dat": "7b9e004fb77a497842492d68141721e4edf8637a00d9623dd1202264a7282e9d",
+      "design.spice": "028cb12100d5ee200bbc2798a35a468a763f1ffce18818a634d531f2097ac4c7",
+      "metrics_dc.dat": "2423fbfae1a40f919aacbcdcae6c80e47aaa30c8bca3be6e57a87be23087c7f4",
+      "ngspice.log": "330f002b1a1073c85a5e03170e3cf4fa6189b781ab330ebdf4cf5b4fb77f5b6f",
+      "operating_point.raw": "0b59bae35922316375c261d32ac1ac0d95672b05040fd6ec4570e4e47190c65d",
+      "result.json": "3277ea550830a6189b92cf1489acf44aabb10a774ae51d4cc05a7fd1c19eef83",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "c04e47ddb10d12689bcb078f0834603f29bcce529943dd3bd0c6378976fa66dd"
+    }
+  }
+]

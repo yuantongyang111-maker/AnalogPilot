@@ -1,0 +1,52 @@
+id: model_search_v2
+parent_release: 776bcff41df7eb64b336897f31b8087a7b6fb9c8
+parent_used_attempts: 1869
+maximum_new_spice_attempts: 131
+maximum_wall_seconds: 7200
+reserved_final_attempts: 61
+training: datasets/v1_0/training_256.json
+development_validation: datasets/v1_0/validation/selected.json
+calibration: datasets/v1_0/calibration/selected.json
+no_previous_test_for_selection: true
+variants: [matern, rbf, log_rbf, residual_rbf, extra_trees, svr]
+cv: {folds: 4, shuffle_seed: 92001, model_seed: 0}
+selection:
+  minimum_cv_improvement: 0.05
+  minimum_validation_improvement: 0.05
+  maximum_constraint_rmse_ratio: 1.10
+  constraints: [gain_db, ugbw_hz, phase_margin_deg, offset_v]
+  primary: validation_mean_nrmse
+  tie_break: cv_mean_nrmse_then_variant_order
+new_test:
+  n: 56
+  iid: 42
+  predicted_boundary: 14
+  seed: 92002
+  labels_after_selection_and_calibration_freeze: true
+blind_veto:
+  maximum_mean_nrmse_ratio_vs_gp256: 0.95
+  maximum_constraint_rmse_ratio_vs_gp256: 1.10
+  maximum_valid_subgroup_false_passes: 0
+  full_population_false_passes_no_more_than_gp256: true
+  no_reselection_after_test: true
+optimization:
+  methods: [bo_matern, de_matern, de_selected]
+  drop_identical_de_selected_if_matern_selected: true
+  seeds: [200, 201, 202, 203, 204]
+  search_calls: 3
+  final_fresh_calls: 1
+  shared_prior: 256_accepted_training_plus_39_preserved_ambiguities
+  initialization: warm_adaptive_from_first_call_same_prior_for_all
+  spec: configs/spec_v1.yaml
+  frozen_quality_target_mw: 0.14
+  de: {maxiter: 40, popsize: 12, mutation: [0.5, 1.0], recombination: 0.7, polish: false}
+  objective: predicted_log_power_plus_100_times_squared_normalized_constraint_violation
+  acquisition: no_EI_or_UCB_for_DE
+  optimization_promotion: require_4_of_5_pair_wins_no_success_regression
+budget:
+  new_holdout: 56
+  matched_warm_five_seed_runs: 60
+  representative_800ppd_finals: 3
+  regression_and_integration: 2
+  contingency: 10
+no_paid_services: true

@@ -1,0 +1,174 @@
+{
+  "corners": {
+    "conditions": [
+      {
+        "process": "tt",
+        "voltage": 1.8,
+        "temperature_c": 27
+      },
+      {
+        "process": "tt",
+        "voltage": 1.62,
+        "temperature_c": 27
+      },
+      {
+        "process": "tt",
+        "voltage": 1.95,
+        "temperature_c": 27
+      },
+      {
+        "process": "tt",
+        "voltage": 1.8,
+        "temperature_c": 85
+      },
+      {
+        "process": "ss",
+        "voltage": 1.8,
+        "temperature_c": 27
+      },
+      {
+        "process": "ff",
+        "voltage": 1.8,
+        "temperature_c": 27
+      },
+      {
+        "process": "ss",
+        "voltage": 1.62,
+        "temperature_c": 85
+      },
+      {
+        "process": "ff",
+        "voltage": 1.95,
+        "temperature_c": -40
+      }
+    ],
+    "candidate_selection": "lowest_nominal_verified_power_per_frozen_spec_before_any_new_pvt_labels",
+    "nominal_grid_audit": "400_to_800_points_per_decade",
+    "no_post_pvt_candidate_reselection": true
+  },
+  "source_git_sha": "0f0f44bee3916ebced527062865b0a014b621e35",
+  "pvt_config_sha256": "15ad3d316d2e4e4d542fd1a63116a61a73ea3fd4e4838fa8328a41ea32cae7a8",
+  "analysis_sha256": "c611880bb93467b54e59f74827b4190032cdc3671a48b26333554c757c495be8",
+  "candidates": [
+    {
+      "spec": "easy",
+      "spec_path": "configs/spec_v1.yaml",
+      "method": "bo_status",
+      "seed": 101,
+      "nominal_record": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_status_seed101\\final_verification.json",
+      "nominal_record_sha256": "5ef1b563b29e945a4443193717a339c551ac36336dc8341f20e6734c2310ebb1",
+      "params": {
+        "W_M0": 1.0,
+        "L_M0": 1.0,
+        "M_M0": 16,
+        "W_M8": 2.1,
+        "L_M8": 1.0,
+        "M_M8": 4,
+        "W_M10": 1.0,
+        "L_M10": 1.0,
+        "M_M10": 8,
+        "W_M11": 1.0,
+        "L_M11": 1.0,
+        "M_M11": 24,
+        "W_M17": 1.0,
+        "L_M17": 1.0,
+        "M_M17": 4,
+        "W_M21": 1.0,
+        "L_M21": 1.0,
+        "M_M21": 4,
+        "W_M23": 1.0,
+        "L_M23": 1.0,
+        "M_M23": 22,
+        "I_Ib": 5.1193125685676935e-06,
+        "M_C0": 6
+      },
+      "nominal_metrics": {
+        "gain_db": 130.294,
+        "ugbw_hz": 1036100.0,
+        "phase_margin_deg": 88.005,
+        "power_mw": 0.125728254842,
+        "offset_v": -0.0002344604983591
+      }
+    },
+    {
+      "spec": "medium",
+      "spec_path": "configs/spec_v1_medium_frozen.yaml",
+      "method": "bo_status",
+      "seed": 102,
+      "nominal_record": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\bo_status_seed102\\final_verification.json",
+      "nominal_record_sha256": "085259ec55bb52c13fe81a023b3d6eff5e1128fc3f4d79064302e5cc248a4c66",
+      "params": {
+        "W_M0": 1.0,
+        "L_M0": 1.0,
+        "M_M0": 16,
+        "W_M8": 1.3,
+        "L_M8": 1.0,
+        "M_M8": 4,
+        "W_M10": 1.0,
+        "L_M10": 1.0,
+        "M_M10": 8,
+        "W_M11": 1.0,
+        "L_M11": 1.0,
+        "M_M11": 34,
+        "W_M17": 1.0,
+        "L_M17": 1.0,
+        "M_M17": 4,
+        "W_M21": 1.0,
+        "L_M21": 1.0,
+        "M_M21": 4,
+        "W_M23": 1.0,
+        "L_M23": 1.0,
+        "M_M23": 10,
+        "I_Ib": 5.147230653092265e-06,
+        "M_C0": 3
+      },
+      "nominal_metrics": {
+        "gain_db": 127.496,
+        "ugbw_hz": 1712210.0,
+        "phase_margin_deg": 86.9854,
+        "power_mw": 0.1374730932267,
+        "offset_v": -0.0002865828193535
+      }
+    },
+    {
+      "spec": "hard",
+      "spec_path": "configs/spec_v1_hard_frozen.yaml",
+      "method": "bo",
+      "seed": 104,
+      "nominal_record": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\bo_seed104\\final_verification.json",
+      "nominal_record_sha256": "a436c0dc679ab6e6d073ff27a89b11be2b9700176d1de4237edf1f567c68d6cf",
+      "params": {
+        "W_M0": 1.0,
+        "L_M0": 1.0,
+        "M_M0": 16,
+        "W_M8": 0.8,
+        "L_M8": 1.0,
+        "M_M8": 4,
+        "W_M10": 1.0,
+        "L_M10": 1.0,
+        "M_M10": 8,
+        "W_M11": 1.0,
+        "L_M11": 1.0,
+        "M_M11": 43,
+        "W_M17": 1.0,
+        "L_M17": 1.0,
+        "M_M17": 4,
+        "W_M21": 1.0,
+        "L_M21": 1.0,
+        "M_M21": 4,
+        "W_M23": 1.0,
+        "L_M23": 1.0,
+        "M_M23": 20,
+        "I_Ib": 5.247027561999858e-06,
+        "M_C0": 2
+      },
+      "nominal_metrics": {
+        "gain_db": 125.296,
+        "ugbw_hz": 2048100.0,
+        "phase_margin_deg": 86.6494,
+        "power_mw": 0.1507925545359,
+        "offset_v": -0.0003856474424538
+      }
+    }
+  ]
+}

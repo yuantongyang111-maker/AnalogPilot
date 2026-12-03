@@ -1,0 +1,326 @@
+{
+  "id": "b027c0d0c7c8478d945a7a05d3f111f8",
+  "session_id": "28806913bf9a4bfcaff9aa4839dfcc46",
+  "kind": "design",
+  "state": "COMPLETED",
+  "snapshot": {
+    "session_id": "28806913bf9a4bfcaff9aa4839dfcc46",
+    "draft": {
+      "version": 3,
+      "mode": "auto",
+      "resolved_mode": "design",
+      "backend": "ngspice",
+      "intent": {
+        "circuit": "amp_smc",
+        "gain_db_min": 80,
+        "ugbw_hz_min": 1000000,
+        "phase_margin_min": 60,
+        "offset_abs_max_v": 0.01,
+        "process": "tt",
+        "voltage": 1.8,
+        "temperature_c": 27,
+        "budget": 9,
+        "seed": 42,
+        "power_mw_max": null,
+        "objective": "min_power",
+        "max_real_calls": 11,
+        "optimization_method": "bo",
+        "pvt_conditions": []
+      },
+      "params": {
+        "W_M8": 1,
+        "M_M11": 32,
+        "M_M23": 16,
+        "I_Ib": 0.00006,
+        "M_C0": 3
+      },
+      "reuse_history": false,
+      "prediction_profile": "gp35"
+    },
+    "settings": {
+      "use_llm": false,
+      "local_python": "F:\\anaconda3\\envs\\new2\\python.exe"
+    },
+    "created_utc": "2026-12-02T15:38:49.665169+00:00"
+  },
+  "snapshot_sha256": "b955804b09fe51bdf6f63d826dd4e2e1c8d42c113a26dc153f3724e1f1d7b1d6",
+  "created_utc": "2026-12-02T15:38:49.670170+00:00",
+  "started_utc": "2026-12-02T15:38:49.675627+00:00",
+  "ended_utc": "2026-12-02T15:39:11.904085+00:00",
+  "events": [
+    {
+      "utc": "2026-12-02T15:38:49.689628+00:00",
+      "kind": "tool",
+      "tool": "get_circuit_spec",
+      "phase": "started"
+    },
+    {
+      "utc": "2026-12-02T15:38:50.124302+00:00",
+      "kind": "tool",
+      "tool": "get_circuit_spec",
+      "phase": "completed",
+      "status": "ok",
+      "elapsed_s": 0.43379889999050647
+    },
+    {
+      "utc": "2026-12-02T15:38:50.129301+00:00",
+      "kind": "tool",
+      "tool": "retrieve_design_knowledge",
+      "phase": "started"
+    },
+    {
+      "utc": "2026-12-02T15:38:50.191055+00:00",
+      "kind": "tool",
+      "tool": "retrieve_design_knowledge",
+      "phase": "completed",
+      "status": "ok",
+      "elapsed_s": 0.055743200005963445
+    },
+    {
+      "utc": "2026-12-02T15:38:50.197279+00:00",
+      "kind": "tool",
+      "tool": "optimize_design",
+      "phase": "started"
+    },
+    {
+      "utc": "2026-12-02T15:39:07.918329+00:00",
+      "kind": "tool",
+      "tool": "optimize_design",
+      "phase": "completed",
+      "status": "ok",
+      "elapsed_s": 17.720834300038405
+    },
+    {
+      "utc": "2026-12-02T15:39:07.924328+00:00",
+      "kind": "tool",
+      "tool": "validate_design",
+      "phase": "started"
+    },
+    {
+      "utc": "2026-12-02T15:39:08.379503+00:00",
+      "kind": "tool",
+      "tool": "validate_design",
+      "phase": "completed",
+      "status": "ok",
+      "elapsed_s": 0.4490379000781104
+    },
+    {
+      "utc": "2026-12-02T15:39:08.384502+00:00",
+      "kind": "tool",
+      "tool": "predict_performance",
+      "phase": "started"
+    },
+    {
+      "utc": "2026-12-02T15:39:09.227721+00:00",
+      "kind": "tool",
+      "tool": "predict_performance",
+      "phase": "completed",
+      "status": "predicted",
+      "elapsed_s": 0.8414615000365302
+    },
+    {
+      "utc": "2026-12-02T15:39:09.234721+00:00",
+      "kind": "tool",
+      "tool": "assess_simulation_risk",
+      "phase": "started"
+    },
+    {
+      "utc": "2026-12-02T15:39:09.752852+00:00",
+      "kind": "tool",
+      "tool": "assess_simulation_risk",
+      "phase": "completed",
+      "status": "assessed_risk",
+      "elapsed_s": 0.5161565999733284
+    },
+    {
+      "utc": "2026-12-02T15:39:09.758854+00:00",
+      "kind": "tool",
+      "tool": "verify_design",
+      "phase": "started"
+    },
+    {
+      "utc": "2026-12-02T15:39:11.886434+00:00",
+      "kind": "tool",
+      "tool": "verify_design",
+      "phase": "completed",
+      "status": "ok",
+      "elapsed_s": 2.125817900057882
+    },
+    {
+      "utc": "2026-12-02T15:39:11.891987+00:00",
+      "kind": "tool",
+      "tool": "generate_report",
+      "phase": "started"
+    },
+    {
+      "utc": "2026-12-02T15:39:11.898086+00:00",
+      "kind": "tool",
+      "tool": "generate_report",
+      "phase": "completed",
+      "status": "verified_feasible",
+      "elapsed_s": 0.000929199974052608
+    }
+  ],
+  "trace": [
+    {
+      "evaluation": 1,
+      "status": "ok",
+      "feasible": true,
+      "best_power_mw": 0.2259715669335,
+      "wall_s": 1.7977974000386894
+    },
+    {
+      "evaluation": 2,
+      "status": "ok",
+      "feasible": true,
+      "best_power_mw": 0.2259715669335,
+      "wall_s": 3.4862372999778017
+    },
+    {
+      "evaluation": 3,
+      "status": "ok",
+      "feasible": true,
+      "best_power_mw": 0.2259715669335,
+      "wall_s": 5.157768300035968
+    },
+    {
+      "evaluation": 4,
+      "status": "ok",
+      "feasible": false,
+      "best_power_mw": 0.2259715669335,
+      "wall_s": 6.825126499985345
+    },
+    {
+      "evaluation": 5,
+      "status": "ok",
+      "feasible": false,
+      "best_power_mw": 0.2259715669335,
+      "wall_s": 8.494354699971154
+    },
+    {
+      "evaluation": 6,
+      "status": "ok",
+      "feasible": true,
+      "best_power_mw": 0.2259715669335,
+      "wall_s": 10.279959200066514
+    },
+    {
+      "evaluation": 7,
+      "status": "ok",
+      "feasible": true,
+      "best_power_mw": 0.2259715669335,
+      "wall_s": 11.959046500036493
+    },
+    {
+      "evaluation": 8,
+      "status": "ok",
+      "feasible": true,
+      "best_power_mw": 0.2259715669335,
+      "wall_s": 13.649388600024395
+    },
+    {
+      "evaluation": 9,
+      "status": "ambiguous",
+      "feasible": false,
+      "best_power_mw": 0.2259715669335,
+      "wall_s": 15.538064499967732
+    }
+  ],
+  "real_calls": 11,
+  "elapsed_s": 22.22827069996856,
+  "result": {
+    "status": "verified_feasible",
+    "result_state": "VERIFIED_FEASIBLE",
+    "route": "fresh_optimization",
+    "prediction": {
+      "status": "predicted",
+      "source": "surrogate",
+      "verified_by_spice": false,
+      "prediction_state": "PREDICTED_FEASIBLE",
+      "model_sha256": "5f6d447f8af4ff821ade2467d6d1b8300c78c1c9b5cb65146e4e722b8805cfc0",
+      "measurement_protocol": "single_condition_v3_400ppd",
+      "training_support": {
+        "nearest_normalized_rms_distance": 0.2125381849801858,
+        "sparse_support_warning": false,
+        "heuristic_not_a_probability": true
+      },
+      "metrics": {
+        "gain_db": 123.61259618381882,
+        "ugbw_hz": 2268676.8435999593,
+        "phase_margin_deg": 87.95171831548855,
+        "power_mw": 0.23602042560803194,
+        "offset_v": -0.0004205637325646774
+      },
+      "interval95_low": {
+        "gain_db": 121.89833661975568,
+        "ugbw_hz": 2103744.2656326047,
+        "phase_margin_deg": 87.50950545222415,
+        "power_mw": 0.22980547979284294,
+        "offset_v": -0.0009953746857589616
+      },
+      "interval95_high": {
+        "gain_db": 125.32685574788198,
+        "ugbw_hz": 2446540.0594396777,
+        "phase_margin_deg": 88.39393117875294,
+        "power_mw": 0.24240345075501304,
+        "offset_v": 0.00015424722062960632
+      },
+      "interval_mode": "raw",
+      "calibration": null,
+      "calibration_note": "Small-test intervals undercovered; predictions cannot release a design"
+    },
+    "risk": {
+      "status": "assessed_risk",
+      "source": "presimulation_parameter_model",
+      "risk_score": 0,
+      "risk_model": "legal_only",
+      "threshold": 1.01,
+      "risk_known": false,
+      "high_risk": null,
+      "verified_by_spice": false,
+      "scope": "Risk ranking only, never hard release; observed label pool mostly multicrosover C, no broad D/E generalization",
+      "score_is_calibrated_probability": false,
+      "note": "Prioritize simulation only; no hard rejection or replacement of SPICE"
+    },
+    "report": {
+      "status": "verified_feasible",
+      "report_path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\ui_redesign\\workbench_data\\jobs\\b027c0d0c7c8478d945a7a05d3f111f8\\design\\design_report.md",
+      "json_path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\ui_redesign\\workbench_data\\jobs\\b027c0d0c7c8478d945a7a05d3f111f8\\design\\design_report.json",
+      "verification_id": "6b0c55beb453_33b9f713",
+      "result_state": "VERIFIED_FEASIBLE"
+    },
+    "metrics": {
+      "gain_db": 124.559,
+      "ugbw_hz": 2258880,
+      "phase_margin_deg": 87.308,
+      "power_mw": 0.2259715669335,
+      "offset_v": -0.0003901506390321
+    },
+    "real_calls": 11,
+    "prediction_fallback_used": false,
+    "verified_condition_count": 1,
+    "mode": "deterministic_workflow",
+    "real_llm_used": false,
+    "tokens": null,
+    "intent": {
+      "circuit": "amp_smc",
+      "gain_db_min": 80,
+      "ugbw_hz_min": 1000000,
+      "phase_margin_min": 60,
+      "offset_abs_max_v": 0.01,
+      "process": "tt",
+      "voltage": 1.8,
+      "temperature_c": 27,
+      "budget": 9,
+      "seed": 42,
+      "power_mw_max": null,
+      "objective": "min_power",
+      "max_real_calls": 11,
+      "optimization_method": "bo",
+      "pvt_conditions": []
+    },
+    "max_real_calls": 11,
+    "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\ui_redesign\\workbench_data\\jobs\\b027c0d0c7c8478d945a7a05d3f111f8\\design"
+  },
+  "error": null
+}

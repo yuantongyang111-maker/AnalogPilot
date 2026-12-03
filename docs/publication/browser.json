@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "curated_http_service_and_actual_homepage",
+    "curated_schema_and_inline_save",
+    "curated_saved_gp_prediction_zero_spice_and_no_false_verification",
+    "commercial_backend_remains_unavailable"
+  ],
+  "errors": [],
+  "browser": "158.0.8127.37",
+  "new_spice_calls": 0,
+  "job_id": "bfd821c1b1b24e1ba91e19e4233995cc"
+}

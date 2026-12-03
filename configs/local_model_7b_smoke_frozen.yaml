@@ -1,0 +1,19 @@
+id: local_qwen_7b_smoke_v3_nf4
+quantization: {type: nf4, double_quant: true, compute_dtype: bfloat16, bitsandbytes: 0.45.5}
+model_size: 7B
+model: Qwen/Qwen2.5-7B-Instruct
+revision: a09a35458c702b33eeacc393d103063234e8bc28
+dtype: bfloat16
+attention: sdpa
+stream_shards_directly_to_gpu: true
+completion_reminders: 1
+rag_prefetch: true
+agent_mode: rag_history
+agent_max_turns: 10
+generation: {do_sample: false, max_new_tokens: 512, max_time_s: 45, max_input_tokens: 12000}
+last_position_logits_only: true
+search_budget: 8
+max_real_calls_including_verifications: 10
+request: 寻找增益至少80 dB、带宽至少1 MHz、相位裕度至少60度且功耗低的放大器
+purpose: larger_model_compatibility_pilot_after_stopping_1_5b_prompt_tuning
+paid_api_calls: 0

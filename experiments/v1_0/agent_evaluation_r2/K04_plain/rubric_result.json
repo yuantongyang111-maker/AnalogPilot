@@ -1,0 +1,9 @@
+{
+  "facts": [
+    false,
+    true,
+    false
+  ],
+  "scope": "Literal frozen rubric only, not expert semantic accuracy",
+  "answer": "要将SMC测试台的功耗从供电电流转换为毫瓦（mW），可以使用以下公式：功率 (mW) = 电流 (mA) × 电压 (V)。需要注意的是，在记录和报告中，电流应使用mA作为单位，电压应使用V作为单位。最终计算出的功率结果则以mW表示。"
+}

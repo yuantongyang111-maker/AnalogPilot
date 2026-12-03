@@ -1,0 +1,18 @@
+[
+  {
+    "state": "parsed",
+    "time_utc": "2026-12-02T08:48:44.981650+00:00"
+  },
+  {
+    "state": "retrieving",
+    "time_utc": "2026-12-02T08:48:45.438852+00:00"
+  },
+  {
+    "state": "optimizing",
+    "time_utc": "2026-12-02T08:48:46.457056+00:00"
+  },
+  {
+    "state": "no_feasible_design",
+    "time_utc": "2026-12-02T08:49:01.157987+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "count": 40,
+  "categories": {
+    "A": 26,
+    "C": 4,
+    "B": 10
+  },
+  "wall_s": 19.21685329999309,
+  "simulation_sum_s": 75.80079549970105,
+  "records_sha256": "74211aa846406c11aa5751e29e5fbbc51e297cc6979b6f17ab1922c12f1ea421",
+  "selection_sha256": "e972d277f4d5e9bcf04fe583561f7c2a766d70a1df0c29d398071fcf4343d065"
+}

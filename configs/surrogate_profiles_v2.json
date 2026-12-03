@@ -1,0 +1,35 @@
+{
+  "recommended": "targetwise_v2",
+  "scope": "New prediction API only. Existing v1 workflow/installed demo model remains its versionedGP35; no silent historical benchmark change.",
+  "profiles": {
+    "gp35": {
+      "artifact": "experiments/surrogate_v3/gp_seed0/model.pkl",
+      "sha256": "5f6d447f8af4ff821ade2467d6d1b8300c78c1c9b5cb65146e4e722b8805cfc0",
+      "train_n": 35,
+      "interval_scope": "Raw GP marginal intervals; empirical undercoverage documented"
+    },
+    "gp256": {
+      "artifact": "experiments/v1_0/surrogate/gp_n256_seed0/model.pkl",
+      "sha256": "86b07450205a4179905a3033df66f8e55a7c9fbe75bf0c947c56a13f0dda21f0",
+      "train_n": 256,
+      "interval_scope": "Raw GP marginal intervals; empirical undercoverage documented"
+    },
+    "targetwise_v2": {
+      "artifact": "experiments/model_search_v2/hybrid_selected.pkl",
+      "sha256": "0b8fd0eb40d5d9cc5f8d08e680db0413928fc4ae2c4575e3eca803be3f5970ee",
+      "train_n": 256,
+      "interval_scope": "Previously public32cal fixed-scale joint residual intervals; mixed56test descriptive only, no measurement-validity guarantee",
+      "evidence": "experiments/model_search_v2/test_evaluation.json",
+      "evidence_sha256": "7c686f8f260f52ec79cf7e174b8caae8472ee7e89b751cccc44242225ec89b97",
+      "target_variants": [
+        "matern",
+        "residual_rbf",
+        "residual_rbf",
+        "residual_rbf",
+        "matern"
+      ],
+      "valid_test_n": 50,
+      "ambiguous_test_n": 6
+    }
+  }
+}

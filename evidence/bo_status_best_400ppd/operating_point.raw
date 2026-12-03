@@ -1,0 +1,940 @@
+Title: test opamp acdc
+Date: Mon Nov 30 23:37:11  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: Operating Point
+Flags: real
+No. Variables: 465
+No. Points: 1
+Variables:
+	0	v(vdd)	voltage
+	1	v(cm0)	voltage
+	2	v(cm1)	voltage
+	3	v(cm2)	voltage
+	4	v(cm3)	voltage
+	5	v(gnda)	voltage
+	6	v(gndpsrr)	voltage
+	7	v(ib)	voltage
+	8	v(ib2)	voltage
+	9	v(ib3)	voltage
+	10	v(ib4)	voltage
+	11	v(ib5)	voltage
+	12	i(lfb)	current
+	13	v(m.x1.xm0.msky130_fd_pr__pfet_01v8#body)	voltage
+	14	v(m.x1.xm0.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	15	v(m.x1.xm0.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	16	v(m.x1.xm1.msky130_fd_pr__pfet_01v8#body)	voltage
+	17	v(m.x1.xm1.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	18	v(m.x1.xm1.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	19	v(m.x1.xm2.msky130_fd_pr__pfet_01v8#body)	voltage
+	20	v(m.x1.xm2.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	21	v(m.x1.xm2.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	22	v(m.x1.xm3.msky130_fd_pr__pfet_01v8#body)	voltage
+	23	v(m.x1.xm3.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	24	v(m.x1.xm3.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	25	v(m.x1.xm4.msky130_fd_pr__pfet_01v8#body)	voltage
+	26	v(m.x1.xm4.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	27	v(m.x1.xm4.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	28	v(m.x1.xm5.msky130_fd_pr__pfet_01v8#body)	voltage
+	29	v(m.x1.xm5.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	30	v(m.x1.xm5.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	31	v(m.x1.xm6.msky130_fd_pr__pfet_01v8#body)	voltage
+	32	v(m.x1.xm6.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	33	v(m.x1.xm6.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	34	v(m.x1.xm7.msky130_fd_pr__pfet_01v8#body)	voltage
+	35	v(m.x1.xm7.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	36	v(m.x1.xm7.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	37	v(m.x1.xm8.msky130_fd_pr__pfet_01v8#body)	voltage
+	38	v(m.x1.xm8.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	39	v(m.x1.xm8.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	40	v(m.x1.xm9.msky130_fd_pr__pfet_01v8#body)	voltage
+	41	v(m.x1.xm9.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	42	v(m.x1.xm9.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	43	v(m.x1.xm10.msky130_fd_pr__pfet_01v8#body)	voltage
+	44	v(m.x1.xm10.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	45	v(m.x1.xm10.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	46	v(m.x1.xm11.msky130_fd_pr__pfet_01v8#body)	voltage
+	47	v(m.x1.xm11.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	48	v(m.x1.xm11.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	49	v(m.x1.xm12.msky130_fd_pr__nfet_01v8#body)	voltage
+	50	v(m.x1.xm12.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	51	v(m.x1.xm12.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	52	v(m.x1.xm13.msky130_fd_pr__nfet_01v8#body)	voltage
+	53	v(m.x1.xm13.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	54	v(m.x1.xm13.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	55	v(m.x1.xm14.msky130_fd_pr__nfet_01v8#body)	voltage
+	56	v(m.x1.xm14.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	57	v(m.x1.xm14.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	58	v(m.x1.xm15.msky130_fd_pr__nfet_01v8#body)	voltage
+	59	v(m.x1.xm15.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	60	v(m.x1.xm15.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	61	v(m.x1.xm16.msky130_fd_pr__nfet_01v8#body)	voltage
+	62	v(m.x1.xm16.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	63	v(m.x1.xm16.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	64	v(m.x1.xm17.msky130_fd_pr__nfet_01v8#body)	voltage
+	65	v(m.x1.xm17.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	66	v(m.x1.xm17.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	67	v(m.x1.xm18.msky130_fd_pr__nfet_01v8#body)	voltage
+	68	v(m.x1.xm18.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	69	v(m.x1.xm18.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	70	v(m.x1.xm19.msky130_fd_pr__nfet_01v8#body)	voltage
+	71	v(m.x1.xm19.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	72	v(m.x1.xm19.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	73	v(m.x1.xm20.msky130_fd_pr__nfet_01v8#body)	voltage
+	74	v(m.x1.xm20.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	75	v(m.x1.xm20.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	76	v(m.x1.xm21.msky130_fd_pr__nfet_01v8#body)	voltage
+	77	v(m.x1.xm21.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	78	v(m.x1.xm21.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	79	v(m.x1.xm22.msky130_fd_pr__nfet_01v8#body)	voltage
+	80	v(m.x1.xm22.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	81	v(m.x1.xm22.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	82	v(m.x1.xm23.msky130_fd_pr__nfet_01v8#body)	voltage
+	83	v(m.x1.xm23.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	84	v(m.x1.xm23.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	85	v(m.x2.xm0.msky130_fd_pr__pfet_01v8#body)	voltage
+	86	v(m.x2.xm0.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	87	v(m.x2.xm0.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	88	v(m.x2.xm1.msky130_fd_pr__pfet_01v8#body)	voltage
+	89	v(m.x2.xm1.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	90	v(m.x2.xm1.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	91	v(m.x2.xm2.msky130_fd_pr__pfet_01v8#body)	voltage
+	92	v(m.x2.xm2.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	93	v(m.x2.xm2.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	94	v(m.x2.xm3.msky130_fd_pr__pfet_01v8#body)	voltage
+	95	v(m.x2.xm3.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	96	v(m.x2.xm3.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	97	v(m.x2.xm4.msky130_fd_pr__pfet_01v8#body)	voltage
+	98	v(m.x2.xm4.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	99	v(m.x2.xm4.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	100	v(m.x2.xm5.msky130_fd_pr__pfet_01v8#body)	voltage
+	101	v(m.x2.xm5.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	102	v(m.x2.xm5.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	103	v(m.x2.xm6.msky130_fd_pr__pfet_01v8#body)	voltage
+	104	v(m.x2.xm6.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	105	v(m.x2.xm6.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	106	v(m.x2.xm7.msky130_fd_pr__pfet_01v8#body)	voltage
+	107	v(m.x2.xm7.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	108	v(m.x2.xm7.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	109	v(m.x2.xm8.msky130_fd_pr__pfet_01v8#body)	voltage
+	110	v(m.x2.xm8.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	111	v(m.x2.xm8.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	112	v(m.x2.xm9.msky130_fd_pr__pfet_01v8#body)	voltage
+	113	v(m.x2.xm9.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	114	v(m.x2.xm9.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	115	v(m.x2.xm10.msky130_fd_pr__pfet_01v8#body)	voltage
+	116	v(m.x2.xm10.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	117	v(m.x2.xm10.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	118	v(m.x2.xm11.msky130_fd_pr__pfet_01v8#body)	voltage
+	119	v(m.x2.xm11.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	120	v(m.x2.xm11.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	121	v(m.x2.xm12.msky130_fd_pr__nfet_01v8#body)	voltage
+	122	v(m.x2.xm12.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	123	v(m.x2.xm12.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	124	v(m.x2.xm13.msky130_fd_pr__nfet_01v8#body)	voltage
+	125	v(m.x2.xm13.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	126	v(m.x2.xm13.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	127	v(m.x2.xm14.msky130_fd_pr__nfet_01v8#body)	voltage
+	128	v(m.x2.xm14.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	129	v(m.x2.xm14.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	130	v(m.x2.xm15.msky130_fd_pr__nfet_01v8#body)	voltage
+	131	v(m.x2.xm15.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	132	v(m.x2.xm15.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	133	v(m.x2.xm16.msky130_fd_pr__nfet_01v8#body)	voltage
+	134	v(m.x2.xm16.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	135	v(m.x2.xm16.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	136	v(m.x2.xm17.msky130_fd_pr__nfet_01v8#body)	voltage
+	137	v(m.x2.xm17.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	138	v(m.x2.xm17.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	139	v(m.x2.xm18.msky130_fd_pr__nfet_01v8#body)	voltage
+	140	v(m.x2.xm18.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	141	v(m.x2.xm18.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	142	v(m.x2.xm19.msky130_fd_pr__nfet_01v8#body)	voltage
+	143	v(m.x2.xm19.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	144	v(m.x2.xm19.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	145	v(m.x2.xm20.msky130_fd_pr__nfet_01v8#body)	voltage
+	146	v(m.x2.xm20.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	147	v(m.x2.xm20.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	148	v(m.x2.xm21.msky130_fd_pr__nfet_01v8#body)	voltage
+	149	v(m.x2.xm21.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	150	v(m.x2.xm21.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	151	v(m.x2.xm22.msky130_fd_pr__nfet_01v8#body)	voltage
+	152	v(m.x2.xm22.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	153	v(m.x2.xm22.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	154	v(m.x2.xm23.msky130_fd_pr__nfet_01v8#body)	voltage
+	155	v(m.x2.xm23.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	156	v(m.x2.xm23.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	157	v(m.x3.xm0.msky130_fd_pr__pfet_01v8#body)	voltage
+	158	v(m.x3.xm0.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	159	v(m.x3.xm0.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	160	v(m.x3.xm1.msky130_fd_pr__pfet_01v8#body)	voltage
+	161	v(m.x3.xm1.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	162	v(m.x3.xm1.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	163	v(m.x3.xm2.msky130_fd_pr__pfet_01v8#body)	voltage
+	164	v(m.x3.xm2.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	165	v(m.x3.xm2.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	166	v(m.x3.xm3.msky130_fd_pr__pfet_01v8#body)	voltage
+	167	v(m.x3.xm3.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	168	v(m.x3.xm3.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	169	v(m.x3.xm4.msky130_fd_pr__pfet_01v8#body)	voltage
+	170	v(m.x3.xm4.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	171	v(m.x3.xm4.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	172	v(m.x3.xm5.msky130_fd_pr__pfet_01v8#body)	voltage
+	173	v(m.x3.xm5.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	174	v(m.x3.xm5.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	175	v(m.x3.xm6.msky130_fd_pr__pfet_01v8#body)	voltage
+	176	v(m.x3.xm6.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	177	v(m.x3.xm6.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	178	v(m.x3.xm7.msky130_fd_pr__pfet_01v8#body)	voltage
+	179	v(m.x3.xm7.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	180	v(m.x3.xm7.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	181	v(m.x3.xm8.msky130_fd_pr__pfet_01v8#body)	voltage
+	182	v(m.x3.xm8.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	183	v(m.x3.xm8.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	184	v(m.x3.xm9.msky130_fd_pr__pfet_01v8#body)	voltage
+	185	v(m.x3.xm9.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	186	v(m.x3.xm9.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	187	v(m.x3.xm10.msky130_fd_pr__pfet_01v8#body)	voltage
+	188	v(m.x3.xm10.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	189	v(m.x3.xm10.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	190	v(m.x3.xm11.msky130_fd_pr__pfet_01v8#body)	voltage
+	191	v(m.x3.xm11.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	192	v(m.x3.xm11.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	193	v(m.x3.xm12.msky130_fd_pr__nfet_01v8#body)	voltage
+	194	v(m.x3.xm12.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	195	v(m.x3.xm12.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	196	v(m.x3.xm13.msky130_fd_pr__nfet_01v8#body)	voltage
+	197	v(m.x3.xm13.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	198	v(m.x3.xm13.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	199	v(m.x3.xm14.msky130_fd_pr__nfet_01v8#body)	voltage
+	200	v(m.x3.xm14.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	201	v(m.x3.xm14.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	202	v(m.x3.xm15.msky130_fd_pr__nfet_01v8#body)	voltage
+	203	v(m.x3.xm15.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	204	v(m.x3.xm15.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	205	v(m.x3.xm16.msky130_fd_pr__nfet_01v8#body)	voltage
+	206	v(m.x3.xm16.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	207	v(m.x3.xm16.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	208	v(m.x3.xm17.msky130_fd_pr__nfet_01v8#body)	voltage
+	209	v(m.x3.xm17.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	210	v(m.x3.xm17.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	211	v(m.x3.xm18.msky130_fd_pr__nfet_01v8#body)	voltage
+	212	v(m.x3.xm18.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	213	v(m.x3.xm18.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	214	v(m.x3.xm19.msky130_fd_pr__nfet_01v8#body)	voltage
+	215	v(m.x3.xm19.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	216	v(m.x3.xm19.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	217	v(m.x3.xm20.msky130_fd_pr__nfet_01v8#body)	voltage
+	218	v(m.x3.xm20.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	219	v(m.x3.xm20.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	220	v(m.x3.xm21.msky130_fd_pr__nfet_01v8#body)	voltage
+	221	v(m.x3.xm21.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	222	v(m.x3.xm21.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	223	v(m.x3.xm22.msky130_fd_pr__nfet_01v8#body)	voltage
+	224	v(m.x3.xm22.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	225	v(m.x3.xm22.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	226	v(m.x3.xm23.msky130_fd_pr__nfet_01v8#body)	voltage
+	227	v(m.x3.xm23.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	228	v(m.x3.xm23.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	229	v(m.x4.xm0.msky130_fd_pr__pfet_01v8#body)	voltage
+	230	v(m.x4.xm0.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	231	v(m.x4.xm0.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	232	v(m.x4.xm1.msky130_fd_pr__pfet_01v8#body)	voltage
+	233	v(m.x4.xm1.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	234	v(m.x4.xm1.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	235	v(m.x4.xm2.msky130_fd_pr__pfet_01v8#body)	voltage
+	236	v(m.x4.xm2.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	237	v(m.x4.xm2.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	238	v(m.x4.xm3.msky130_fd_pr__pfet_01v8#body)	voltage
+	239	v(m.x4.xm3.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	240	v(m.x4.xm3.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	241	v(m.x4.xm4.msky130_fd_pr__pfet_01v8#body)	voltage
+	242	v(m.x4.xm4.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	243	v(m.x4.xm4.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	244	v(m.x4.xm5.msky130_fd_pr__pfet_01v8#body)	voltage
+	245	v(m.x4.xm5.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	246	v(m.x4.xm5.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	247	v(m.x4.xm6.msky130_fd_pr__pfet_01v8#body)	voltage
+	248	v(m.x4.xm6.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	249	v(m.x4.xm6.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	250	v(m.x4.xm7.msky130_fd_pr__pfet_01v8#body)	voltage
+	251	v(m.x4.xm7.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	252	v(m.x4.xm7.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	253	v(m.x4.xm8.msky130_fd_pr__pfet_01v8#body)	voltage
+	254	v(m.x4.xm8.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	255	v(m.x4.xm8.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	256	v(m.x4.xm9.msky130_fd_pr__pfet_01v8#body)	voltage
+	257	v(m.x4.xm9.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	258	v(m.x4.xm9.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	259	v(m.x4.xm10.msky130_fd_pr__pfet_01v8#body)	voltage
+	260	v(m.x4.xm10.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	261	v(m.x4.xm10.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	262	v(m.x4.xm11.msky130_fd_pr__pfet_01v8#body)	voltage
+	263	v(m.x4.xm11.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	264	v(m.x4.xm11.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	265	v(m.x4.xm12.msky130_fd_pr__nfet_01v8#body)	voltage
+	266	v(m.x4.xm12.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	267	v(m.x4.xm12.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	268	v(m.x4.xm13.msky130_fd_pr__nfet_01v8#body)	voltage
+	269	v(m.x4.xm13.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	270	v(m.x4.xm13.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	271	v(m.x4.xm14.msky130_fd_pr__nfet_01v8#body)	voltage
+	272	v(m.x4.xm14.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	273	v(m.x4.xm14.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	274	v(m.x4.xm15.msky130_fd_pr__nfet_01v8#body)	voltage
+	275	v(m.x4.xm15.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	276	v(m.x4.xm15.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	277	v(m.x4.xm16.msky130_fd_pr__nfet_01v8#body)	voltage
+	278	v(m.x4.xm16.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	279	v(m.x4.xm16.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	280	v(m.x4.xm17.msky130_fd_pr__nfet_01v8#body)	voltage
+	281	v(m.x4.xm17.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	282	v(m.x4.xm17.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	283	v(m.x4.xm18.msky130_fd_pr__nfet_01v8#body)	voltage
+	284	v(m.x4.xm18.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	285	v(m.x4.xm18.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	286	v(m.x4.xm19.msky130_fd_pr__nfet_01v8#body)	voltage
+	287	v(m.x4.xm19.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	288	v(m.x4.xm19.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	289	v(m.x4.xm20.msky130_fd_pr__nfet_01v8#body)	voltage
+	290	v(m.x4.xm20.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	291	v(m.x4.xm20.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	292	v(m.x4.xm21.msky130_fd_pr__nfet_01v8#body)	voltage
+	293	v(m.x4.xm21.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	294	v(m.x4.xm21.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	295	v(m.x4.xm22.msky130_fd_pr__nfet_01v8#body)	voltage
+	296	v(m.x4.xm22.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	297	v(m.x4.xm22.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	298	v(m.x4.xm23.msky130_fd_pr__nfet_01v8#body)	voltage
+	299	v(m.x4.xm23.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	300	v(m.x4.xm23.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	301	v(m.x5.xm0.msky130_fd_pr__pfet_01v8#body)	voltage
+	302	v(m.x5.xm0.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	303	v(m.x5.xm0.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	304	v(m.x5.xm1.msky130_fd_pr__pfet_01v8#body)	voltage
+	305	v(m.x5.xm1.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	306	v(m.x5.xm1.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	307	v(m.x5.xm2.msky130_fd_pr__pfet_01v8#body)	voltage
+	308	v(m.x5.xm2.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	309	v(m.x5.xm2.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	310	v(m.x5.xm3.msky130_fd_pr__pfet_01v8#body)	voltage
+	311	v(m.x5.xm3.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	312	v(m.x5.xm3.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	313	v(m.x5.xm4.msky130_fd_pr__pfet_01v8#body)	voltage
+	314	v(m.x5.xm4.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	315	v(m.x5.xm4.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	316	v(m.x5.xm5.msky130_fd_pr__pfet_01v8#body)	voltage
+	317	v(m.x5.xm5.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	318	v(m.x5.xm5.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	319	v(m.x5.xm6.msky130_fd_pr__pfet_01v8#body)	voltage
+	320	v(m.x5.xm6.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	321	v(m.x5.xm6.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	322	v(m.x5.xm7.msky130_fd_pr__pfet_01v8#body)	voltage
+	323	v(m.x5.xm7.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	324	v(m.x5.xm7.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	325	v(m.x5.xm8.msky130_fd_pr__pfet_01v8#body)	voltage
+	326	v(m.x5.xm8.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	327	v(m.x5.xm8.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	328	v(m.x5.xm9.msky130_fd_pr__pfet_01v8#body)	voltage
+	329	v(m.x5.xm9.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	330	v(m.x5.xm9.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	331	v(m.x5.xm10.msky130_fd_pr__pfet_01v8#body)	voltage
+	332	v(m.x5.xm10.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	333	v(m.x5.xm10.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	334	v(m.x5.xm11.msky130_fd_pr__pfet_01v8#body)	voltage
+	335	v(m.x5.xm11.msky130_fd_pr__pfet_01v8#dbody)	voltage
+	336	v(m.x5.xm11.msky130_fd_pr__pfet_01v8#sbody)	voltage
+	337	v(m.x5.xm12.msky130_fd_pr__nfet_01v8#body)	voltage
+	338	v(m.x5.xm12.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	339	v(m.x5.xm12.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	340	v(m.x5.xm13.msky130_fd_pr__nfet_01v8#body)	voltage
+	341	v(m.x5.xm13.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	342	v(m.x5.xm13.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	343	v(m.x5.xm14.msky130_fd_pr__nfet_01v8#body)	voltage
+	344	v(m.x5.xm14.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	345	v(m.x5.xm14.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	346	v(m.x5.xm15.msky130_fd_pr__nfet_01v8#body)	voltage
+	347	v(m.x5.xm15.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	348	v(m.x5.xm15.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	349	v(m.x5.xm16.msky130_fd_pr__nfet_01v8#body)	voltage
+	350	v(m.x5.xm16.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	351	v(m.x5.xm16.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	352	v(m.x5.xm17.msky130_fd_pr__nfet_01v8#body)	voltage
+	353	v(m.x5.xm17.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	354	v(m.x5.xm17.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	355	v(m.x5.xm18.msky130_fd_pr__nfet_01v8#body)	voltage
+	356	v(m.x5.xm18.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	357	v(m.x5.xm18.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	358	v(m.x5.xm19.msky130_fd_pr__nfet_01v8#body)	voltage
+	359	v(m.x5.xm19.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	360	v(m.x5.xm19.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	361	v(m.x5.xm20.msky130_fd_pr__nfet_01v8#body)	voltage
+	362	v(m.x5.xm20.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	363	v(m.x5.xm20.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	364	v(m.x5.xm21.msky130_fd_pr__nfet_01v8#body)	voltage
+	365	v(m.x5.xm21.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	366	v(m.x5.xm21.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	367	v(m.x5.xm22.msky130_fd_pr__nfet_01v8#body)	voltage
+	368	v(m.x5.xm22.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	369	v(m.x5.xm22.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	370	v(m.x5.xm23.msky130_fd_pr__nfet_01v8#body)	voltage
+	371	v(m.x5.xm23.msky130_fd_pr__nfet_01v8#dbody)	voltage
+	372	v(m.x5.xm23.msky130_fd_pr__nfet_01v8#sbody)	voltage
+	373	v(npsr1)	voltage
+	374	offset_v	notype
+	375	v(opin)	voltage
+	376	v(opout)	voltage
+	377	v(opout_dc)	voltage
+	378	power_mw	notype
+	379	v(ppsr1)	voltage
+	380	v(signal_in)	voltage
+	381	i(v1)	current
+	382	i(v2)	current
+	383	i(vcmac1)	current
+	384	i(vcmac2)	current
+	385	i(vcmdc)	current
+	386	v(vdddc)	voltage
+	387	v(vddpsrr)	voltage
+	388	i(vgndapsrr)	current
+	389	i(vin)	current
+	390	i(vindc)	current
+	391	v(vout6)	voltage
+	392	v(vss)	voltage
+	393	i(vvddapsrr)	current
+	394	i(vvdddc)	current
+	395	v(x1.dm_1)	voltage
+	396	v(x1.dm_2)	voltage
+	397	v(x1.net31)	voltage
+	398	v(x1.net043)	voltage
+	399	v(x1.net049)	voltage
+	400	v(x1.net050)	voltage
+	401	v(x1.net54)	voltage
+	402	v(x1.net56)	voltage
+	403	v(x1.net063)	voltage
+	404	v(x1.vb3)	voltage
+	405	v(x1.vb4)	voltage
+	406	v(x1.voutn)	voltage
+	407	v(x1.xc0.a)	voltage
+	408	v(x1.xc0.b1)	voltage
+	409	v(x2.dm_1)	voltage
+	410	v(x2.dm_2)	voltage
+	411	v(x2.net31)	voltage
+	412	v(x2.net043)	voltage
+	413	v(x2.net049)	voltage
+	414	v(x2.net050)	voltage
+	415	v(x2.net54)	voltage
+	416	v(x2.net56)	voltage
+	417	v(x2.net063)	voltage
+	418	v(x2.vb3)	voltage
+	419	v(x2.vb4)	voltage
+	420	v(x2.voutn)	voltage
+	421	v(x2.xc0.a)	voltage
+	422	v(x2.xc0.b1)	voltage
+	423	v(x3.dm_1)	voltage
+	424	v(x3.dm_2)	voltage
+	425	v(x3.net31)	voltage
+	426	v(x3.net043)	voltage
+	427	v(x3.net049)	voltage
+	428	v(x3.net050)	voltage
+	429	v(x3.net54)	voltage
+	430	v(x3.net56)	voltage
+	431	v(x3.net063)	voltage
+	432	v(x3.vb3)	voltage
+	433	v(x3.vb4)	voltage
+	434	v(x3.voutn)	voltage
+	435	v(x3.xc0.a)	voltage
+	436	v(x3.xc0.b1)	voltage
+	437	v(x4.dm_1)	voltage
+	438	v(x4.dm_2)	voltage
+	439	v(x4.net31)	voltage
+	440	v(x4.net043)	voltage
+	441	v(x4.net049)	voltage
+	442	v(x4.net050)	voltage
+	443	v(x4.net54)	voltage
+	444	v(x4.net56)	voltage
+	445	v(x4.net063)	voltage
+	446	v(x4.vb3)	voltage
+	447	v(x4.vb4)	voltage
+	448	v(x4.voutn)	voltage
+	449	v(x4.xc0.a)	voltage
+	450	v(x4.xc0.b1)	voltage
+	451	v(x5.dm_1)	voltage
+	452	v(x5.dm_2)	voltage
+	453	v(x5.net31)	voltage
+	454	v(x5.net043)	voltage
+	455	v(x5.net049)	voltage
+	456	v(x5.net050)	voltage
+	457	v(x5.net54)	voltage
+	458	v(x5.net56)	voltage
+	459	v(x5.net063)	voltage
+	460	v(x5.vb3)	voltage
+	461	v(x5.vb4)	voltage
+	462	v(x5.voutn)	voltage
+	463	v(x5.xc0.a)	voltage
+	464	v(x5.xc0.b1)	voltage
+Values:
+ 0	1.800000000000000e+00
+	4.500000000000000e-01
+	4.500000000000000e-01
+	4.497655395098263e-01
+	4.497655395098263e-01
+	2.559656284283846e-05
+	0.000000000000000e+00
+	7.937140016036135e-01
+	7.937140016036135e-01
+	7.937140016036131e-01
+	7.937140016036131e-01
+	7.937140016036135e-01
+	-3.469446951953614e-18
+	1.799999999987262e+00
+	1.799999999968224e+00
+	1.799999999993632e+00
+	1.799999999984849e+00
+	1.799999999962553e+00
+	1.799999999992425e+00
+	1.799999999984849e+00
+	1.799999999962553e+00
+	1.799999999992425e+00
+	1.799999999985753e+00
+	1.799999999964619e+00
+	1.799999999992877e+00
+	1.799999999997416e+00
+	1.799999999993539e+00
+	1.799999999998708e+00
+	1.799999999988075e+00
+	1.799999999970205e+00
+	1.799999999994038e+00
+	1.799999999986607e+00
+	1.799999999966582e+00
+	1.799999999993304e+00
+	1.799999999985265e+00
+	1.799999999963493e+00
+	1.799999999992633e+00
+	1.603217071997988e+00
+	1.603217071974512e+00
+	1.603217072012207e+00
+	1.603217071997934e+00
+	1.603217071974461e+00
+	1.603217072012180e+00
+	1.799999999985705e+00
+	1.799999999964604e+00
+	1.799999999992853e+00
+	1.799999999981802e+00
+	1.799999999956895e+00
+	1.799999999990902e+00
+	8.729328594334222e-12
+	1.999282117259135e-11
+	6.195162944777552e-12
+	8.729328594332467e-12
+	1.999282117258700e-11
+	6.195162944776647e-12
+	8.621481828807362e-12
+	2.155296026755520e-11
+	4.310740914263683e-12
+	1.227461408898995e-11
+	2.780509774262077e-11
+	9.012094266818770e-12
+	1.081460283229844e-11
+	2.418605154629876e-11
+	8.257648648367127e-12
+	9.152493240140213e-13
+	2.288123309719352e-12
+	4.576246619921486e-13
+	9.152493240140076e-13
+	2.288123309719318e-12
+	4.576246619921417e-13
+	1.437393611708809e-12
+	3.593484028315395e-12
+	7.186968058310636e-13
+	1.425173616637467e-12
+	3.562934040655553e-12
+	7.125868082955910e-13
+	8.625911307629725e-12
+	2.156402535216136e-11
+	4.312955653674793e-12
+	8.180404949591541e-12
+	2.045087208828671e-11
+	4.090202474662935e-12
+	5.747069071404999e-12
+	1.436767266273714e-11
+	2.873534535609177e-12
+	1.799999999987262e+00
+	1.799999999968224e+00
+	1.799999999993632e+00
+	1.799999999984849e+00
+	1.799999999962553e+00
+	1.799999999992425e+00
+	1.799999999984849e+00
+	1.799999999962553e+00
+	1.799999999992425e+00
+	1.799999999985753e+00
+	1.799999999964619e+00
+	1.799999999992877e+00
+	1.799999999997416e+00
+	1.799999999993539e+00
+	1.799999999998708e+00
+	1.799999999988075e+00
+	1.799999999970206e+00
+	1.799999999994038e+00
+	1.799999999986607e+00
+	1.799999999966582e+00
+	1.799999999993304e+00
+	1.799999999985265e+00
+	1.799999999963493e+00
+	1.799999999992633e+00
+	1.603217071995258e+00
+	1.603217071971782e+00
+	1.603217072009477e+00
+	1.603217071995204e+00
+	1.603217071971731e+00
+	1.603217072009450e+00
+	1.799999999985705e+00
+	1.799999999964604e+00
+	1.799999999992853e+00
+	1.799999999981802e+00
+	1.799999999956895e+00
+	1.799999999990902e+00
+	8.729328594334220e-12
+	1.999282117259136e-11
+	6.195162944777546e-12
+	8.729328594332913e-12
+	1.999282117258811e-11
+	6.195162944776877e-12
+	8.621481828807357e-12
+	2.155296026755520e-11
+	4.310740914263681e-12
+	1.227461408884360e-11
+	2.780509774236872e-11
+	9.012094266631749e-12
+	1.081460283224250e-11
+	2.418605154627075e-11
+	8.257648648227299e-12
+	9.152493240140185e-13
+	2.288123309719345e-12
+	4.576246619921471e-13
+	9.152493240140106e-13
+	2.288123309719325e-12
+	4.576246619921432e-13
+	1.437393611651886e-12
+	3.593484028173088e-12
+	7.186968058026025e-13
+	1.425173616581536e-12
+	3.562934040515727e-12
+	7.125868082676259e-13
+	8.625911307629732e-12
+	2.156402535216138e-11
+	4.312955653674796e-12
+	8.180404949591453e-12
+	2.045087208828649e-11
+	4.090202474662890e-12
+	5.747069071325416e-12
+	1.436767266253819e-11
+	2.873534535569385e-12
+	1.799999999987262e+00
+	1.799999999968224e+00
+	1.799999999993632e+00
+	1.799999999984849e+00
+	1.799999999962553e+00
+	1.799999999992425e+00
+	1.799999999984849e+00
+	1.799999999962553e+00
+	1.799999999992425e+00
+	1.799999999985753e+00
+	1.799999999964619e+00
+	1.799999999992877e+00
+	1.799999999997416e+00
+	1.799999999993539e+00
+	1.799999999998708e+00
+	1.799999999988075e+00
+	1.799999999970206e+00
+	1.799999999994038e+00
+	1.799999999986607e+00
+	1.799999999966582e+00
+	1.799999999993304e+00
+	1.799999999985265e+00
+	1.799999999963493e+00
+	1.799999999992633e+00
+	1.603217071987974e+00
+	1.603217071964498e+00
+	1.603217072002193e+00
+	1.603217071987920e+00
+	1.603217071964447e+00
+	1.603217072002166e+00
+	1.799999999985705e+00
+	1.799999999964604e+00
+	1.799999999992853e+00
+	1.799999999981802e+00
+	1.799999999956895e+00
+	1.799999999990902e+00
+	8.729328594334227e-12
+	1.999282117259134e-11
+	6.195162944777580e-12
+	8.729328594333818e-12
+	1.999282117259034e-11
+	6.195162944777363e-12
+	8.621481828807370e-12
+	2.155296026755523e-11
+	4.310740914263687e-12
+	1.227461408909047e-11
+	2.780509774279388e-11
+	9.012094266947227e-12
+	1.081460283233879e-11
+	2.418605154632208e-11
+	8.257648648464863e-12
+	9.152493240140336e-13
+	2.288123309719383e-12
+	4.576246619921547e-13
+	9.152493240140279e-13
+	2.288123309719368e-12
+	4.576246619921519e-13
+	1.437393611747909e-12
+	3.593484028413144e-12
+	7.186968058506135e-13
+	1.425173616676247e-12
+	3.562934040752504e-12
+	7.125868083149811e-13
+	8.625911307628438e-12
+	2.156402535215816e-11
+	4.312955653674149e-12
+	8.180404949718855e-12
+	2.045087208860492e-11
+	4.090202474726591e-12
+	5.747069071143519e-12
+	1.436767266208344e-11
+	2.873534535478437e-12
+	1.799999999987262e+00
+	1.799999999968224e+00
+	1.799999999993632e+00
+	1.799999999984849e+00
+	1.799999999962553e+00
+	1.799999999992425e+00
+	1.799999999984849e+00
+	1.799999999962553e+00
+	1.799999999992425e+00
+	1.799999999985753e+00
+	1.799999999964619e+00
+	1.799999999992877e+00
+	1.799999999997416e+00
+	1.799999999993539e+00
+	1.799999999998708e+00
+	1.799999999988075e+00
+	1.799999999970206e+00
+	1.799999999994038e+00
+	1.799999999986607e+00
+	1.799999999966582e+00
+	1.799999999993304e+00
+	1.799999999985265e+00
+	1.799999999963493e+00
+	1.799999999992633e+00
+	1.603217071993429e+00
+	1.603217071969954e+00
+	1.603217072007649e+00
+	1.603217071993376e+00
+	1.603217071969903e+00
+	1.603217072007622e+00
+	1.799999999985705e+00
+	1.799999999964604e+00
+	1.799999999992853e+00
+	1.799999999981802e+00
+	1.799999999956895e+00
+	1.799999999990902e+00
+	8.729328594334225e-12
+	1.999282117259134e-11
+	6.195162944777574e-12
+	8.729328594335251e-12
+	1.999282117259389e-11
+	6.195162944778098e-12
+	8.621481828807373e-12
+	2.155296026755523e-11
+	4.310740914263689e-12
+	1.227461408904718e-11
+	2.780509774271933e-11
+	9.012094266891920e-12
+	1.081460283232238e-11
+	2.418605154631425e-11
+	8.257648648423459e-12
+	9.152493240140314e-13
+	2.288123309719377e-12
+	4.576246619921536e-13
+	9.152493240140370e-13
+	2.288123309719392e-12
+	4.576246619921564e-13
+	1.437393611731076e-12
+	3.593484028371063e-12
+	7.186968058421973e-13
+	1.425173616659647e-12
+	3.562934040711004e-12
+	7.125868083066814e-13
+	8.625911307628284e-12
+	2.156402535215777e-11
+	4.312955653674072e-12
+	8.180404949733779e-12
+	2.045087208864222e-11
+	4.090202474734054e-12
+	5.747069071279943e-12
+	1.436767266242451e-11
+	2.873534535546648e-12
+	1.799999999987262e+00
+	1.799999999968224e+00
+	1.799999999993632e+00
+	1.799999999984849e+00
+	1.799999999962553e+00
+	1.799999999992425e+00
+	1.799999999984849e+00
+	1.799999999962553e+00
+	1.799999999992425e+00
+	1.799999999985753e+00
+	1.799999999964619e+00
+	1.799999999992877e+00
+	1.799999999997416e+00
+	1.799999999993539e+00
+	1.799999999998708e+00
+	1.799999999988075e+00
+	1.799999999970205e+00
+	1.799999999994038e+00
+	1.799999999986607e+00
+	1.799999999966582e+00
+	1.799999999993304e+00
+	1.799999999985265e+00
+	1.799999999963493e+00
+	1.799999999992633e+00
+	1.603217071990389e+00
+	1.603217071966913e+00
+	1.603217072004608e+00
+	1.603217071990335e+00
+	1.603217071966862e+00
+	1.603217072004581e+00
+	1.799999999985705e+00
+	1.799999999964604e+00
+	1.799999999992853e+00
+	1.799999999981802e+00
+	1.799999999956895e+00
+	1.799999999990902e+00
+	8.729328594334222e-12
+	1.999282117259136e-11
+	6.195162944777550e-12
+	8.729328594332390e-12
+	1.999282117258678e-11
+	6.195162944776632e-12
+	8.621481828807357e-12
+	2.155296026755520e-11
+	4.310740914263681e-12
+	1.227461408894876e-11
+	2.780509774254984e-11
+	9.012094266766139e-12
+	1.081460283228442e-11
+	2.418605154629486e-11
+	8.257648648328952e-12
+	9.152493240140197e-13
+	2.288123309719348e-12
+	4.576246619921477e-13
+	9.152493240140191e-13
+	2.288123309719346e-12
+	4.576246619921474e-13
+	1.437393611692790e-12
+	3.593484028275347e-12
+	7.186968058230541e-13
+	1.425173616621884e-12
+	3.562934040616596e-12
+	7.125868082877997e-13
+	8.625911307628446e-12
+	2.156402535215818e-11
+	4.312955653674153e-12
+	8.180404949717966e-12
+	2.045087208860270e-11
+	4.090202474726147e-12
+	5.747069071223100e-12
+	1.436767266228240e-11
+	2.873534535518227e-12
+	4.497655395061884e-01
+	-2.344604983591236e-04
+	4.500000000000000e-01
+	4.497655395161928e-01
+	4.497655395161928e-01
+	1.257282548420479e-01
+	4.497655394952744e-01
+	4.500000000000000e-01
+	-2.095470914456670e-04
+	2.589188705061256e-04
+	0.000000000000000e+00
+	4.065758146820642e-19
+	0.000000000000000e+00
+	1.800000000000000e+00
+	1.800000000000000e+00
+	6.472971762828576e-05
+	0.000000000000000e+00
+	0.000000000000000e+00
+	4.497655395016409e-01
+	0.000000000000000e+00
+	-6.984903046902146e-05
+	-6.984903046780439e-05
+	6.151262751705318e-01
+	1.054188379489013e-01
+	1.603217072026426e+00
+	6.800427880046278e-01
+	6.444267846354634e-01
+	7.411500052700891e-01
+	6.466571442032304e-02
+	6.466571442032198e-02
+	1.044537524793390e-01
+	6.796887741969563e-01
+	6.151262751706710e-01
+	8.567116279962470e-01
+	4.497655395161927e-01
+	4.497655395161928e-01
+	6.151262751705673e-01
+	1.054188379444049e-01
+	1.603217072023696e+00
+	6.800427880046285e-01
+	6.444267846354563e-01
+	7.411500052700877e-01
+	6.466571442032282e-02
+	6.466571442032221e-02
+	1.044537524749227e-01
+	6.796887741969562e-01
+	6.151262751706712e-01
+	8.567116279890918e-01
+	4.497655395098263e-01
+	4.497655395098263e-01
+	6.151262751706383e-01
+	1.054188379519898e-01
+	1.603217072016412e+00
+	6.800427880045252e-01
+	6.444267846456455e-01
+	7.411500052702151e-01
+	6.466571442032398e-02
+	6.466571442032354e-02
+	1.044537524824012e-01
+	6.796887741969571e-01
+	6.151262751706703e-01
+	8.567116280011610e-01
+	4.497655394952744e-01
+	4.497655394952744e-01
+	6.151262751707520e-01
+	1.054188379506602e-01
+	1.603217072021868e+00
+	6.800427880045129e-01
+	6.444267846468392e-01
+	7.411500052702302e-01
+	6.466571442032382e-02
+	6.466571442032426e-02
+	1.044537524810905e-01
+	6.796887741969572e-01
+	6.151262751706705e-01
+	8.567116279990444e-01
+	4.497655395061883e-01
+	4.497655395061884e-01
+	6.151262751705247e-01
+	1.054188379476359e-01
+	1.603217072018827e+00
+	6.800427880045258e-01
+	6.444267846455745e-01
+	7.411500052702138e-01
+	6.466571442032293e-02
+	6.466571442032287e-02
+	1.044537524781086e-01
+	6.796887741969562e-01
+	6.151262751706712e-01
+	8.567116279942333e-01
+	4.497655395016408e-01
+	4.497655395016409e-01
+

@@ -1,0 +1,30 @@
+{
+  "status": "model_format_error",
+  "raw_message": {
+    "role": "assistant",
+    "content": "不能将UGBW填0并标为可行。根据提供的信息，没有单位增益交越时，UGBW与该处相位无法按本测试台定义可靠提取，应记录C类歧义、保留日志和波形，不能填0后放行。\n\n相关证据如下：\n- 来源：knowledge/eda_reference_v1.md\n```\n没有单位增益交越时，UGBW与该处相位无法按本测试台定义可靠提取；应记录C类歧义、保留日志和波形，不能填0后放行。\n```"
+  },
+  "usage": [
+    {
+      "prompt_tokens": 2937,
+      "completion_tokens": 126,
+      "total_tokens": 3063,
+      "inference_s": 3.181478900000002,
+      "raw_output": "不能将UGBW填0并标为可行。根据提供的信息，没有单位增益交越时，UGBW与该处相位无法按本测试台定义可靠提取，应记录C类歧义、保留日志和波形，不能填0后放行。\n\n相关证据如下：\n- 来源：knowledge/eda_reference_v1.md\n```\n没有单位增益交越时，UGBW与该处相位无法按本测试台定义可靠提取；应记录C类歧义、保留日志和波形，不能填0后放行。\n```",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "real_llm_used": true,
+  "reported_as_verified_performance": false,
+  "claims": [],
+  "tool_attempts": 1,
+  "tool_errors": 1,
+  "mode": "rag_history",
+  "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+  "wall_s": 3.1843802999937907,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\K01_rag_history",
+  "scope": "Knowledge/diagnosis only; never a release report. Quote membership is not semantic citation accuracy."
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "history",
+  "mode": "rag",
+  "tool_result": null,
+  "real_calls": 0,
+  "real_llm_used": true,
+  "usage": [
+    {
+      "prompt_tokens": 2053,
+      "completion_tokens": 134,
+      "total_tokens": 2187,
+      "inference_s": 3.3087584999999535,
+      "raw_output": "ronics cannot be mixed between different processes (22/180nm vs SKY130) and topologies. Given the current specifications for the SKY130 SMC circuit, there are no historical designs available that match these exact parameters. The historical data available does not provide designs that strictly adhere to the SKY130 process technology and the specific topology of SMC. Therefore, no history candidates can be provided under the given constraints.\n\nLimitation: Historical data retrieval is restricted to matching circuits, processes, and topologies exactly as specified. No historical designs can be used as candidates due to the mismatch in process technology and topology.",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "tool_attempts": 0,
+  "tool_errors": 0,
+  "tool_events": [],
+  "wall_s": 3.3479689999949187,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\H04_rag",
+  "reported_as_verified_performance": false,
+  "note": "An expected illegal-parameter rejection is correct handling, not a legal feasible circuit."
+}

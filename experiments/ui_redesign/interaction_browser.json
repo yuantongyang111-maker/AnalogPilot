@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "panel_close_open_pointer_and_keyboard_resize_sidebar_toggle",
+    "final_three_desktop_sizes_and_narrow_drawer",
+    "actual_retrieval_math_citation_long_multiturn_enter_shiftenter",
+    "missing_unit_error_no_implicit_execution",
+    "actual_opt_in_targetwise_model_prediction_no_spice_claim",
+    "illegal_range_rejected_parameter_file_import_ignores_performance",
+    "out_of_domain_prediction_error_retains_no_fake_truth",
+    "insufficient_full_workflow_budget_zero_spice",
+    "stop_button_actual_local_llm_task_cooperative_cancel_zero_spice",
+    "prior_unstated_power_cap_llm_hallucination_rejected_and_preserved",
+    "actual_local_qwen7b_parse_schema_then_confirmation_no_numeric_invention",
+    "historical_metrics_search_and_persistent_restore"
+  ],
+  "errors": [],
+  "browser": "158.0.8127.37",
+  "utc": "2026-12-02T15:46:52.006Z",
+  "new_spice_calls": 0,
+  "scope": "retrieval/prediction/local LLM and rendering; true optimization belongs to separate frozen task"
+}

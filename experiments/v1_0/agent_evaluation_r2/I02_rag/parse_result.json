@@ -1,0 +1,42 @@
+{
+  "result_state": "NEEDS_CLARIFICATION",
+  "extraction": {
+    "request": "做一个增益80、带宽1的SMC，我还没有确认单位。",
+    "message": {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "local_109_0",
+          "type": "function",
+          "function": {
+            "name": "submit_spec",
+            "arguments": "{\"circuit\": \"amp_smc\", \"gain_db_min\": 80, \"ugbw_hz_min\": 1, \"needs_clarification\": true}"
+          }
+        }
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1087,
+      "completion_tokens": 49,
+      "total_tokens": 1136,
+      "inference_s": 1.2232408000000987,
+      "raw_output": "<tool_call>\n{\"name\": \"submit_spec\", \"arguments\": {\"circuit\": \"amp_smc\", \"gain_db_min\": 80, \"ugbw_hz_min\": 1, \"needs_clarification\": true}}\n</tool_call>",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    },
+    "status": "needs_clarification",
+    "fields": {
+      "is_supported": true,
+      "circuit": "amp_smc",
+      "gain_db_min": 80.0,
+      "ugbw_hz_min": 1.0,
+      "needs_clarification": true
+    },
+    "intent": null,
+    "reason": "Explicit requirements or units are missing"
+  },
+  "real_llm_used": true
+}

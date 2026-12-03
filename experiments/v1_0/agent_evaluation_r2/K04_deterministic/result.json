@@ -1,0 +1,54 @@
+{
+  "status": "retrieved_context",
+  "answer": null,
+  "retrieved_context": [
+    {
+      "id": "b7c2bbc9b115b026",
+      "source": "knowledge/eda_reference_v1.md",
+      "line": 1,
+      "text": "# AnalogPilot专业知识：原理与可核查边界\n\n这是项目原创摘要，依据官方资料和本项目原始记录；不是官方全文、foundry签核保证或模型回答评价标签。\n\n## 工作点与AC\n\nngspice的AC分析在直流工作点附近线性化非线性器件。仿真返回码0并不保证每个性能提取都有效。没有单位增益交越时，UGBW与该处相位无法按本测试台定义可靠提取；应记录C类歧义、保留日志和波形，不能填0后放行。多次0dB交越也按C处理，不能仅凭第一次交越宣布稳定或不稳定。完整反馈稳定性还需要适当的环路/瞬态分析。\n\n来源：https://ngspice.sourceforge.io/docs.html 及 https://ngspice.sourceforge.io/docs/ngspice-manual.pdf 的AC分析章节；项目simulator/reliability.py与evidence/failed_no_unity_crossing。\n\n## 指标与单位\n\n本SMC测试台功耗按供电电流方向计算：power_mw = -VDD * i(vvdddc) * 1000。电压单位V、电流A，乘1000转换成mW。需要检查供电电流符号和OP供电，不把多个测试副本的总电流当单只放大器功耗。offset_v是输出相对VDD/4的测试台偏差，不能直接称通用输入失调电压。phase_margin_deg沿用上游注入传递相位约定，不能等同于完整稳定性签核。\n\n来源：本项目src/analogpilot/simulator/ngspice.py、reliability.py和上游SMC测试台。公式是本测试台定义，不能不加检查地套用其他拓扑。\n\n## GP适用范围与失败风险\n\n当前生产GP只允许SMC五维W_M8、M_M11、M_M23、I_Ib、M_C0，其余参数固定，TT/1.8V/27°C。SS工艺角、1.62V或85°C属于该代理模型范围外，需要真实SPICE；不能将名义点预测作为其他工",
+      "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+      "score": 0.03278688524590164,
+      "citation": "knowledge/eda_reference_v1.md:1"
+    },
+    {
+      "id": "1766508c852d5143",
+      "source": "docs/simulation_reliability_report.md",
+      "line": 1,
+      "text": "# SPICE 可靠性与测量证据\n\n本轮默认 GP 未改。优先修复仿真结束后“数字存在但不能用于设计判断”的问题。实现位于 `src/analogpilot/simulator/reliability.py`，版本 `evidence_checks_v1`；独立于仿真前风险模型。\n\n| 分类 | 含义 | 判据与处理 |\n|---|---|---|\n| A | 测量有效且满足当前规格 | 有效 OP/AC、唯一交越、所有数值约束通过 |\n| B | 测量有效但不满足规格 | 保留真实性能；不作为仿真失败训练标签 |\n| C | 指标缺失或歧义 | 零/多次单位增益交越、缺失数据、OP/AC/日志不一致；禁止发布为可行 |\n| D | 执行失败 | 非零返回码、fatal/分析终止、超时；最多一次显式重试，预算照扣 |\n| E | 工作状态异常 | 当前检查输出超供电轨±50mV；拒绝指标，不声称已检测全部晶体管失效模式 |\n\n没有传入规格时，有效测量标为 `VALID_UNASSESSED`，不会擅自标 A/B。分类随请求规格变化，原始测量不会随之改写。\n\n检查原始 ASCII OP 的465变量格式、有限数和唯一变量名；供电/输出/供电电流存在且供电与请求相符；日志实际 TEMP 与请求相符。AC 必须为有限三列、频率正且递增。独立重算0dB交越和展开相位，并核对测量：增益0.01dB、UGBW相对5e-4或1Hz、相位模360差0.05°。功耗用 `-VDD*i(vvdddc)*1000` 转 mW，并与OP核对；offset采用上游测试台输出相对 VDD/4 的偏差，不能直接称通用输入失调电压。\n\nphase_margin_deg 沿用上游注入传递函数在交越处的相位约定。它不是全部反馈环路的Nyquist、瞬态或硅后稳定性签核。多交越保守拒绝代表测量策略不接受，不能据此断言电路物理上必然不稳定。有限400ppd网格仍可能遗漏细节，正式选定的历史最佳另有800ppd检",
+      "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+      "score": 0.03200204813108039,
+      "citation": "docs/simulation_reliability_report.md:1"
+    },
+    {
+      "id": "6c7e5abf8aecbb75",
+      "source": "docs/circuit_basics.md",
+      "line": 1,
+      "text": "# 从机器学习背景理解本项目电路\n\n电路拓扑像网络结构，W/L/M、偏置和补偿像待调超参数。SPICE 根据器件方程求电压、电流及频率响应，并不是用经验公式随机生成指标。相同参数换 PDK 或工况，会得到不同函数映射。\n\n| 名词 | 本项目中的含义 | 与优化的关系 |\n|---|---|---|\n| W、L | MOS 沟道宽度、长度；上游变量按 µm 使用 | 改变电流能力、跨导、输出电阻和寄生电容；不是越大越好 |\n| M | 并联倍乘数，整数 | 改变等效器件规模和电容；按 YAML 分组共享 |\n| I_Ib | 偏置电流，A | 决定电路静态工作状态；降低偏置可能省功耗，也可能降速度或失效 |\n| M_C0 | 补偿电容单元倍数 | 改变频率极点与环路稳定性；不是电容的 pF 数值 |\n| OP | 非线性直流工作点 | 检查节点电压、器件电流；AC 小信号围绕它线性化 |\n| gain_db | 0.1 Hz 小信号电压增益，dB | 20log10幅值；放大能力，不是功率 |\n| UGBW | 开环幅频曲线 0 dB 交越，Hz | 描述闭环潜在速度；无交越时不能填 0 作为正常结果 |\n| PM | 上游测试台注入约定下的相位裕度，度 | 小/负值可能失稳；须结合交越次数、曲线和瞬态分析 |\n| power_mw | 单个 DC 副本供电功耗，mW | 本适配器在指定 PVT 下取 -I(VVDDdc)×VDD×1000 |\n| offset_v | 电压跟随测试的输出与目标共模偏差 | 是测试台定义的误差，不能直接等同于统计输入失调 |\n| PVT | 工艺角、电压、温度 | 改变器件行为；少量角点通过不代表统计良率 |\n\nSMC 的输入差分对感受两输入电压之差，偏置网络提供工作电流，后级提高放大能力并驱动 10 pF 负载，C0 改变频率响应。它是上游的多级补偿结构，24 个晶体管不意味着有 24 个独立 W/L/M 组合。\n\n复现实例：只把 `I",
+      "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+      "score": 0.031754032258064516,
+      "citation": "docs/circuit_basics.md:1"
+    },
+    {
+      "id": "7a871e38e7b8e77a",
+      "source": "docs/upstream_analysis.md",
+      "line": 66,
+      "text": "已有代理模型**：条件 VAE 面向 PVT 最差目标，不等于本项目拟开发的通用参数→性能监督代理。\n- **已有 PVT/Agent/MCP/历史库**：包括选择性真实 PVT 校验、代理不确定性、已验证档案；后续改进需与这些内容明确区分。\n- 未发现独立的 BM25+向量混合检索 RAG 管线，也没有通用 GP/XGBoost/MLP 监督学习对照流程。\n- AmpEnv 构造时删除当前目录下 `simulation_output`；官方单点工具改变 cwd 到仓库；不能直接在基线上运行或并发共享 cwd。\n- ngspice 调用没有超时；测量失败可能转成 0/10 等哨兵，不能直接视作监督标签。\n- `_prepare_pvt_files` 将电压和温度替换放在 `proc != 'tt'` 内，TT 电压/温度组合不会实际生效。\n- 测试台功耗表达式使用固定 1.8，而 PVT 会改供电参数；需要独立同工况测量核对。\n- 上游 PVT 高压 1.98 V 超过 SKY130 01v8 器件文档列出的 1.95 V 模型有效上限。本适配器后续拒绝 1.98 V，代表高压工况取 1.95 V；这不是替上游证明该角合法。\n- YAML PM target=60，但 `_get_info` 实际奖励区间为 45..90°；“reward>=0”不能替代本项目冻结的规格检查。\n- Active_Area 最终返回面积估计的平方根，YAML 的面积单位注释有歧义；本项目暂不将其作为物理面积成果。\n- 广设计空间包含失稳或无单位增益交越的设计。应保留失败及不可行记录，不能只取漂亮样本。\n\n## 历史数据核查\n\n文档列出 358,234 条、18 种拓扑、22/180 nm 目录标签；实际工况与单位部分不确定。schema 是性能与出处，不含完整配对的 W/L/M；原始 TD/TBM 表没有打包。manifest 保留其路径，不能据此假装已有参数标签。\n本次未下载大型 gzip",
+      "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+      "score": 0.03149801587301587,
+      "citation": "docs/upstream_analysis.md:66"
+    }
+  ],
+  "claims": [],
+  "real_llm_used": false,
+  "usage": [],
+  "reported_as_verified_performance": false,
+  "diagnostic_evidence": null,
+  "tool_attempts": 0,
+  "tool_errors": 0,
+  "mode": "deterministic",
+  "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+  "wall_s": 0.0013282999861985445,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\K04_deterministic",
+  "scope": "Knowledge/diagnosis only; never a release report. Quote membership is not semantic citation accuracy."
+}

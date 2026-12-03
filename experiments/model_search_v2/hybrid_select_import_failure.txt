@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "F:\eda\AI_EDA_Workspace\AnalogPilot\scripts\model_search_v2_hybrid.py", line 9, in <module>
+    import model_search_v2 as study
+ModuleNotFoundError: No module named 'model_search_v2'

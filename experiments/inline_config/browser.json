@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "edit_opens_inside_same_card_without_opening_bench_and_typing_keeps_focus",
+    "two_way_form_sync_save_version_and_budget_units_persist_without_execution",
+    "cancel_restores_opening_draft_and_reload_restores_saved_configuration",
+    "inline_validation_error_keeps_editor_and_saved_version_then_legal_parameter_saves",
+    "cancel_after_bench_save_keeps_newest_committed_version",
+    "executed_cards_read_only_new_draft_does_not_modify_prediction_snapshot",
+    "three_desktop_sizes_no_horizontal_overflow_and_commercial_options_remain_disabled"
+  ],
+  "errors": [],
+  "browser": "158.0.8127.37",
+  "session_id": "8039484e44ee4801856775fc88100a4b",
+  "new_spice_calls": 0,
+  "saved_prediction_job": "5011170bda6b43ff86d733d7a27697b5"
+}

@@ -1,0 +1,73 @@
+{
+  "retrieval": [],
+  "simulation_evidence": {
+    "source": "evidence/final_product_cases/no_unity",
+    "status": "ambiguous",
+    "returncode": 0,
+    "params": {
+      "W_M0": 1.8,
+      "L_M0": 2.4000000000000004,
+      "M_M0": 48,
+      "W_M8": 6.2,
+      "L_M8": 4.7,
+      "M_M8": 40,
+      "W_M10": 4.9,
+      "L_M10": 4.0,
+      "M_M10": 2,
+      "W_M11": 1.5,
+      "L_M11": 4.2,
+      "M_M11": 40,
+      "W_M17": 2.7,
+      "L_M17": 2.9000000000000004,
+      "M_M17": 31,
+      "W_M21": 8.700000000000001,
+      "L_M21": 3.2,
+      "M_M21": 21,
+      "W_M23": 4.1,
+      "L_M23": 2.4000000000000004,
+      "M_M23": 33,
+      "I_Ib": 0.00010423138517852666,
+      "M_C0": 14
+    },
+    "conditions": {
+      "process": "tt",
+      "voltage": 1.8,
+      "temperature_c": 27
+    },
+    "metrics": {},
+    "unity_crossing_count": null,
+    "error": "Missing measurement: ugbw_hz",
+    "log_excerpt": "Warning: redefinition of .subckt sky130_fd_pr__cap_var_lvt, ignored\n\nNote: No compatibility mode selected!\n\n\nCircuit: test opamp acdc\n\nDoing analysis at TEMP = 27.000000 and TNOM = 27.000000\n\nUsing SPARSE 1.3 as Direct Linear Solver\n\nNo. of Data Rows : 1\nASCII raw file \"operating_point.raw\"\nDoing analysis at TEMP = 27.000000 and TNOM = 27.000000\n\nUsing SPARSE 1.3 as Direct Linear Solver\n\nNo. of Data Rows : 4001\ngain_db             =  -9.41848e+01\n\nError: measure  ugbw_hz  when(WHEN) : out of interval\n meas ac ugbw_hz when vdb(opout)=0 failed!\n\n\nError: measure  phase_margin_deg  find(AT) : out of interval\n meas ac phase_margin_deg find vp(opout) when vdb(opout)=0 failed!\n\nngspice-47 done\n",
+    "specification": {
+      "id": "smc_mvp_spec_v1",
+      "circuit": "amp_smc",
+      "domain": "configs/smc_mvp_space.yaml",
+      "conditions": {
+        "process": "tt",
+        "voltage": 1.8,
+        "temperature_c": 27
+      },
+      "required_status": "ok",
+      "constraints": {
+        "gain_db": {
+          "min": 80.0
+        },
+        "ugbw_hz": {
+          "min": 1000000.0
+        },
+        "phase_margin_deg": {
+          "min": 60.0,
+          "max": 120.0
+        },
+        "offset_v": {
+          "min": -0.01,
+          "max": 0.01
+        }
+      },
+      "objective": {
+        "metric": "power_mw",
+        "direction": "min"
+      }
+    }
+  }
+}

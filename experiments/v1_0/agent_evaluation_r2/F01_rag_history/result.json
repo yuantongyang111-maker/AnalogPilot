@@ -1,0 +1,30 @@
+{
+  "status": "model_format_error",
+  "raw_message": {
+    "role": "assistant",
+    "content": "根据提供的日志，该进程失败的原因是未能找到指定的include文件（missing_model_fault.spice），导致ngspice退出并返回错误代码1。这符合D类故障，即进程失败/不收敛/超时。\n\n下一步应采取以下措施：\n1. 确认并修复缺失的include文件路径问题。\n2. 重新运行仿真以验证修复效果。\n3. 如果问题依旧存在，进一步检查电路描述文件和模型文件的完整性。\n\n以上步骤将有助于解决当前的进程失败问题。"
+  },
+  "usage": [
+    {
+      "prompt_tokens": 3270,
+      "completion_tokens": 112,
+      "total_tokens": 3382,
+      "inference_s": 2.910132200000021,
+      "raw_output": "根据提供的日志，该进程失败的原因是未能找到指定的include文件（missing_model_fault.spice），导致ngspice退出并返回错误代码1。这符合D类故障，即进程失败/不收敛/超时。\n\n下一步应采取以下措施：\n1. 确认并修复缺失的include文件路径问题。\n2. 重新运行仿真以验证修复效果。\n3. 如果问题依旧存在，进一步检查电路描述文件和模型文件的完整性。\n\n以上步骤将有助于解决当前的进程失败问题。",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "real_llm_used": true,
+  "reported_as_verified_performance": false,
+  "claims": [],
+  "tool_attempts": 1,
+  "tool_errors": 1,
+  "mode": "rag_history",
+  "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+  "wall_s": 2.9129191000247374,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\F01_rag_history",
+  "scope": "Knowledge/diagnosis only; never a release report. Quote membership is not semantic citation accuracy."
+}

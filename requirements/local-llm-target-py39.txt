@@ -1,0 +1,7 @@
+# Install with --target into tools/local_llm_py39; do not alter the existing env.
+# Reuses its observed torch2.2.0+cu121/huggingface_hub0.35.1/NumPy1.26.4.
+transformers==4.44.2
+tokenizers==0.19.1
+safetensors==0.4.5
+accelerate==0.34.2
+bitsandbytes==0.45.5

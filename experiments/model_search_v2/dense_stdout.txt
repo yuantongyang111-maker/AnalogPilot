@@ -1,0 +1,2 @@
+['bo_matern', 'de_selected'] A {'gain_db': 127.639, 'ugbw_hz': 1431020.0, 'phase_margin_deg': 87.7001, 'power_mw': 0.1576821239998, 'offset_v': -0.0002925748023699}
+['de_matern'] A {'gain_db': 128.439, 'ugbw_hz': 1011760.0, 'phase_margin_deg': 87.8879, 'power_mw': 0.1138068776307, 'offset_v': -0.0002823581909979}

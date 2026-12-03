@@ -1,0 +1,74 @@
+{
+  "methods": {
+    "bo_matern": {
+      "seeds": [
+        200,
+        201,
+        202,
+        203,
+        204
+      ],
+      "successes": 5,
+      "n": 5,
+      "mean_power_mw": 0.1576821239998,
+      "median_power_mw": 0.1576821239998,
+      "best_power_mw": 0.1576821239998,
+      "mean_wall_s": 23.711950620007702,
+      "wall_sum_s": 118.5597531000385,
+      "model_fit_and_selection_sum_s": 82.24440049985424,
+      "failed_or_ambiguous": 14,
+      "real_calls": 20,
+      "model_bank_fits": 15,
+      "quality_target_hits": 0
+    },
+    "de_matern": {
+      "seeds": [
+        200,
+        201,
+        202,
+        203,
+        204
+      ],
+      "successes": 5,
+      "n": 5,
+      "mean_power_mw": 0.14890707472598,
+      "median_power_mw": 0.1576821239998,
+      "best_power_mw": 0.1138068776307,
+      "mean_wall_s": 24.133500839979387,
+      "wall_sum_s": 120.66750419989694,
+      "model_fit_and_selection_sum_s": 83.69075810001232,
+      "failed_or_ambiguous": 12,
+      "real_calls": 20,
+      "model_bank_fits": 15,
+      "quality_target_hits": 1
+    },
+    "de_selected": {
+      "seeds": [
+        200,
+        201,
+        202,
+        203,
+        204
+      ],
+      "successes": 5,
+      "n": 5,
+      "mean_power_mw": 0.1576821239998,
+      "median_power_mw": 0.1576821239998,
+      "best_power_mw": 0.1576821239998,
+      "mean_wall_s": 34.869822559994645,
+      "wall_sum_s": 174.34911279997323,
+      "model_fit_and_selection_sum_s": 138.56323279999197,
+      "failed_or_ambiguous": 15,
+      "real_calls": 20,
+      "model_bank_fits": 30,
+      "quality_target_hits": 0
+    }
+  },
+  "paired_power_wins_vs_bo": {
+    "de_matern": 1,
+    "de_selected": 0
+  },
+  "promotion_gate_wins": 4,
+  "optimization_promotion": false,
+  "no_reselection_or_new_labels": true
+}

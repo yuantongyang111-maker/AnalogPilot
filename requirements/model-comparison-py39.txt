@@ -1,0 +1,9 @@
+# Existing read-only secondary runtime used for XGBoost/MLP experiments.
+# Python 3.9.19; run source scripts (main package metadata targets Python>=3.10).
+numpy==1.26.4
+scipy==1.13.1
+PyYAML==6.0.2
+scikit-learn==1.4.2
+xgboost==2.1.1
+torch==2.2.0
+# Observed Torch build: 2.2.0+cu121, all model training/prediction used CPU.

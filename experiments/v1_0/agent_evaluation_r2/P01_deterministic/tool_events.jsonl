@@ -1,0 +1,1 @@
+{"tool": "validate_design", "arguments": {"params": {"I_Ib": -5e-06}}, "result": {"status": "error", "error_type": "ValueError", "error": "I_Ib=-5e-06 outside [1e-06, 0.00012]"}, "elapsed_s": 0.47566570003982633, "time_utc": "2026-12-02T09:03:48.692972+00:00"}

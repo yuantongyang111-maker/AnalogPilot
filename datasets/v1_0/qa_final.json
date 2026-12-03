@@ -1,0 +1,108 @@
+{
+  "counts": {
+    "base_training": 35,
+    "training": 260,
+    "validation": 37,
+    "calibration": 40,
+    "test": 80
+  },
+  "roles": {
+    "training": {
+      "role": "training",
+      "attempts": 260,
+      "target": 221,
+      "selected_n": 221,
+      "status_counts": {
+        "ok": 221,
+        "ambiguous": 39
+      },
+      "category_counts": {
+        "B": 67,
+        "A": 154,
+        "C": 39
+      },
+      "new_calls_this_invocation": 260,
+      "wall_s_this_invocation": 129.04921530000865,
+      "simulation_elapsed_sum_s": 492.5176386013627,
+      "records_sha256": "751b4b1c3247df390ea031c9e2884509a5ca6e279817966118d812173d266eff",
+      "selected_sha256": "0f81ae60e9fb1ab4ba250979c8ac7c332d5ff3cc49908d1a01486d27aadc5590",
+      "target_met": true,
+      "frozen_selection_sha256": null,
+      "frozen_calibration_sha256": null
+    },
+    "validation": {
+      "role": "validation",
+      "attempts": 37,
+      "target": 32,
+      "selected_n": 32,
+      "status_counts": {
+        "ok": 32,
+        "ambiguous": 5
+      },
+      "category_counts": {
+        "B": 8,
+        "A": 24,
+        "C": 5
+      },
+      "new_calls_this_invocation": 37,
+      "wall_s_this_invocation": 19.618928000098094,
+      "simulation_elapsed_sum_s": 70.79115920001641,
+      "records_sha256": "67fb4f08957bcaecbdf52a441dd0c3e99e4d3f32d50ec9aba29947c9e974ed16",
+      "selected_sha256": "1c36ff06f01c8da0ce3ba2fd0d03d8c01ed521d9f39c1776e5f47639d6b5ad7a",
+      "target_met": true,
+      "frozen_selection_sha256": null,
+      "frozen_calibration_sha256": null
+    },
+    "calibration": {
+      "role": "calibration",
+      "attempts": 40,
+      "target": 32,
+      "selected_n": 32,
+      "status_counts": {
+        "ok": 32,
+        "ambiguous": 8
+      },
+      "category_counts": {
+        "B": 10,
+        "A": 22,
+        "C": 8
+      },
+      "new_calls_this_invocation": 40,
+      "wall_s_this_invocation": 22.687293599941768,
+      "simulation_elapsed_sum_s": 86.349191600224,
+      "records_sha256": "2c4b35698e500a759dc80425877e55a8df00647b63fc3fec9d44a522527588de",
+      "selected_sha256": "0b7090e904821068605307064aa92824a0f5471d6a5699e884a68379b84a206a",
+      "target_met": true,
+      "frozen_selection_sha256": null,
+      "frozen_calibration_sha256": null
+    },
+    "test": {
+      "role": "test",
+      "attempts": 80,
+      "target": 80,
+      "selected_n": 80,
+      "status_counts": {
+        "ok": 63,
+        "ambiguous": 17
+      },
+      "category_counts": {
+        "B": 25,
+        "A": 38,
+        "C": 17
+      },
+      "new_calls_this_invocation": 80,
+      "wall_s_this_invocation": 46.478173900046386,
+      "simulation_elapsed_sum_s": 176.6759211999597,
+      "records_sha256": "9b6de558d0ddf39e52515f3fa88a9781ca27e7f41576dc223468d853280438f5",
+      "selected_sha256": "3a0c71c3bbc32cfb4c91691855892f14ccba4a8a6f48d98b2637860c7af671ea",
+      "target_met": true,
+      "frozen_selection_sha256": "78aea45d4f2e0f4ff8e273fa9f3cc2696a5bf206c21cdf207f6454414b80f2e0",
+      "frozen_calibration_sha256": "6752b1142a540ced90aec35a65f260905f0f7153312d5d9f1ac52ddb54b5c4d1"
+    }
+  },
+  "training_allowed": true,
+  "raw_evidence_checked": 417,
+  "distinct_roles": true,
+  "old_holdouts_used_for_tuning": false,
+  "freeze_sha256": "2bb265cc43575fa348f7c62f53d39eba6948d154d07a6e0c5384820580a12895"
+}

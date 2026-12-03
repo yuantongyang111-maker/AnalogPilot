@@ -1,0 +1,24 @@
+id: interactive_request
+circuit: amp_smc
+domain: configs/smc_mvp_space.yaml
+conditions:
+  process: tt
+  voltage: 1.8
+  temperature_c: 27
+constraints:
+  gain_db:
+    min: 110.0
+  ugbw_hz:
+    min: 2000000.0
+  phase_margin_deg:
+    min: 60.0
+    max: 120
+  offset_v:
+    min: -0.01
+    max: 0.01
+  power_mw:
+    max: 0.35
+objective:
+  metric: power_mw
+  direction: min
+required_status: ok

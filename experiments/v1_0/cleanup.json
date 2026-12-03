@@ -1,0 +1,84 @@
+{
+  "scope": "Confirmed rebuildable files only; no dataset/model/failure/raw evidence deleted",
+  "bytes": 292732.0,
+  "removed": [
+    {
+      "files": 41,
+      "bytes": 152984.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\build",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    },
+    {
+      "files": 6,
+      "bytes": 3417.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot.egg-info",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    },
+    {
+      "files": 4,
+      "bytes": 9562.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\.pytest_cache",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    },
+    {
+      "files": 1,
+      "bytes": 280.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\__pycache__",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    },
+    {
+      "files": 2,
+      "bytes": 10909.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\circuits\\__pycache__",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    },
+    {
+      "files": 4,
+      "bytes": 32924.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\simulator\\__pycache__",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    },
+    {
+      "files": 2,
+      "bytes": 2562.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\src\\analogpilot\\verification\\__pycache__",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    },
+    {
+      "files": 1,
+      "bytes": 3339.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\final_candidates\\easy\\dense_runs\\cache",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    },
+    {
+      "files": 6,
+      "bytes": 20010.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\final_candidates\\easy\\pvt\\runs\\cache",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    },
+    {
+      "files": 1,
+      "bytes": 3343.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\final_candidates\\hard\\dense_runs\\cache",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    },
+    {
+      "files": 8,
+      "bytes": 26694.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\final_candidates\\hard\\pvt\\runs\\cache",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    },
+    {
+      "files": 1,
+      "bytes": 3343.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\final_candidates\\medium\\dense_runs\\cache",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    },
+    {
+      "files": 7,
+      "bytes": 23365.0,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\final_candidates\\medium\\pvt\\runs\\cache",
+      "reason": "Rebuildable build metadata or cache; original experiment/source/model/raw result preserved"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "input_sha256": {
+    "configs/v1_0_study_frozen.yaml": "55a84b4d317bffc653b9585b4b1b72be58b18a9dbda99965557fd490938dfc2e",
+    "configs/spec_v1.yaml": "eba0ec5389962737b3422a4bcd37eb8bf1a5742ba27e015c329c023c24ac46d6",
+    "configs/smc_mvp_space.yaml": "c57a63b6f7469f73b8f20aa0a353b5fca63c7d0972e60c58429a56adaca157c5",
+    "datasets/v1_0/training_256.json": "006729b7574ff58cc9cbca9e7effbc8638511ac9f00651b790df55fa6b2d88b1",
+    "datasets/v1_0/validation/selected.json": "1c36ff06f01c8da0ce3ba2fd0d03d8c01ed521d9f39c1776e5f47639d6b5ad7a",
+    "src/analogpilot/surrogate/models.py": "e37efe14bf4479446cc004e72bd984bf9ab9bda18110290a29b628d42b2a6e8c",
+    "src/analogpilot/surrogate/calibration.py": "f9bc93a3fc6289e4a66250c4c8ace11b1d6d69036e7361ac852b8267141c520e",
+    "scripts/v1_surrogate.py": "98155f3cc338ac1a37d821a3905bb9673c863dced4ea985435c4edc88416fd39"
+  },
+  "old_fitted_baselines_sha256": {
+    "experiments/surrogate_v3/gp_seed0/model.pkl": "5f6d447f8af4ff821ade2467d6d1b8300c78c1c9b5cb65146e4e722b8805cfc0",
+    "experiments/surrogate_v3/gp_seed1/model.pkl": "d47312cf6b5313faeeb9a68cd4c0d1b6ea4ae036f1b393ef5f47e823ef37daf4",
+    "experiments/surrogate_v3/gp_seed2/model.pkl": "6dd5491b96dfbd173736b14b24648857e770a131699d2eb76460e5d71e8a862a",
+    "experiments/surrogate_v3/gp_seed3/model.pkl": "fb23523b8afa49cba8e698c68a30fce86d11395fc4adc01358d20d1b5713d677",
+    "experiments/surrogate_v3/gp_seed4/model.pkl": "6de7dbb8caa133eff20819c782eeff2e8dfb55810430cdd516e6e5f74aeada3d",
+    "experiments/surrogate_v3/xgboost_seed0/model.pkl": "18ede72f558aff2a5a7d1aa045ae1595f219060dfeb196081c1f11e84756be0d",
+    "experiments/surrogate_v3/xgboost_seed1/model.pkl": "dcc18bf6cd29a6d19495766d7d7a7ad83f59a2520b0100acb90f909f33de0867",
+    "experiments/surrogate_v3/xgboost_seed2/model.pkl": "ef013c35c9a198a8bc650cb4f16b2cb55f12f02be88c998a8c845c29323e8789",
+    "experiments/surrogate_v3/xgboost_seed3/model.pkl": "8cbbae582c12106bf1934f0eb42b4ca89b326925ed6bf35db7e4bcb830586262",
+    "experiments/surrogate_v3/xgboost_seed4/model.pkl": "61ab1b5c134ecbb0acbf154e6c48acd977ce6ea87b4b83a48454f92bda851203",
+    "experiments/surrogate_v3/mlp_seed0/model.pkl": "20d64e73d705f291729f7d3011ddd0078fdd680dcc2072e7ffddc5070beaf6a5",
+    "experiments/surrogate_v3/mlp_seed1/model.pkl": "172734f28fa9e2e3e8690500d8302e7a6c3fee4a1836eb30e739f8a26711857b",
+    "experiments/surrogate_v3/mlp_seed2/model.pkl": "f344fd7540a6ed2ec0ed57c0015edd07b06afaab4a580ccdbd4142cc0503b813",
+    "experiments/surrogate_v3/mlp_seed3/model.pkl": "0f1d6e886389d23959da29032a2ed5fbdb3136747efd1c229c8d3258ac9a6bcf",
+    "experiments/surrogate_v3/mlp_seed4/model.pkl": "4fa68cb7537d0249c3c0a411afcb21fc062b19d9273507be5f32b49b4360676d"
+  },
+  "source_git_sha": "6c59fcca4fdeef6edfa8a00fb48658cb74846c9d",
+  "old_holdouts_used": false,
+  "test_labels_exist": false,
+  "sizes": [
+    35,
+    64,
+    128,
+    256
+  ],
+  "models": [
+    "gp",
+    "xgboost",
+    "mlp"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "new_fit_cap": 45,
+  "reused_baseline_fits": 15
+}

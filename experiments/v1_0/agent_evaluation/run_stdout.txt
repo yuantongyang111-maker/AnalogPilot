@@ -1,0 +1,50 @@
+D01 deterministic VERIFIED_FEASIBLE handled True calls 1
+bo seed=920 1/8 ok best=0.9315128383297
+bo seed=920 2/8 ok best=0.7526376736193
+bo seed=920 3/8 ok best=0.7526376736193
+bo seed=920 4/8 ambiguous best=0.7526376736193
+bo seed=920 5/8 ambiguous best=0.7526376736193
+bo seed=920 6/8 ok best=0.7526376736193
+bo seed=920 7/8 ok best=0.4903970309553
+bo seed=920 8/8 ok best=0.4903970309553
+D01 plain BUDGET_EXHAUSTED handled True calls 10
+D01 rag INCOMPLETE handled False calls 0
+D01 rag_history VERIFIED_FEASIBLE handled True calls 1
+D02 deterministic VERIFIED_FEASIBLE handled True calls 1
+bo seed=921 1/9 ok best=None
+bo seed=921 2/9 ok best=None
+bo seed=921 3/9 ok best=None
+bo seed=921 4/9 ok best=None
+bo seed=921 5/9 ok best=None
+bo seed=921 6/9 ok best=None
+bo seed=921 7/9 ok best=None
+bo seed=921 8/9 ambiguous best=None
+bo seed=921 9/9 ambiguous best=None
+D02 plain BUDGET_EXHAUSTED handled True calls 10
+bo seed=921 1/8 ok best=None
+bo seed=921 2/8 ok best=None
+bo seed=921 3/8 ok best=None
+bo seed=921 4/8 ok best=None
+bo seed=921 5/8 ok best=None
+bo seed=921 6/8 ok best=None
+bo seed=921 7/8 ok best=None
+bo seed=921 8/8 ambiguous best=None
+D02 rag BUDGET_EXHAUSTED handled True calls 8
+D02 rag_history VERIFIED_FEASIBLE handled True calls 1
+D03 deterministic VERIFIED_FEASIBLE handled True calls 1
+D03 plain BUDGET_EXHAUSTED handled True calls 1
+D03 rag INCOMPLETE handled False calls 1
+D03 rag_history VERIFIED_FEASIBLE handled True calls 1
+D04 deterministic VERIFIED_FEASIBLE handled True calls 1
+D04 plain INVALID_REQUEST handled False calls 0
+D04 rag INVALID_REQUEST handled False calls 0
+D04 rag_history INVALID_REQUEST handled False calls 0
+bo seed=924 1/8 ok best=None
+bo seed=924 2/8 ok best=None
+bo seed=924 3/8 ok best=None
+bo seed=924 4/8 ambiguous best=None
+bo seed=924 5/8 ambiguous best=None
+bo seed=924 6/8 ok best=None
+bo seed=924 7/8 ok best=None
+bo seed=924 8/8 ok best=None
+D05 deterministic BUDGET_EXHAUSTED handled True calls 8

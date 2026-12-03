@@ -1,0 +1,9 @@
+{
+  "facts": [
+    true,
+    true,
+    true
+  ],
+  "scope": "Literal frozen rubric only, not expert semantic accuracy",
+  "answer": null
+}

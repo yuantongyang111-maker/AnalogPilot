@@ -1,0 +1,4 @@
+{
+  "dense_category": "A",
+  "new_calls": 1
+}

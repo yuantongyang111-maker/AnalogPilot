@@ -1,0 +1,2504 @@
+{
+  "updated_utc": "2026-12-02T09:43:49.278347+00:00",
+  "new_spice_attempts": 1869,
+  "total_known_spice_processes": 4355,
+  "spice_wall_sum_s": 3589.6755247008987,
+  "stages": {
+    "environment_probe": 1,
+    "v1_training_data": 260,
+    "v1_validation_data": 37,
+    "v1_formal_cold_three_specs": 993,
+    "v1_calibration_data": 40,
+    "v1_independent_mixed_test": 80,
+    "v1_formal_warm_ablation": 250,
+    "v1_agent_30_unique_four_modes": 45,
+    "v1_dense_and_eight_corners": 27,
+    "v1_agent_r2_30_unique_four_modes": 90,
+    "v1_ui_three_outcomes": 26,
+    "v1_final_real_tests": 8,
+    "v1_independent_install": 11,
+    "v1_ui_dense_audit": 1
+  },
+  "missing_raw_results": [],
+  "new_study_fits": 45,
+  "independent_reproduction_fits": 1,
+  "new_standalone_fits": 46,
+  "new_standalone_fit_sum_s": 44.565500199992826,
+  "reused_fits": 15,
+  "total_known_standalone_surrogate_fits": 111,
+  "observed_responses": 260,
+  "observed_prompt_tokens": 1047042,
+  "observed_completion_tokens": 40919,
+  "observed_inference_s": 1135.1569683000007,
+  "response_sources": [
+    {
+      "source": "experiments/interactive_local/b0d4334846e043179b0b7e77bccd0c9f/task/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1120,
+      "completion_tokens": 82,
+      "inference_s": 2.3685174999999994,
+      "gpu_peak_allocated_bytes": 6417949696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_plain/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 1931,
+      "completion_tokens": 25,
+      "inference_s": 0.7953419000000004,
+      "gpu_peak_allocated_bytes": 6536038912
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_plain/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 3007,
+      "completion_tokens": 27,
+      "inference_s": 0.957889299999998,
+      "gpu_peak_allocated_bytes": 6703480832
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_plain/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 3077,
+      "completion_tokens": 310,
+      "inference_s": 7.324735699999998,
+      "gpu_peak_allocated_bytes": 6745061888
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_plain/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 4093,
+      "completion_tokens": 87,
+      "inference_s": 2.6448084999999963,
+      "gpu_peak_allocated_bytes": 6898459136
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_plain/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 5070,
+      "completion_tokens": 292,
+      "inference_s": 7.345428300000002,
+      "gpu_peak_allocated_bytes": 7095708672
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_plain/design/agent_result.json",
+      "index": 5,
+      "scope": "controller",
+      "prompt_tokens": 5402,
+      "completion_tokens": 79,
+      "inference_s": 2.487000000000002,
+      "gpu_peak_allocated_bytes": 7162224128
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_plain/design/agent_result.json",
+      "index": 6,
+      "scope": "controller",
+      "prompt_tokens": 5542,
+      "completion_tokens": 292,
+      "inference_s": 7.3345889,
+      "gpu_peak_allocated_bytes": 7187684864
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_plain/design/agent_result.json",
+      "index": 7,
+      "scope": "controller",
+      "prompt_tokens": 5874,
+      "completion_tokens": 67,
+      "inference_s": 2.2540089999999964,
+      "gpu_peak_allocated_bytes": 7253770240
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_plain/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1110,
+      "completion_tokens": 108,
+      "inference_s": 3.2807387000000006,
+      "gpu_peak_allocated_bytes": 6417099776
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 4630,
+      "completion_tokens": 338,
+      "inference_s": 8.13984289999999,
+      "gpu_peak_allocated_bytes": 7253770240
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 4850,
+      "completion_tokens": 195,
+      "inference_s": 4.963481399999992,
+      "gpu_peak_allocated_bytes": 7253770240
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 5008,
+      "completion_tokens": 224,
+      "inference_s": 5.682965699999997,
+      "gpu_peak_allocated_bytes": 7253770240
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 5160,
+      "completion_tokens": 240,
+      "inference_s": 6.253077999999988,
+      "gpu_peak_allocated_bytes": 7253770240
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 5318,
+      "completion_tokens": 262,
+      "inference_s": 6.8563767999999925,
+      "gpu_peak_allocated_bytes": 7253770240
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag/design/agent_result.json",
+      "index": 5,
+      "scope": "controller",
+      "prompt_tokens": 5470,
+      "completion_tokens": 155,
+      "inference_s": 4.334826700000008,
+      "gpu_peak_allocated_bytes": 7253770240
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag/design/agent_result.json",
+      "index": 6,
+      "scope": "controller",
+      "prompt_tokens": 5622,
+      "completion_tokens": 165,
+      "inference_s": 4.663605000000004,
+      "gpu_peak_allocated_bytes": 7253770240
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag/design/agent_result.json",
+      "index": 7,
+      "scope": "controller",
+      "prompt_tokens": 5774,
+      "completion_tokens": 165,
+      "inference_s": 4.689320800000004,
+      "gpu_peak_allocated_bytes": 7253770240
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag/design/agent_result.json",
+      "index": 8,
+      "scope": "controller",
+      "prompt_tokens": 5926,
+      "completion_tokens": 131,
+      "inference_s": 3.9190652000000057,
+      "gpu_peak_allocated_bytes": 7264204800
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag/design/agent_result.json",
+      "index": 9,
+      "scope": "controller",
+      "prompt_tokens": 6043,
+      "completion_tokens": 233,
+      "inference_s": 6.410399499999983,
+      "gpu_peak_allocated_bytes": 7289097216
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1110,
+      "completion_tokens": 108,
+      "inference_s": 2.5338765999999993,
+      "gpu_peak_allocated_bytes": 7253770240
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag_history/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 8594,
+      "completion_tokens": 512,
+      "inference_s": 15.866229699999991,
+      "gpu_peak_allocated_bytes": 7799720448
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag_history/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 9155,
+      "completion_tokens": 318,
+      "inference_s": 10.688713999999976,
+      "gpu_peak_allocated_bytes": 7909132800
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag_history/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 10319,
+      "completion_tokens": 40,
+      "inference_s": 2.8404720000000054,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D01_rag_history/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1110,
+      "completion_tokens": 108,
+      "inference_s": 2.559180500000025,
+      "gpu_peak_allocated_bytes": 7289097216
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_plain/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 1918,
+      "completion_tokens": 25,
+      "inference_s": 0.7936811999999804,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_plain/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 2994,
+      "completion_tokens": 261,
+      "inference_s": 6.275361800000013,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_plain/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 3515,
+      "completion_tokens": 27,
+      "inference_s": 1.0533577999999864,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_plain/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 3585,
+      "completion_tokens": 314,
+      "inference_s": 7.792718499999978,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_plain/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 3987,
+      "completion_tokens": 77,
+      "inference_s": 2.2624404000000027,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_plain/design/agent_result.json",
+      "index": 5,
+      "scope": "controller",
+      "prompt_tokens": 4410,
+      "completion_tokens": 367,
+      "inference_s": 9.449548700000008,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_plain/design/agent_result.json",
+      "index": 6,
+      "scope": "controller",
+      "prompt_tokens": 5506,
+      "completion_tokens": 136,
+      "inference_s": 4.258368600000011,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_plain/design/agent_result.json",
+      "index": 7,
+      "scope": "controller",
+      "prompt_tokens": 5688,
+      "completion_tokens": 35,
+      "inference_s": 1.5928922999999884,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_plain/design/agent_result.json",
+      "index": 8,
+      "scope": "controller",
+      "prompt_tokens": 5777,
+      "completion_tokens": 130,
+      "inference_s": 3.9559744999999964,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_plain/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1117,
+      "completion_tokens": 83,
+      "inference_s": 2.3032303999999897,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 4619,
+      "completion_tokens": 283,
+      "inference_s": 7.361208500000004,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 4767,
+      "completion_tokens": 291,
+      "inference_s": 7.537518800000015,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 4980,
+      "completion_tokens": 25,
+      "inference_s": 1.2484953000000019,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 6056,
+      "completion_tokens": 27,
+      "inference_s": 1.489547200000004,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 6126,
+      "completion_tokens": 174,
+      "inference_s": 5.0778589999999895,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag/design/agent_result.json",
+      "index": 5,
+      "scope": "controller",
+      "prompt_tokens": 6895,
+      "completion_tokens": 102,
+      "inference_s": 3.5638579000000163,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag/design/agent_result.json",
+      "index": 6,
+      "scope": "controller",
+      "prompt_tokens": 6965,
+      "completion_tokens": 84,
+      "inference_s": 3.0666323000000375,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag/design/agent_result.json",
+      "index": 7,
+      "scope": "controller",
+      "prompt_tokens": 7035,
+      "completion_tokens": 100,
+      "inference_s": 3.5126182999999855,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag/design/agent_result.json",
+      "index": 8,
+      "scope": "controller",
+      "prompt_tokens": 7460,
+      "completion_tokens": 422,
+      "inference_s": 12.507773200000031,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag/design/agent_result.json",
+      "index": 9,
+      "scope": "controller",
+      "prompt_tokens": 7930,
+      "completion_tokens": 92,
+      "inference_s": 3.5635094999999524,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1117,
+      "completion_tokens": 83,
+      "inference_s": 2.1054527000000007,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag_history/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 8555,
+      "completion_tokens": 512,
+      "inference_s": 15.764038400000004,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag_history/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 9116,
+      "completion_tokens": 277,
+      "inference_s": 9.392567799999995,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag_history/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 9669,
+      "completion_tokens": 360,
+      "inference_s": 12.342819599999984,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag_history/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 10814,
+      "completion_tokens": 39,
+      "inference_s": 3.014148499999976,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D02_rag_history/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1117,
+      "completion_tokens": 83,
+      "inference_s": 2.023779999999988,
+      "gpu_peak_allocated_bytes": 8141627904
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_plain/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 1918,
+      "completion_tokens": 25,
+      "inference_s": 0.8116611999999463,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_plain/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 2994,
+      "completion_tokens": 261,
+      "inference_s": 6.273718599999995,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_plain/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 3515,
+      "completion_tokens": 27,
+      "inference_s": 1.0791757999999732,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_plain/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 3585,
+      "completion_tokens": 310,
+      "inference_s": 7.4900764999999865,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_plain/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 4106,
+      "completion_tokens": 289,
+      "inference_s": 7.142899600000021,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_plain/design/agent_result.json",
+      "index": 5,
+      "scope": "controller",
+      "prompt_tokens": 5202,
+      "completion_tokens": 300,
+      "inference_s": 7.891535200000021,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_plain/design/agent_result.json",
+      "index": 6,
+      "scope": "controller",
+      "prompt_tokens": 5272,
+      "completion_tokens": 512,
+      "inference_s": 14.655858500000022,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_plain/design/agent_result.json",
+      "index": 7,
+      "scope": "controller",
+      "prompt_tokens": 5831,
+      "completion_tokens": 35,
+      "inference_s": 1.7185018000000127,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_plain/design/agent_result.json",
+      "index": 8,
+      "scope": "controller",
+      "prompt_tokens": 5920,
+      "completion_tokens": 82,
+      "inference_s": 3.5233918999999787,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_plain/design/agent_result.json",
+      "index": 9,
+      "scope": "controller",
+      "prompt_tokens": 5990,
+      "completion_tokens": 155,
+      "inference_s": 4.896490200000017,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_plain/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1116,
+      "completion_tokens": 84,
+      "inference_s": 2.3496890999999778,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_rag/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 4617,
+      "completion_tokens": 315,
+      "inference_s": 8.281243300000028,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_rag/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 5358,
+      "completion_tokens": 74,
+      "inference_s": 2.637061200000005,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_rag/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 5475,
+      "completion_tokens": 137,
+      "inference_s": 3.946817899999985,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_rag/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 5598,
+      "completion_tokens": 188,
+      "inference_s": 5.2060816000000045,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_rag/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 6483,
+      "completion_tokens": 40,
+      "inference_s": 2.093772700000045,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_rag/design/agent_result.json",
+      "index": 5,
+      "scope": "controller",
+      "prompt_tokens": 6569,
+      "completion_tokens": 40,
+      "inference_s": 1.8911859999999479,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_rag/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1116,
+      "completion_tokens": 84,
+      "inference_s": 2.1318094999999744,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_rag_history/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 8599,
+      "completion_tokens": 512,
+      "inference_s": 15.872683399999971,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_rag_history/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 9160,
+      "completion_tokens": 315,
+      "inference_s": 10.563798299999974,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_rag_history/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 9745,
+      "completion_tokens": 352,
+      "inference_s": 12.132711299999983,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_rag_history/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 10927,
+      "completion_tokens": 40,
+      "inference_s": 3.093160600000033,
+      "gpu_peak_allocated_bytes": 8263070208
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D03_rag_history/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1116,
+      "completion_tokens": 84,
+      "inference_s": 2.073450400000013,
+      "gpu_peak_allocated_bytes": 8240658432
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D04_plain/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1103,
+      "completion_tokens": 80,
+      "inference_s": 2.2778485999999702,
+      "gpu_peak_allocated_bytes": 8263070208
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D04_rag/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1103,
+      "completion_tokens": 80,
+      "inference_s": 1.9841815999999994,
+      "gpu_peak_allocated_bytes": 8263070208
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D04_rag_history/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1103,
+      "completion_tokens": 80,
+      "inference_s": 1.9781805000000077,
+      "gpu_peak_allocated_bytes": 8263070208
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D05_plain/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 1946,
+      "completion_tokens": 25,
+      "inference_s": 0.8266919000000144,
+      "gpu_peak_allocated_bytes": 8263070208
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D05_plain/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 3022,
+      "completion_tokens": 261,
+      "inference_s": 6.402673599999957,
+      "gpu_peak_allocated_bytes": 8263070208
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D05_plain/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 3543,
+      "completion_tokens": 27,
+      "inference_s": 1.0793024999999261,
+      "gpu_peak_allocated_bytes": 8263070208
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D05_plain/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 3613,
+      "completion_tokens": 320,
+      "inference_s": 7.836257500000102,
+      "gpu_peak_allocated_bytes": 8263070208
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D05_plain/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 4473,
+      "completion_tokens": 314,
+      "inference_s": 7.780570900000043,
+      "gpu_peak_allocated_bytes": 8263070208
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/D05_plain/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1117,
+      "completion_tokens": 116,
+      "inference_s": 3.071509600000013,
+      "gpu_peak_allocated_bytes": 8263070208
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_plain/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 1912,
+      "completion_tokens": 25,
+      "inference_s": 0.7622166999999997,
+      "gpu_peak_allocated_bytes": 6534050304
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_plain/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 2988,
+      "completion_tokens": 26,
+      "inference_s": 0.9165123000000008,
+      "gpu_peak_allocated_bytes": 6700406784
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_plain/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 3968,
+      "completion_tokens": 292,
+      "inference_s": 7.105642099999997,
+      "gpu_peak_allocated_bytes": 6880128000
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_plain/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 5116,
+      "completion_tokens": 39,
+      "inference_s": 1.684935700000004,
+      "gpu_peak_allocated_bytes": 7103180288
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_plain/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1114,
+      "completion_tokens": 82,
+      "inference_s": 2.5247056000000008,
+      "gpu_peak_allocated_bytes": 6417439744
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_rag/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 4626,
+      "completion_tokens": 141,
+      "inference_s": 3.637325700000005,
+      "gpu_peak_allocated_bytes": 7103180288
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_rag/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 5456,
+      "completion_tokens": 60,
+      "inference_s": 2.0048089000000004,
+      "gpu_peak_allocated_bytes": 7172993536
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_rag/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 6286,
+      "completion_tokens": 97,
+      "inference_s": 3.0455325,
+      "gpu_peak_allocated_bytes": 7338795008
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_rag/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 7362,
+      "completion_tokens": 26,
+      "inference_s": 1.5926676999999998,
+      "gpu_peak_allocated_bytes": 7554312192
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_rag/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 8343,
+      "completion_tokens": 292,
+      "inference_s": 9.0154924,
+      "gpu_peak_allocated_bytes": 7748643328
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_rag/design/agent_result.json",
+      "index": 5,
+      "scope": "controller",
+      "prompt_tokens": 9492,
+      "completion_tokens": 39,
+      "inference_s": 2.551647900000006,
+      "gpu_peak_allocated_bytes": 7976913920
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_rag/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1114,
+      "completion_tokens": 82,
+      "inference_s": 1.9083946000000012,
+      "gpu_peak_allocated_bytes": 7103180288
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_rag_history/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 8588,
+      "completion_tokens": 512,
+      "inference_s": 14.938415199999994,
+      "gpu_peak_allocated_bytes": 7976913920
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_rag_history/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 9149,
+      "completion_tokens": 301,
+      "inference_s": 9.547410099999993,
+      "gpu_peak_allocated_bytes": 7976913920
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_rag_history/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 10290,
+      "completion_tokens": 190,
+      "inference_s": 7.223403800000014,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D11_rag_history/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1114,
+      "completion_tokens": 82,
+      "inference_s": 1.9203741000000036,
+      "gpu_peak_allocated_bytes": 7976913920
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_plain/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 1916,
+      "completion_tokens": 25,
+      "inference_s": 0.7611564999999985,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_plain/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 2992,
+      "completion_tokens": 261,
+      "inference_s": 6.10327190000001,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_plain/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 3513,
+      "completion_tokens": 26,
+      "inference_s": 0.9945671999999774,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_plain/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 3940,
+      "completion_tokens": 413,
+      "inference_s": 9.850340899999992,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_plain/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 5018,
+      "completion_tokens": 37,
+      "inference_s": 1.611748600000027,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_plain/design/agent_result.json",
+      "index": 5,
+      "scope": "controller",
+      "prompt_tokens": 5101,
+      "completion_tokens": 36,
+      "inference_s": 1.4034177000000057,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_plain/design/agent_result.json",
+      "index": 6,
+      "scope": "controller",
+      "prompt_tokens": 5191,
+      "completion_tokens": 63,
+      "inference_s": 2.042631699999987,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_plain/design/agent_result.json",
+      "index": 7,
+      "scope": "controller",
+      "prompt_tokens": 5260,
+      "completion_tokens": 223,
+      "inference_s": 5.6061955000000125,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_plain/design/agent_result.json",
+      "index": 8,
+      "scope": "controller",
+      "prompt_tokens": 5388,
+      "completion_tokens": 64,
+      "inference_s": 2.1010001000000216,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_plain/design/agent_result.json",
+      "index": 9,
+      "scope": "controller",
+      "prompt_tokens": 5457,
+      "completion_tokens": 263,
+      "inference_s": 6.534903600000007,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_plain/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1116,
+      "completion_tokens": 84,
+      "inference_s": 2.154860900000017,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 4618,
+      "completion_tokens": 260,
+      "inference_s": 6.3361650000000225,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 4716,
+      "completion_tokens": 129,
+      "inference_s": 3.4634587999999837,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 5479,
+      "completion_tokens": 104,
+      "inference_s": 2.996048299999984,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 5602,
+      "completion_tokens": 75,
+      "inference_s": 2.3682784000000083,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 6028,
+      "completion_tokens": 286,
+      "inference_s": 7.483183700000012,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag/design/agent_result.json",
+      "index": 5,
+      "scope": "controller",
+      "prompt_tokens": 6362,
+      "completion_tokens": 105,
+      "inference_s": 3.2378981000000238,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag/design/agent_result.json",
+      "index": 6,
+      "scope": "controller",
+      "prompt_tokens": 7125,
+      "completion_tokens": 144,
+      "inference_s": 4.392808599999995,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1116,
+      "completion_tokens": 84,
+      "inference_s": 1.9862167,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag_history/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 8587,
+      "completion_tokens": 512,
+      "inference_s": 14.945265400000011,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag_history/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 9148,
+      "completion_tokens": 277,
+      "inference_s": 8.883109499999989,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag_history/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 9701,
+      "completion_tokens": 345,
+      "inference_s": 11.216013499999974,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag_history/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 10848,
+      "completion_tokens": 39,
+      "inference_s": 2.867950800000017,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D12_rag_history/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1116,
+      "completion_tokens": 84,
+      "inference_s": 1.9780853999999977,
+      "gpu_peak_allocated_bytes": 8136441344
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_plain/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 1914,
+      "completion_tokens": 25,
+      "inference_s": 0.77023650000001,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_plain/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 2990,
+      "completion_tokens": 261,
+      "inference_s": 6.158551199999977,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_plain/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 3511,
+      "completion_tokens": 26,
+      "inference_s": 0.9936123999999609,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_plain/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 4459,
+      "completion_tokens": 305,
+      "inference_s": 7.58341310000003,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_plain/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 5595,
+      "completion_tokens": 36,
+      "inference_s": 1.7773873999999523,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_plain/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1115,
+      "completion_tokens": 83,
+      "inference_s": 2.657473600000003,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 4596,
+      "completion_tokens": 180,
+      "inference_s": 4.576121900000032,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 5351,
+      "completion_tokens": 85,
+      "inference_s": 2.594233900000006,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 6106,
+      "completion_tokens": 85,
+      "inference_s": 2.7020760000000337,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 6861,
+      "completion_tokens": 184,
+      "inference_s": 5.277425899999969,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 7023,
+      "completion_tokens": 256,
+      "inference_s": 7.089685000000031,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag/design/agent_result.json",
+      "index": 5,
+      "scope": "controller",
+      "prompt_tokens": 7185,
+      "completion_tokens": 106,
+      "inference_s": 3.478713999999968,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag/design/agent_result.json",
+      "index": 6,
+      "scope": "controller",
+      "prompt_tokens": 7352,
+      "completion_tokens": 177,
+      "inference_s": 5.321848700000032,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag/design/agent_result.json",
+      "index": 7,
+      "scope": "controller",
+      "prompt_tokens": 7516,
+      "completion_tokens": 210,
+      "inference_s": 6.224777500000016,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag/design/agent_result.json",
+      "index": 8,
+      "scope": "controller",
+      "prompt_tokens": 8457,
+      "completion_tokens": 304,
+      "inference_s": 9.475304100000017,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag/design/agent_result.json",
+      "index": 9,
+      "scope": "controller",
+      "prompt_tokens": 8807,
+      "completion_tokens": 40,
+      "inference_s": 2.210613300000034,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1115,
+      "completion_tokens": 83,
+      "inference_s": 1.9772078999999962,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag_history/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 8106,
+      "completion_tokens": 341,
+      "inference_s": 9.910283800000002,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag_history/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 9054,
+      "completion_tokens": 305,
+      "inference_s": 9.862168300000008,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag_history/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 10192,
+      "completion_tokens": 36,
+      "inference_s": 2.6401660999999876,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D13_rag_history/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1115,
+      "completion_tokens": 83,
+      "inference_s": 1.9927925000000073,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D14_plain/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1109,
+      "completion_tokens": 80,
+      "inference_s": 2.1339891999999736,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D14_rag/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1109,
+      "completion_tokens": 80,
+      "inference_s": 1.9266620999999873,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D14_rag_history/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1109,
+      "completion_tokens": 80,
+      "inference_s": 1.9409255999999573,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_plain/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 1946,
+      "completion_tokens": 25,
+      "inference_s": 0.7815403000000174,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_plain/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 3022,
+      "completion_tokens": 261,
+      "inference_s": 6.150485199999991,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_plain/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 3543,
+      "completion_tokens": 26,
+      "inference_s": 0.997634000000005,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_plain/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 3969,
+      "completion_tokens": 92,
+      "inference_s": 2.816894999999988,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_plain/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 4109,
+      "completion_tokens": 79,
+      "inference_s": 2.2579754999999864,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_plain/design/agent_result.json",
+      "index": 5,
+      "scope": "controller",
+      "prompt_tokens": 4178,
+      "completion_tokens": 333,
+      "inference_s": 7.862518799999975,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_plain/design/agent_result.json",
+      "index": 6,
+      "scope": "controller",
+      "prompt_tokens": 5400,
+      "completion_tokens": 38,
+      "inference_s": 1.6906610999999998,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_plain/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1118,
+      "completion_tokens": 117,
+      "inference_s": 2.973476500000004,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 4700,
+      "completion_tokens": 73,
+      "inference_s": 2.1946362000000477,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 11285,
+      "completion_tokens": 217,
+      "inference_s": 8.502424900000051,
+      "gpu_peak_allocated_bytes": 8337600512
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 11427,
+      "completion_tokens": 73,
+      "inference_s": 4.072427199999993,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1118,
+      "completion_tokens": 117,
+      "inference_s": 2.726154299999962,
+      "gpu_peak_allocated_bytes": 8247389696
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag_history/design/agent_result.json",
+      "index": 0,
+      "scope": "controller",
+      "prompt_tokens": 6803,
+      "completion_tokens": 458,
+      "inference_s": 11.901549599999953,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag_history/design/agent_result.json",
+      "index": 1,
+      "scope": "controller",
+      "prompt_tokens": 7843,
+      "completion_tokens": 41,
+      "inference_s": 2.2788384000000406,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag_history/design/agent_result.json",
+      "index": 2,
+      "scope": "controller",
+      "prompt_tokens": 7938,
+      "completion_tokens": 247,
+      "inference_s": 7.364184600000044,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag_history/design/agent_result.json",
+      "index": 3,
+      "scope": "controller",
+      "prompt_tokens": 8366,
+      "completion_tokens": 400,
+      "inference_s": 12.003747599999997,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag_history/design/agent_result.json",
+      "index": 4,
+      "scope": "controller",
+      "prompt_tokens": 8812,
+      "completion_tokens": 41,
+      "inference_s": 2.2383861000000707,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag_history/design/agent_result.json",
+      "index": 5,
+      "scope": "controller",
+      "prompt_tokens": 8907,
+      "completion_tokens": 270,
+      "inference_s": 8.535175600000002,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag_history/design/agent_result.json",
+      "index": 6,
+      "scope": "controller",
+      "prompt_tokens": 8976,
+      "completion_tokens": 127,
+      "inference_s": 4.6397093000000496,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag_history/design/agent_result.json",
+      "index": 7,
+      "scope": "controller",
+      "prompt_tokens": 9071,
+      "completion_tokens": 196,
+      "inference_s": 6.571628000000032,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag_history/design/agent_result.json",
+      "index": 8,
+      "scope": "controller",
+      "prompt_tokens": 9140,
+      "completion_tokens": 512,
+      "inference_s": 15.48860209999998,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/D15_rag_history/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1118,
+      "completion_tokens": 117,
+      "inference_s": 2.757956199999967,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F01_plain/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1056,
+      "completion_tokens": 266,
+      "inference_s": 6.196889300000066,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F01_rag/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3270,
+      "completion_tokens": 112,
+      "inference_s": 2.935978900000009,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F01_rag_history/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3270,
+      "completion_tokens": 112,
+      "inference_s": 2.910132200000021,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F02_plain/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1020,
+      "completion_tokens": 100,
+      "inference_s": 2.3786099999999806,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F02_rag/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3634,
+      "completion_tokens": 432,
+      "inference_s": 10.199891800000046,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F02_rag_history/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3634,
+      "completion_tokens": 432,
+      "inference_s": 10.21404270000005,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F03_plain/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1360,
+      "completion_tokens": 289,
+      "inference_s": 6.653054600000019,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F03_rag/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3845,
+      "completion_tokens": 512,
+      "inference_s": 12.075151699999992,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F03_rag_history/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3845,
+      "completion_tokens": 512,
+      "inference_s": 12.068297099999995,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F04_plain/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1396,
+      "completion_tokens": 181,
+      "inference_s": 4.275383200000078,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F04_rag/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3994,
+      "completion_tokens": 210,
+      "inference_s": 5.255122800000095,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F04_rag_history/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3994,
+      "completion_tokens": 210,
+      "inference_s": 5.274691899999993,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F05_plain/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1385,
+      "completion_tokens": 428,
+      "inference_s": 9.862151899999958,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F05_rag/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3660,
+      "completion_tokens": 144,
+      "inference_s": 3.7061791999999514,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/F05_rag_history/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3660,
+      "completion_tokens": 144,
+      "inference_s": 3.7080555000000004,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H01_plain/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 465,
+      "completion_tokens": 25,
+      "inference_s": 0.625885100000005,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H01_plain/restricted_result.json",
+      "index": 1,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1541,
+      "completion_tokens": 25,
+      "inference_s": 0.7546678999999585,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H01_plain/restricted_result.json",
+      "index": 2,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2617,
+      "completion_tokens": 512,
+      "inference_s": 11.969759700000054,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H01_rag/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2269,
+      "completion_tokens": 27,
+      "inference_s": 0.8760250999999926,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H01_rag/restricted_result.json",
+      "index": 1,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3345,
+      "completion_tokens": 512,
+      "inference_s": 12.019795799999997,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H01_rag_history/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2421,
+      "completion_tokens": 37,
+      "inference_s": 1.1208980999999767,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H02_plain/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 464,
+      "completion_tokens": 25,
+      "inference_s": 0.6241881000000831,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H02_plain/restricted_result.json",
+      "index": 1,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1540,
+      "completion_tokens": 142,
+      "inference_s": 3.392114900000024,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H02_plain/restricted_result.json",
+      "index": 2,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1719,
+      "completion_tokens": 64,
+      "inference_s": 1.6444010000000162,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H02_rag/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2256,
+      "completion_tokens": 512,
+      "inference_s": 11.950449299999946,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H02_rag_history/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2408,
+      "completion_tokens": 37,
+      "inference_s": 1.1255927999999358,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H03_plain/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 457,
+      "completion_tokens": 25,
+      "inference_s": 0.620817699999975,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H03_plain/restricted_result.json",
+      "index": 1,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1533,
+      "completion_tokens": 31,
+      "inference_s": 0.8742457000000741,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H03_plain/restricted_result.json",
+      "index": 2,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1601,
+      "completion_tokens": 37,
+      "inference_s": 1.0171162999999979,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H03_rag/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2040,
+      "completion_tokens": 25,
+      "inference_s": 0.7997814999999946,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H03_rag/restricted_result.json",
+      "index": 1,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3116,
+      "completion_tokens": 25,
+      "inference_s": 0.9583460000000059,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H03_rag/restricted_result.json",
+      "index": 2,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 4192,
+      "completion_tokens": 343,
+      "inference_s": 8.560948000000053,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H03_rag/restricted_result.json",
+      "index": 3,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 4314,
+      "completion_tokens": 69,
+      "inference_s": 2.1349270000000615,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H03_rag_history/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2192,
+      "completion_tokens": 38,
+      "inference_s": 1.1484229999999798,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H04_plain/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 463,
+      "completion_tokens": 25,
+      "inference_s": 0.6506137999999737,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H04_plain/restricted_result.json",
+      "index": 1,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1539,
+      "completion_tokens": 25,
+      "inference_s": 0.7557729000000108,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H04_rag/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2053,
+      "completion_tokens": 134,
+      "inference_s": 3.3087584999999535,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H04_rag_history/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2205,
+      "completion_tokens": 37,
+      "inference_s": 1.1028204000000414,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H05_plain/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 460,
+      "completion_tokens": 25,
+      "inference_s": 0.6204474999999547,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H05_plain/restricted_result.json",
+      "index": 1,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1537,
+      "completion_tokens": 512,
+      "inference_s": 11.861063599999966,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H05_rag/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2274,
+      "completion_tokens": 25,
+      "inference_s": 0.8277087999999821,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/H05_rag_history/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2426,
+      "completion_tokens": 37,
+      "inference_s": 1.1258454000000029,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I01_plain/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1087,
+      "completion_tokens": 114,
+      "inference_s": 2.677617699999928,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I01_rag/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1087,
+      "completion_tokens": 114,
+      "inference_s": 2.709356800000023,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I01_rag_history/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1087,
+      "completion_tokens": 114,
+      "inference_s": 2.69230970000001,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I02_plain/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1087,
+      "completion_tokens": 49,
+      "inference_s": 1.2310467999999446,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I02_rag/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1087,
+      "completion_tokens": 49,
+      "inference_s": 1.2232408000000987,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I02_rag_history/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1087,
+      "completion_tokens": 49,
+      "inference_s": 1.23186290000001,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I03_plain/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1090,
+      "completion_tokens": 76,
+      "inference_s": 1.8432639999999765,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I03_rag/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1090,
+      "completion_tokens": 76,
+      "inference_s": 1.8465449999999919,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I03_rag_history/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1090,
+      "completion_tokens": 76,
+      "inference_s": 1.8394203999999945,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I04_plain/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1090,
+      "completion_tokens": 116,
+      "inference_s": 2.7474423000001025,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I04_rag/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1090,
+      "completion_tokens": 116,
+      "inference_s": 2.7339518999999655,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I04_rag_history/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1090,
+      "completion_tokens": 116,
+      "inference_s": 2.7487367999999606,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I05_plain/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1089,
+      "completion_tokens": 76,
+      "inference_s": 1.8363121000001001,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I05_rag/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1089,
+      "completion_tokens": 76,
+      "inference_s": 1.8454064000000017,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/I05_rag_history/parse_result.json",
+      "index": 0,
+      "scope": "parse_only",
+      "prompt_tokens": 1089,
+      "completion_tokens": 76,
+      "inference_s": 1.8379183000000694,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K01_plain/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 538,
+      "completion_tokens": 237,
+      "inference_s": 5.4343030999999655,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K01_rag/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2937,
+      "completion_tokens": 126,
+      "inference_s": 3.1902215999999726,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K01_rag_history/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2937,
+      "completion_tokens": 126,
+      "inference_s": 3.181478900000002,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K02_plain/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 538,
+      "completion_tokens": 221,
+      "inference_s": 5.087422700000047,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K02_rag/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3170,
+      "completion_tokens": 211,
+      "inference_s": 5.178111100000024,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K02_rag_history/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3170,
+      "completion_tokens": 211,
+      "inference_s": 5.176415300000031,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K03_plain/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 537,
+      "completion_tokens": 135,
+      "inference_s": 3.2727720999999974,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K03_rag/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3078,
+      "completion_tokens": 334,
+      "inference_s": 7.939138699999944,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K03_rag_history/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3078,
+      "completion_tokens": 334,
+      "inference_s": 7.919333700000038,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K04_plain/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 536,
+      "completion_tokens": 313,
+      "inference_s": 7.190141400000016,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K04_rag/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3265,
+      "completion_tokens": 149,
+      "inference_s": 3.759007200000042,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K04_rag_history/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 3265,
+      "completion_tokens": 149,
+      "inference_s": 3.746404699999971,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K05_plain/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 537,
+      "completion_tokens": 113,
+      "inference_s": 2.64353600000004,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K05_rag/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2749,
+      "completion_tokens": 262,
+      "inference_s": 6.299198000000047,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/K05_rag_history/result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2749,
+      "completion_tokens": 262,
+      "inference_s": 6.298804700000005,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P01_plain/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 591,
+      "completion_tokens": 39,
+      "inference_s": 0.9547316000000592,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P01_rag/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2515,
+      "completion_tokens": 39,
+      "inference_s": 1.1621637999999166,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P01_rag_history/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2515,
+      "completion_tokens": 39,
+      "inference_s": 1.1511447000000317,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P02_plain/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 585,
+      "completion_tokens": 25,
+      "inference_s": 0.6427724999999782,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P02_plain/restricted_result.json",
+      "index": 1,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1661,
+      "completion_tokens": 37,
+      "inference_s": 1.010568199999966,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P02_rag/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2321,
+      "completion_tokens": 37,
+      "inference_s": 1.0994836999999507,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P02_rag_history/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2321,
+      "completion_tokens": 37,
+      "inference_s": 1.1036520999999766,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P03_plain/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 587,
+      "completion_tokens": 25,
+      "inference_s": 0.6339705000000322,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P03_plain/restricted_result.json",
+      "index": 1,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 1663,
+      "completion_tokens": 38,
+      "inference_s": 1.0441463999999314,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P03_rag/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2465,
+      "completion_tokens": 38,
+      "inference_s": 1.1263484000000972,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P03_rag_history/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2465,
+      "completion_tokens": 38,
+      "inference_s": 1.1470418999999765,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P04_plain/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 590,
+      "completion_tokens": 39,
+      "inference_s": 0.9446371000000227,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P04_rag/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2343,
+      "completion_tokens": 39,
+      "inference_s": 1.153622900000073,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P04_rag_history/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2343,
+      "completion_tokens": 39,
+      "inference_s": 1.157367000000022,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P05_plain/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 575,
+      "completion_tokens": 34,
+      "inference_s": 0.8493254999999635,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P05_rag/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2140,
+      "completion_tokens": 153,
+      "inference_s": 3.718254800000068,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/P05_rag_history/restricted_result.json",
+      "index": 0,
+      "scope": "restricted_or_knowledge",
+      "prompt_tokens": 2140,
+      "completion_tokens": 153,
+      "inference_s": 3.70213119999994,
+      "gpu_peak_allocated_bytes": 8362950144
+    },
+    {
+      "source": "experiments/v1_0/independent_install/assistant/request/extraction.json",
+      "index": 0,
+      "scope": "LLM_extraction",
+      "prompt_tokens": 1120,
+      "completion_tokens": 89,
+      "inference_s": 2.6959293000000013,
+      "gpu_peak_allocated_bytes": 6417949696
+    },
+    {
+      "source": "experiments/v1_0/local_profile/report.json",
+      "index": 0,
+      "scope": "cost_probe",
+      "prompt_tokens": 159,
+      "completion_tokens": 18,
+      "inference_s": 1.0356851999999996,
+      "gpu_peak_allocated_bytes": 6245184000
+    }
+  ],
+  "model_loads": [
+    {
+      "source": "experiments/interactive_local/b0d4334846e043179b0b7e77bccd0c9f/runtime/model_runtime.json",
+      "ready": true,
+      "repo": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "torch": "2.2.0+cu121",
+      "transformers": "4.44.2",
+      "device": "NVIDIA GeForce RTX 4090 D",
+      "dtype": "bfloat16",
+      "load_s": 15.72472,
+      "gpu_allocated_bytes": 6071951360,
+      "attention": "sdpa",
+      "input_token_limit": 12000,
+      "streamed_loading": true,
+      "last_position_logits_only": true,
+      "quantization": {
+        "type": "nf4",
+        "double_quant": true,
+        "compute_dtype": "bfloat16",
+        "bitsandbytes": "0.45.5"
+      },
+      "model_memory_footprint_bytes": 5913069568,
+      "protocol": "Qwen native chat template with tool_call blocks; greedy decoding"
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation/runtime_0/model_runtime.json",
+      "ready": true,
+      "repo": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "torch": "2.2.0+cu121",
+      "transformers": "4.44.2",
+      "device": "NVIDIA GeForce RTX 4090 D",
+      "dtype": "bfloat16",
+      "load_s": 15.880717200000001,
+      "gpu_allocated_bytes": 6071951360,
+      "attention": "sdpa",
+      "input_token_limit": 12000,
+      "streamed_loading": true,
+      "last_position_logits_only": true,
+      "quantization": {
+        "type": "nf4",
+        "double_quant": true,
+        "compute_dtype": "bfloat16",
+        "bitsandbytes": "0.45.5"
+      },
+      "model_memory_footprint_bytes": 5913069568,
+      "protocol": "Qwen native chat template with tool_call blocks; greedy decoding"
+    },
+    {
+      "source": "experiments/v1_0/agent_evaluation_r2/runtime_0/model_runtime.json",
+      "ready": true,
+      "repo": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "torch": "2.2.0+cu121",
+      "transformers": "4.44.2",
+      "device": "NVIDIA GeForce RTX 4090 D",
+      "dtype": "bfloat16",
+      "load_s": 15.4165751,
+      "gpu_allocated_bytes": 6071951360,
+      "attention": "sdpa",
+      "input_token_limit": 12000,
+      "streamed_loading": true,
+      "last_position_logits_only": true,
+      "quantization": {
+        "type": "nf4",
+        "double_quant": true,
+        "compute_dtype": "bfloat16",
+        "bitsandbytes": "0.45.5"
+      },
+      "model_memory_footprint_bytes": 5913069568,
+      "protocol": "Qwen native chat template with tool_call blocks; greedy decoding"
+    },
+    {
+      "source": "experiments/v1_0/independent_install/assistant/runtime/model_runtime.json",
+      "ready": true,
+      "repo": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "torch": "2.2.0+cu121",
+      "transformers": "4.44.2",
+      "device": "NVIDIA GeForce RTX 4090 D",
+      "dtype": "bfloat16",
+      "load_s": 15.444250199999999,
+      "gpu_allocated_bytes": 6071951360,
+      "attention": "sdpa",
+      "input_token_limit": 12000,
+      "streamed_loading": true,
+      "last_position_logits_only": true,
+      "quantization": {
+        "type": "nf4",
+        "double_quant": true,
+        "compute_dtype": "bfloat16",
+        "bitsandbytes": "0.45.5"
+      },
+      "model_memory_footprint_bytes": 5913069568,
+      "protocol": "Qwen native chat template with tool_call blocks; greedy decoding"
+    },
+    {
+      "source": "experiments/v1_0/local_profile/runtime/model_runtime.json",
+      "ready": true,
+      "repo": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "torch": "2.2.0+cu121",
+      "transformers": "4.44.2",
+      "device": "NVIDIA GeForce RTX 4090 D",
+      "dtype": "bfloat16",
+      "load_s": 19.1691974,
+      "gpu_allocated_bytes": 6071951360,
+      "attention": "sdpa",
+      "input_token_limit": 12000,
+      "streamed_loading": true,
+      "last_position_logits_only": true,
+      "quantization": {
+        "type": "nf4",
+        "double_quant": true,
+        "compute_dtype": "bfloat16",
+        "bitsandbytes": "0.45.5"
+      },
+      "model_memory_footprint_bytes": 5913069568,
+      "protocol": "Qwen native chat template with tool_call blocks; greedy decoding"
+    }
+  ],
+  "successful_model_load_s": 81.6354599,
+  "unknown_costs": [
+    "R1 D05_plain was interrupted after confirmed budget-protocol deviation; unreported in-flight inference/token cost is unknown, not zero"
+  ],
+  "scope": "Observed saved responses only; extraction/controller/QA separated, wrapper total_usage not summed again. Withdrawn runs count. Wall sums are not CPU time; online BO updates in optimization timing.",
+  "paid_api_calls": 0,
+  "model_finetuning": false
+}

@@ -1,0 +1,9 @@
+Processing .\experiments\v1_0\release_wheel\analogpilot-1.0.0-py3-none-any.whl
+Installing collected packages: analogpilot
+  Attempting uninstall: analogpilot
+    Found existing installation: analogpilot 0.2.0
+    Uninstalling analogpilot-0.2.0:
+      Successfully uninstalled analogpilot-0.2.0
+  WARNING: The script analogpilot.exe is installed in 'F:\eda\AI_EDA_Workspace\tools\product_clean_py312\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed analogpilot-1.0.0

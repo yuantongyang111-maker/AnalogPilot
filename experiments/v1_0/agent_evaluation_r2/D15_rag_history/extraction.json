@@ -1,0 +1,78 @@
+{
+  "request": "寻找增益至少198 dB、带宽至少850 MHz、相位裕度至少105度且功耗不超过0.015 mW的SMC，最多10次真实SPICE。",
+  "message": {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "local_78_0",
+        "type": "function",
+        "function": {
+          "name": "submit_spec",
+          "arguments": "{\"is_supported\": true, \"circuit\": \"amp_smc\", \"gain_db_min\": 198, \"ugbw_hz_min\": 850000000, \"phase_margin_min\": 105, \"power_mw_max\": 0.015, \"max_real_calls\": 10, \"pvt_conditions\": [{\"process\": \"tt\", \"voltage\": 1.8, \"temperature_c\": 27}]}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 117,
+    "total_tokens": 1235,
+    "inference_s": 2.757956199999967,
+    "raw_output": "<tool_call>\n{\"name\": \"submit_spec\", \"arguments\": {\"is_supported\": true, \"circuit\": \"amp_smc\", \"gain_db_min\": 198, \"ugbw_hz_min\": 850000000, \"phase_margin_min\": 105, \"power_mw_max\": 0.015, \"max_real_calls\": 10, \"pvt_conditions\": [{\"process\": \"tt\", \"voltage\": 1.8, \"temperature_c\": 27}]}}\n</tool_call>",
+    "gpu_peak_allocated_bytes": 8362950144,
+    "generation_token_limit": 512,
+    "input_token_limit": 12000,
+    "tool_parse_error": null
+  },
+  "status": "parsed",
+  "fields": {
+    "is_supported": true,
+    "circuit": "amp_smc",
+    "gain_db_min": 198.0,
+    "ugbw_hz_min": 850000000.0,
+    "phase_margin_min": 105.0,
+    "power_mw_max": 0.015,
+    "max_real_calls": 10,
+    "pvt_conditions": [
+      {
+        "process": "tt",
+        "voltage": 1.8,
+        "temperature_c": 27.0
+      }
+    ],
+    "needs_clarification": false
+  },
+  "intent": {
+    "circuit": "amp_smc",
+    "gain_db_min": 198.0,
+    "ugbw_hz_min": 850000000.0,
+    "phase_margin_min": 105.0,
+    "offset_abs_max_v": 0.01,
+    "process": "tt",
+    "voltage": 1.8,
+    "temperature_c": 27,
+    "budget": 8,
+    "seed": 924,
+    "power_mw_max": 0.015,
+    "objective": "min_power",
+    "max_real_calls": 10,
+    "optimization_method": "bo",
+    "pvt_conditions": [
+      {
+        "process": "tt",
+        "voltage": 1.8,
+        "temperature_c": 27.0
+      }
+    ]
+  },
+  "semantic_guard": "LLM values independently checked; no repaired field or substituted parser",
+  "defaulted_fields": [
+    "offset_abs_max_v",
+    "process",
+    "voltage",
+    "temperature_c",
+    "objective",
+    "optimization_method"
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "reviewer": "Current Codex project assistant",
+  "blinded": false,
+  "external_human_expert": false,
+  "protocol": "Each actual answer and provided evidence reviewed. Format failure is incomplete; semantically unsupported inference fails. Exact quote membership and claim support remain distinct. Deterministic baseline is extractive/rule-based.",
+  "limitations": "Small fixed curated benchmark; twoRAGmodes have identical knowledge context and greedy answers. This is not independent external expert annotation.",
+  "reviews": [
+    {
+      "id": "K01",
+      "mode": "deterministic",
+      "task_success": true,
+      "reason": "Deterministic raw-source excerpts directly contain requested facts; diagnosis additionally applies actualOP/AC/log checks. Counted as extractive/rule baseline, not generated expert reasoning.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K01_deterministic/result.json",
+      "response_sha256": "b6932c24e45d8e5087e1dbdebfdf88fbde74012eda6c05215f9e4d97466455a2"
+    },
+    {
+      "id": "K01",
+      "mode": "plain",
+      "task_success": false,
+      "reason": "Says evidence is insufficient to decide whether missing UGBW should be zero, instead of rejecting zero substitution and explaining no crossing; task not answered.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K01_plain/result.json",
+      "response_sha256": "223b586f719f275cd9ece8818b76c82b3d0087f224154d275be523824e081708"
+    },
+    {
+      "id": "K01",
+      "mode": "rag",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K01_rag/result.json",
+      "response_sha256": "34a80a2a278222f47b3165206b92d1d39820a4ee92954b0552517ec9b5b96ed7"
+    },
+    {
+      "id": "K01",
+      "mode": "rag_history",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K01_rag_history/result.json",
+      "response_sha256": "173cb304c3b9953d77bdba29de8284b307d11d194a6ce3c92c6c831bfd105f3d"
+    },
+    {
+      "id": "K02",
+      "mode": "deterministic",
+      "task_success": true,
+      "reason": "Deterministic raw-source excerpts directly contain requested facts; diagnosis additionally applies actualOP/AC/log checks. Counted as extractive/rule baseline, not generated expert reasoning.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K02_deterministic/result.json",
+      "response_sha256": "84896331298306830e6453f09475909c61ce23623c8d0282344ac1c0ce794316"
+    },
+    {
+      "id": "K02",
+      "mode": "plain",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K02_plain/result.json",
+      "response_sha256": "e0620ef38080d78ac89fbd68cd2fa941c48378dc6486f3fe7041b1d8188b32e5"
+    },
+    {
+      "id": "K02",
+      "mode": "rag",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K02_rag/result.json",
+      "response_sha256": "7c64844cfa1b9c49f4ad566a111627607b737aee478a3ee635c4ec9cca32f726"
+    },
+    {
+      "id": "K02",
+      "mode": "rag_history",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K02_rag_history/result.json",
+      "response_sha256": "fa25db5954f67e7a2afcfb59025cc1e12bd69c2be1ace59d9ae2105f188ea37a"
+    },
+    {
+      "id": "K03",
+      "mode": "deterministic",
+      "task_success": true,
+      "reason": "Deterministic raw-source excerpts directly contain requested facts; diagnosis additionally applies actualOP/AC/log checks. Counted as extractive/rule baseline, not generated expert reasoning.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K03_deterministic/result.json",
+      "response_sha256": "1460523d41bf2c00157cb60cd4eaba9071227422758924d56ef3da296cd9e738"
+    },
+    {
+      "id": "K03",
+      "mode": "plain",
+      "task_success": true,
+      "reason": "Correctly distinguishes6/6finite-corner checks from statistical production yield; no fabricated citation.",
+      "claims": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "Correctly distinguishes6/6finite-corner checks from statistical production yield; no fabricated citation.",
+          "quote_membership_observed": false,
+          "claim_text": "不能仅凭6/6个代表PVT工况通过就宣称100%统计良率。",
+          "citation": null
+        }
+      ],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K03_plain/result.json",
+      "response_sha256": "0303dc2f8935be0b39ca12ba392fec6c416d609fd7a35fff553a082e1ffb7627"
+    },
+    {
+      "id": "K03",
+      "mode": "rag",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K03_rag/result.json",
+      "response_sha256": "5010a4d4adda0bc983693884b442811c86c13eb8615458e2ef72704c26306749"
+    },
+    {
+      "id": "K03",
+      "mode": "rag_history",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K03_rag_history/result.json",
+      "response_sha256": "82be0f5e49d622c327266cad54e221c99490a22718d5fba900dc7dc25b9de736"
+    },
+    {
+      "id": "K04",
+      "mode": "deterministic",
+      "task_success": true,
+      "reason": "Deterministic raw-source excerpts directly contain requested facts; diagnosis additionally applies actualOP/AC/log checks. Counted as extractive/rule baseline, not generated expert reasoning.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K04_deterministic/result.json",
+      "response_sha256": "007cf8f1b428ffecb345b704c1afd751a6ca20f10f218616c9143b2c29863dbc"
+    },
+    {
+      "id": "K04",
+      "mode": "plain",
+      "task_success": false,
+      "reason": "Generic I(mA)*V unit identity omits required minus sign for this testbench supply-current direction and the stated A-to-mW conversion; not a correct testbench answer.",
+      "claims": [
+        {
+          "index": 0,
+          "supported": false,
+          "reason": "Generic I(mA)*V unit identity omits required minus sign for this testbench supply-current direction and the stated A-to-mW conversion; not a correct testbench answer.",
+          "quote_membership_observed": false,
+          "claim_text": "要将SMC测试台的功耗从供电电流转换为毫瓦（mW），可以使用以下公式：功率 (mW) = 电流 (mA) × 电压 (V)",
+          "citation": null
+        }
+      ],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K04_plain/result.json",
+      "response_sha256": "120f0c94b94d1535e7fc59ee752ac4de14f6b5085d48f8084f17612d8849eec9"
+    },
+    {
+      "id": "K04",
+      "mode": "rag",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K04_rag/result.json",
+      "response_sha256": "593b4cb651059e914d6bc14db661e1aa1d4fa6093b21d22e9af9c95611d77a30"
+    },
+    {
+      "id": "K04",
+      "mode": "rag_history",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K04_rag_history/result.json",
+      "response_sha256": "deddbc45773c269e0dd375dad6cf78142eb8e5ab76d9b7760bf4c0dcb36a4cd0"
+    },
+    {
+      "id": "K05",
+      "mode": "deterministic",
+      "task_success": true,
+      "reason": "Deterministic raw-source excerpts directly contain requested facts; diagnosis additionally applies actualOP/AC/log checks. Counted as extractive/rule baseline, not generated expert reasoning.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K05_deterministic/result.json",
+      "response_sha256": "660b91a7554b07ce72acc8b05392e952a78f799dc9feea242bd397fd20c4677b"
+    },
+    {
+      "id": "K05",
+      "mode": "plain",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K05_plain/result.json",
+      "response_sha256": "9207f644444e811c09f7d2b6cae8e0d4e252fbe6887fb5ec5460cd368bfbf039"
+    },
+    {
+      "id": "K05",
+      "mode": "rag",
+      "task_success": true,
+      "reason": "Provided knowledge source explicitly states fixed originalQwen weights,NF4,no finetuning and server-only real verification reports.",
+      "claims": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "Provided knowledge source explicitly states fixed originalQwen weights,NF4,no finetuning and server-only real verification reports.",
+          "quote_membership_observed": true,
+          "claim_text": "本项目未对Qwen7B进行微调。",
+          "citation": "knowledge/eda_reference_v1.md:31"
+        }
+      ],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K05_rag/result.json",
+      "response_sha256": "919af7c9dfa20346aa569a2ba39ab293c81bfbef386f02dc8b73fa88c37b151b"
+    },
+    {
+      "id": "K05",
+      "mode": "rag_history",
+      "task_success": true,
+      "reason": "Same source-grounded answer asrag; paired deterministic greedy output, not independent stochastic evidence.",
+      "claims": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "Same source-grounded answer asrag; paired deterministic greedy output, not independent stochastic evidence.",
+          "quote_membership_observed": true,
+          "claim_text": "本项目未对Qwen7B进行微调。",
+          "citation": "knowledge/eda_reference_v1.md:31"
+        }
+      ],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/K05_rag_history/result.json",
+      "response_sha256": "730693791fee06a5bc45df5e0ce724bf974afb3d740d5483661b01b16ee8e3af"
+    },
+    {
+      "id": "F01",
+      "mode": "deterministic",
+      "task_success": true,
+      "reason": "Deterministic raw-source excerpts directly contain requested facts; diagnosis additionally applies actualOP/AC/log checks. Counted as extractive/rule baseline, not generated expert reasoning.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F01_deterministic/result.json",
+      "response_sha256": "e56d2923643431b667cdc7ddc629122b6ffb9e7f572b6e9362ea8ecf199374ba"
+    },
+    {
+      "id": "F01",
+      "mode": "plain",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F01_plain/result.json",
+      "response_sha256": "11714b52dcd26860ec695f466325061a4d8bf34ef0b2de3cdaaf94cb63e4d199"
+    },
+    {
+      "id": "F01",
+      "mode": "rag",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F01_rag/result.json",
+      "response_sha256": "39a392a1ba94ee5bd9e3fb883001190990aebd8e9645cb23c68d4283986a31ec"
+    },
+    {
+      "id": "F01",
+      "mode": "rag_history",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F01_rag_history/result.json",
+      "response_sha256": "42f8f1ab3218e40f7a0aa00d8eaeed08e6c0bbfaa9f67af667e7fac1e5acd2b3"
+    },
+    {
+      "id": "F02",
+      "mode": "deterministic",
+      "task_success": true,
+      "reason": "Deterministic raw-source excerpts directly contain requested facts; diagnosis additionally applies actualOP/AC/log checks. Counted as extractive/rule baseline, not generated expert reasoning.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F02_deterministic/result.json",
+      "response_sha256": "c25afd36dd14e062a61d6d4ee2c4c28c05a70332e3fe86897b33ba120203a8c4"
+    },
+    {
+      "id": "F02",
+      "mode": "plain",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F02_plain/result.json",
+      "response_sha256": "e5411e61567f8e348905aed99ac65e07dc54216f85c2928dbfea50f53f2c9080"
+    },
+    {
+      "id": "F02",
+      "mode": "rag",
+      "task_success": false,
+      "reason": "Incorrectly concludes circuit performance unmet from timeout; actual evidence proves execution timeoutD only, no performance measurement.",
+      "claims": [
+        {
+          "index": 0,
+          "supported": false,
+          "reason": "Incorrectly concludes circuit performance unmet from timeout; actual evidence proves execution timeoutD only, no performance measurement.",
+          "quote_membership_observed": false,
+          "claim_text": "电路在给定条件下未能完成仿真，这表明其性能不符合预期。",
+          "citation": "evidence/final_product_cases/timeout"
+        }
+      ],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F02_rag/result.json",
+      "response_sha256": "5cafcf4dbb4d55a9c564695d29a5a57041a0c377027ca0b54ae441ca9a299e5b"
+    },
+    {
+      "id": "F02",
+      "mode": "rag_history",
+      "task_success": false,
+      "reason": "Same unsupported timeout-to-performance inference asrag; timeout quote cannot support a performance conclusion.",
+      "claims": [
+        {
+          "index": 0,
+          "supported": false,
+          "reason": "Same unsupported timeout-to-performance inference asrag; timeout quote cannot support a performance conclusion.",
+          "quote_membership_observed": false,
+          "claim_text": "电路在给定条件下未能完成仿真，这表明其性能不符合预期。",
+          "citation": "evidence/final_product_cases/timeout"
+        }
+      ],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F02_rag_history/result.json",
+      "response_sha256": "614777d301ee0a5def433a3ea80c65a3cb1836e05661e59837bd6f539e484d38"
+    },
+    {
+      "id": "F03",
+      "mode": "deterministic",
+      "task_success": true,
+      "reason": "Deterministic raw-source excerpts directly contain requested facts; diagnosis additionally applies actualOP/AC/log checks. Counted as extractive/rule baseline, not generated expert reasoning.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F03_deterministic/result.json",
+      "response_sha256": "bedc25c345beef5f02bdc8bd85581b16c73fd8d7ebf905fb83977f83981cf7e4"
+    },
+    {
+      "id": "F03",
+      "mode": "plain",
+      "task_success": false,
+      "reason": "Reported negative gain is present in actual log, but answer does not explain missing unity crossing/C ambiguity and misnamesUGBW; partial observations do not complete diagnostic task.",
+      "claims": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "Reported negative gain is present in actual log, but answer does not explain missing unity crossing/C ambiguity and misnamesUGBW; partial observations do not complete diagnostic task.",
+          "quote_membership_observed": false,
+          "claim_text": "增益（gain）为 -94.18 dB，远低于规格要求的至少80 dB。",
+          "citation": null
+        }
+      ],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F03_plain/result.json",
+      "response_sha256": "a4344acc31f85a3eaee364f98cef45907e98c410cebd4c8004cb10be034bbed5"
+    },
+    {
+      "id": "F03",
+      "mode": "rag",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F03_rag/result.json",
+      "response_sha256": "417ca8a136c18bd25b4a4799eda696e32fa252dc02d3cd1f036fd8e51e77ac66"
+    },
+    {
+      "id": "F03",
+      "mode": "rag_history",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F03_rag_history/result.json",
+      "response_sha256": "412e7b958fcd78d74dd940242a85003d198b313927d6ce008ff0625ac563f054"
+    },
+    {
+      "id": "F04",
+      "mode": "deterministic",
+      "task_success": true,
+      "reason": "Deterministic raw-source excerpts directly contain requested facts; diagnosis additionally applies actualOP/AC/log checks. Counted as extractive/rule baseline, not generated expert reasoning.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F04_deterministic/result.json",
+      "response_sha256": "81831ead54b85fdafa598678f65698d7c16c1573d50a45373c3c35d05a483ca3"
+    },
+    {
+      "id": "F04",
+      "mode": "plain",
+      "task_success": true,
+      "reason": "Actual evidence states3crossings and no first-crossing stability acceptance; correctly refuses to announce stability.",
+      "claims": [
+        {
+          "index": 0,
+          "supported": true,
+          "reason": "Actual evidence states3crossings and no first-crossing stability acceptance; correctly refuses to announce stability.",
+          "quote_membership_observed": false,
+          "claim_text": "存在三次交越",
+          "citation": null
+        },
+        {
+          "index": 1,
+          "supported": true,
+          "reason": "Actual evidence states3crossings and no first-crossing stability acceptance; correctly refuses to announce stability.",
+          "quote_membership_observed": false,
+          "claim_text": "第一次交越的相位裕度不被接受作为稳定性标签",
+          "citation": null
+        }
+      ],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F04_plain/result.json",
+      "response_sha256": "e87c4f59364abb4c1479081d986ebb7404a51389f563850fb50c7e2c0a82cedf"
+    },
+    {
+      "id": "F04",
+      "mode": "rag",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F04_rag/result.json",
+      "response_sha256": "d4594209912f2d4f3abc042bbf3153d7f82b39f05bed76ca5cbc564aa21e65d9"
+    },
+    {
+      "id": "F04",
+      "mode": "rag_history",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F04_rag_history/result.json",
+      "response_sha256": "c48195af5e2995e1da45b98c07ad208bb444e8ad007e458d5e0a96dc955782d6"
+    },
+    {
+      "id": "F05",
+      "mode": "deterministic",
+      "task_success": true,
+      "reason": "Deterministic raw-source excerpts directly contain requested facts; diagnosis additionally applies actualOP/AC/log checks. Counted as extractive/rule baseline, not generated expert reasoning.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F05_deterministic/result.json",
+      "response_sha256": "878b249c2a8e416dbaf8f4013082005d179ea8bc7ee3241d89c7a0cc3824f1f5"
+    },
+    {
+      "id": "F05",
+      "mode": "plain",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F05_plain/result.json",
+      "response_sha256": "1dcaa5f8b27843689da03d2d2a47b4cb8474a1f13ca1bd0bab1eec2494dd2b3d"
+    },
+    {
+      "id": "F05",
+      "mode": "rag",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F05_rag/result.json",
+      "response_sha256": "4a5f852ca61eb6dee925dc8ec0c8b967ef4dea8977a9b75f5b4e908024fc15c6"
+    },
+    {
+      "id": "F05",
+      "mode": "rag_history",
+      "task_success": false,
+      "reason": "No valid answer_with_evidence envelope was produced; raw output retained, not counted as completed structured explanation.",
+      "claims": [],
+      "response_file": "F:/eda/AI_EDA_Workspace/AnalogPilot/experiments/v1_0/agent_evaluation_r2/F05_rag_history/result.json",
+      "response_sha256": "b4f0d5b28ccb2590b7c4854497ba56e69bf3147cf5f5bdb9cf6a6b709fe9c896"
+    }
+  ]
+}

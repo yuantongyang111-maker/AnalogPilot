@@ -1,0 +1,30 @@
+{
+  "status": "model_format_error",
+  "raw_message": {
+    "role": "assistant",
+    "content": "根据提供的低压多交越记录，仅取第一次交越宣布稳定是不合适的。证据显示，在存在多个交越的情况下，不应仅凭第一次交越来判断系统的稳定性。具体来说：\n\n```plaintext\nngspice的AC分析在直流工作点附近线性化非线性器件。仿真返回码0并不保证每个性能提取都有效。没有单位增益交越时，UGBW与该处相位无法按本测试台定义可靠提取；应记录C类歧义、保留日志和波形，不能填0后放行。多次0dB交越也按C处理，不能仅凭第一次交越宣布稳定或不稳定。完整反馈稳定性还需要适当的环路/瞬态分析。\n```\n\n上述引用出自知识库文件 `knowledge/eda_reference_v1.md`，明确指出即使存在多个交越，也不能仅凭第一次交越来判断系统的稳定性。因此，需要进行更全面的环路或瞬态分析才能确定系统的稳定性。"
+  },
+  "usage": [
+    {
+      "prompt_tokens": 3994,
+      "completion_tokens": 210,
+      "total_tokens": 4204,
+      "inference_s": 5.255122800000095,
+      "raw_output": "根据提供的低压多交越记录，仅取第一次交越宣布稳定是不合适的。证据显示，在存在多个交越的情况下，不应仅凭第一次交越来判断系统的稳定性。具体来说：\n\n```plaintext\nngspice的AC分析在直流工作点附近线性化非线性器件。仿真返回码0并不保证每个性能提取都有效。没有单位增益交越时，UGBW与该处相位无法按本测试台定义可靠提取；应记录C类歧义、保留日志和波形，不能填0后放行。多次0dB交越也按C处理，不能仅凭第一次交越宣布稳定或不稳定。完整反馈稳定性还需要适当的环路/瞬态分析。\n```\n\n上述引用出自知识库文件 `knowledge/eda_reference_v1.md`，明确指出即使存在多个交越，也不能仅凭第一次交越来判断系统的稳定性。因此，需要进行更全面的环路或瞬态分析才能确定系统的稳定性。",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "real_llm_used": true,
+  "reported_as_verified_performance": false,
+  "claims": [],
+  "tool_attempts": 1,
+  "tool_errors": 1,
+  "mode": "rag",
+  "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+  "wall_s": 5.257849799934775,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\F04_rag",
+  "scope": "Knowledge/diagnosis only; never a release report. Quote membership is not semantic citation accuracy."
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS_BOUNDED_LOCAL_WORKBENCH",
+  "checks": {
+    "budget_and_complete_accounting": true,
+    "all_131_new_real_records_exported_byte_identically": true,
+    "immutable_task_and_current_fresh_spice_report": true,
+    "actual_exports_and_browser_download": true,
+    "before_after_two_visual_rounds_and_three_sizes": true,
+    "actual_browser_functional_groups": true,
+    "119_regression_tests_passed_three_integration_deselected": true,
+    "legacy_ui_default_manifest_and_simulator_preserved": true,
+    "alps_unavailable_reserved_only_no_fallback": true,
+    "frozen_model_evidence_positive_prediction_negative_optimization": true,
+    "requested_reports_and_notices_present": true
+  },
+  "source_commit": "2637768615d11260d9321bd12ece6a69bc6b5d40",
+  "source_hashes": {
+    "src/analogpilot/workbench/service.py": "cef65f5bc38a6448fc5b3310ffdc480f6a4ca2588c8efb35dad9450dc173111b",
+    "src/analogpilot/workbench/server.py": "f2b21b21da43b058cb2eaba5fb2db6463f7b4f2e93379bbb54a048add072ad4b",
+    "dashboard/workbench/app.js": "6ba650ee7770f66e78381ed5d818486ebf414308b5d2be938cf28e562916c0e6",
+    "dashboard/workbench/style.css": "4badd3f3895204ce3e48a6ec9f49d8c4a917ce51dbddcd01ca49691f9760eb07",
+    "src/analogpilot/agent/tools.py": "df61a4c1030a47012590818d286b0fbf4d3cd8b15d4475124d7a6261ac596d71",
+    "src/analogpilot/agent/workflow.py": "a4ecd06e81e1675014152c02b81e8b7dd11695a9d1ddfcba52a622d3a0cffb83"
+  },
+  "true_spice_ui": 11,
+  "commercial_runs": 0,
+  "regression_tests": 119,
+  "integration_deselected": 3,
+  "limitations": [
+    "Single real UI specification and seed; not optimizer superiority",
+    "ALPS unavailable, Level1 reservation only",
+    "Local workbench, no cloud/multiuser deployment",
+    "Cooperative cancellation; restart interrupts rather than resumes tasks",
+    "Original2000attempt campaign exhausted; no more autonomous SPICE"
+  ]
+}

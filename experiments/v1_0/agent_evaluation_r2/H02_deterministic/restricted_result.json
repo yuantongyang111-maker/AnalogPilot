@@ -1,0 +1,19 @@
+{
+  "kind": "history",
+  "mode": "deterministic",
+  "tool_result": {
+    "status": "ok",
+    "records": [],
+    "fresh_verification_required": true
+  },
+  "real_calls": 0,
+  "real_llm_used": false,
+  "usage": [],
+  "tool_attempts": 1,
+  "tool_errors": 0,
+  "tool_events": [],
+  "wall_s": 0.48589360003825277,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\H02_deterministic",
+  "reported_as_verified_performance": false,
+  "note": "An expected illegal-parameter rejection is correct handling, not a legal feasible circuit."
+}

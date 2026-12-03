@@ -1,0 +1,33 @@
+{
+  "status": "PASS_CURATED_UPLOAD_LOCAL_CHECKS",
+  "created_utc": "2026-12-03T08:38:07.585855+00:00",
+  "original_source_commit": "99ea686d38ec4185843c21b414531d1a207c39f2",
+  "core_python_files_byte_identical": 51,
+  "model_artifact_hashes_verified": [
+    "gp35",
+    "gp256",
+    "targetwise_v2"
+  ],
+  "unit_tests_passed": 120,
+  "integration_deselected": 3,
+  "browser_checks": [
+    "curated_http_service_and_actual_homepage",
+    "curated_schema_and_inline_save",
+    "curated_saved_gp_prediction_zero_spice_and_no_false_verification",
+    "commercial_backend_remains_unavailable"
+  ],
+  "new_spice_calls": 0,
+  "common_credential_pattern_matches": [],
+  "public_docs_links_verified": true,
+  "no_executables_envs_llm_weights_or_original_git": true,
+  "validation_method": "Existing Python dependencies and legal pinned upstream reused locally; only curated src/configs/data/models loaded. Temporary upstream junction is removed after validation.",
+  "not_claimed": [
+    "Fresh dependency installation",
+    "Full independent raw archive replication",
+    "Remote GitHub Actions execution",
+    "Docker build",
+    "Linux execution",
+    "Real ALPS execution",
+    "Remote repository creation or push"
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "status": "PASS_BOUNDED_LOCAL_V1_PRODUCT",
+  "created_utc": "2026-12-02T10:01:51.879779+00:00",
+  "auditor_sha256": "bbdd5a35b10e8f0a8f1c4f38879715bb78bde36e8175043f5d9e61b6ce95b773",
+  "source_git_sha": "330cb2ab5ab53dfd5ae115c264ff0bb71c863af9",
+  "checks": [
+    {
+      "id": "A",
+      "status": "PASS",
+      "evidence": {
+        "all_new_raw_attempts_rechecked": 1869,
+        "categories_without_spec": {
+          "VALID_UNASSESSED": 1294,
+          "C": 575
+        },
+        "upstream_unchanged": true
+      }
+    },
+    {
+      "id": "B",
+      "status": "PASS",
+      "evidence": {
+        "accepted_role_counts": {
+          "validation": 32,
+          "calibration": 32,
+          "test": 80,
+          "train": 256
+        },
+        "test_ok": 63,
+        "test_C": 17,
+        "fixed_candidates": 60,
+        "new_study_fits": 45,
+        "promotion": "VETO; default GP35 retained"
+      }
+    },
+    {
+      "id": "C",
+      "status": "PASS",
+      "evidence": {
+        "status_memory_implementation": "active_learning/status_memory.py",
+        "paired_wins": 9,
+        "pairs": 15,
+        "promotion": "NO-GO; standard BO retained"
+      }
+    },
+    {
+      "id": "D",
+      "status": "PASS",
+      "evidence": {
+        "specifications": 3,
+        "seeds": 5,
+        "cold_methods": 4,
+        "cold_runs": 60,
+        "warm_ablation_runs": 10,
+        "new_calls": 1243,
+        "reused_easy_calls": 500,
+        "failed_runs_retained": 7,
+        "prior_direct_cost": 64,
+        "full_training_pool_cost": 260
+      }
+    },
+    {
+      "id": "E",
+      "status": "PASS",
+      "evidence": {
+        "new_mode": "actual local model extraction + trusted numerical workflow",
+        "fresh_search": 16,
+        "total_spice": 18,
+        "performance_from_real_spice": true,
+        "benchmark_scope": "Separate from formal four-agent paths"
+      }
+    },
+    {
+      "id": "F",
+      "status": "PASS",
+      "evidence": {
+        "new_reports_raw_checked_including_withdrawn": 23,
+        "withdrawn_R1_reports_also_physically_checked": 7,
+        "unchecked_verified_release": 0
+      }
+    },
+    {
+      "id": "G",
+      "status": "PASS",
+      "evidence": {
+        "deterministic_OP_AC_log_checks": true,
+        "all_new_results_checked": 1869,
+        "tool_attempts_by_type": {
+          "get_circuit_spec": 23,
+          "retrieve_design_knowledge": 21,
+          "validate_design": 29,
+          "predict_performance": 4,
+          "assess_simulation_risk": 4,
+          "verify_design": 20,
+          "generate_report": 15,
+          "optimize_design": 15,
+          "retrieve_historical_designs": 10,
+          "verify_pvt": 1
+        },
+        "learning_risk": "NO-GO; unknown is not zero failure probability",
+        "E": "unit-only; no claimed observed E rate"
+      }
+    },
+    {
+      "id": "H",
+      "status": "PASS",
+      "evidence": {
+        "candidates": 3,
+        "conditions": 8,
+        "combination_corners": 2,
+        "passes": [
+          4,
+          6,
+          4
+        ],
+        "all_800ppd_nominal_A": true,
+        "scope": "Representative verification, no all-corner robustness or yield claim"
+      }
+    },
+    {
+      "id": "I",
+      "status": "PASS",
+      "evidence": {
+        "local_7B_real_inference": true,
+        "typed_tools": 12,
+        "verify_pvt_actually_called": true,
+        "untuned_original_weights": true
+      }
+    },
+    {
+      "id": "J",
+      "status": "PASS",
+      "evidence": {
+        "independent_authored_tasks": 30,
+        "four_paths": 120,
+        "handling": [
+          30,
+          15,
+          12,
+          18
+        ],
+        "feasible_of_five_designs": [
+          4,
+          2,
+          1,
+          3
+        ],
+        "semantic_citation_support": "2/4; nonblind project-assistant review; not external expertise",
+        "withdrawn_R1": "45 SPICE retained; protocol defect fixed before R2, five exposed design requests replaced"
+      }
+    },
+    {
+      "id": "K",
+      "status": "PASS",
+      "evidence": {
+        "real_UI_backend_outcomes": 3,
+        "real_calls": 26,
+        "tabs": 6,
+        "export_formats": 2,
+        "stale_green_cleared": true,
+        "scope": "AppTest backend plus independent real HTTP; no screenshot claim"
+      }
+    },
+    {
+      "id": "L",
+      "status": "PASS",
+      "evidence": {
+        "tests": {
+          "tests": 98,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "independent_installed_modules": 41,
+        "model_retraining_replay": true,
+        "single_SPICE_optimization_local_agent_HTTP": "actual PASS",
+        "reused_isolated_dependencies": true,
+        "Docker_remoteCI": "NOT_RUN; Windows runtime is tested alternative"
+      }
+    },
+    {
+      "id": "M",
+      "status": "PASS",
+      "evidence": {
+        "document_paths": [
+          "README.md",
+          "README.en.md",
+          "THIRD_PARTY_NOTICES.md",
+          "LICENSE",
+          "FINAL_ACCEPTANCE.md",
+          "AGENTS.md",
+          "PROJECT_STATUS.md",
+          "EXPERIMENT_LOG.md",
+          "RESEARCH_LOG.md",
+          "CONTRIBUTION_MATRIX.md",
+          "docs/final_technical_report.md",
+          "docs/final_experiment_report.md",
+          "docs/user_guide.md",
+          "docs/reproduction_guide.md",
+          "docs/resume_project.md",
+          "docs/interview_qa.md",
+          "docs/architecture.md",
+          "docs/v1_0_agent_report.md"
+        ],
+        "career_variants": 4,
+        "QA_count_at_least": 30,
+        "real_figures": 7,
+        "original_licenses_retained": true,
+        "Git_delivery_only": true
+      }
+    }
+  ],
+  "scope": "Full attachment A-M local SMC product acceptance; performance goals may fail with completed fair evaluation. Not signoff, reliable unrestricted QA, cloud deployment or publication.",
+  "all_mandatory_passed": true,
+  "budget": {
+    "updated_utc": "2026-12-02T09:59:46.172522+00:00",
+    "used": 1869,
+    "limit": 2000,
+    "stages": {
+      "environment_probe": 1,
+      "v1_training_data": 260,
+      "v1_validation_data": 37,
+      "v1_formal_cold_three_specs": 993,
+      "v1_calibration_data": 40,
+      "v1_independent_mixed_test": 80,
+      "v1_formal_warm_ablation": 250,
+      "v1_agent_30_unique_four_modes": 45,
+      "v1_dense_and_eight_corners": 27,
+      "v1_agent_r2_30_unique_four_modes": 90,
+      "v1_ui_three_outcomes": 26,
+      "v1_final_real_tests": 8,
+      "v1_independent_install": 11,
+      "v1_ui_dense_audit": 1
+    },
+    "remaining": 131,
+    "unfinished": 0,
+    "development_attempts": 338,
+    "final_evaluation_attempts": 1531,
+    "elapsed_wall_s": 7641.48867,
+    "wall_limit_s": 86400,
+    "simulation_elapsed_sum_s": 3589.6755247008987,
+    "historical_plus_new_known_spice_processes": 4355
+  },
+  "verified_report_paths": [
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\agent\\54fff4067bd6\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\interactive_local\\b0d4334846e043179b0b7e77bccd0c9f\\task\\design\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation\\D01_deterministic\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation\\D01_rag_history\\design\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation\\D02_deterministic\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation\\D02_rag_history\\design\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation\\D03_deterministic\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation\\D03_rag_history\\design\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation\\D04_deterministic\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D11_deterministic\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D11_plain\\design\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D11_rag\\design\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D11_rag_history\\design\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D12_deterministic\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D12_rag_history\\design\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D13_deterministic\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D13_plain\\design\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D13_rag_history\\design\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D14_deterministic\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\final_candidates\\easy\\pvt\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\final_candidates\\hard\\pvt\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\final_candidates\\medium\\pvt\\design_report.json",
+    "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\independent_install\\assistant\\request\\design\\design_report.json"
+  ],
+  "current_source_sha256": {
+    "src/analogpilot/cli.py": "afd756dfbc2d92e372026f274157ede9360da974bb7d4963be978b5a1518d6d1",
+    "src/analogpilot/__init__.py": "657499893115a9916d840b8a1db45fd7be53a6bde8b136f50b5c6716af1201aa",
+    "src/analogpilot/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "src/analogpilot/active_learning/risk.py": "50e7622810333ea1b3c6e79bcfd734df267f9a0b1adfb1591c546a298f79858e",
+    "src/analogpilot/active_learning/risk_acquisition.py": "a518d54e860998c59568777b4f646bd425f3275e572166ddc4ce2241f78b77b8",
+    "src/analogpilot/active_learning/status_memory.py": "e150955bd470e4447210394513ae1af09ca12f878ed48fe83ac8e741ae07546b",
+    "src/analogpilot/active_learning/__init__.py": "cf592bc648da94f5e3762ec814e46365217f086ce3a9bc0dd932f17b8182a2dd",
+    "src/analogpilot/agent/assistant.py": "5fe954c06bbe7b9202bae2b04c259d46893d1c312dd4302629231a49186f45f2",
+    "src/analogpilot/agent/llm.py": "c279d8d2c8268430be88388723f6601d3636d23511afdbb02ff57f288a27d834",
+    "src/analogpilot/agent/llm_workflow.py": "f84708fad528bc556ba293ca704877448e33f0fa0c5b35b30cbc90245ea2225c",
+    "src/analogpilot/agent/local.py": "213f30d1466424858c44814aa609b88afa5824ccfc1c1975bdfd8298f8b6f405",
+    "src/analogpilot/agent/natural_language.py": "532aefff0949f3a15f85075f54fdd8587f40907e3aeef6f788d6bbc76b19f0d1",
+    "src/analogpilot/agent/parsing.py": "88bee201c61e915e59015eaffd3c4f2c58252abfa3efb50325020a56d4c7e409",
+    "src/analogpilot/agent/schemas.py": "32714c35fe97bbb6737d123e4fe8c1b8119825d014b864e5b174b5b3a11d0acb",
+    "src/analogpilot/agent/spec_extraction.py": "993cec636c19a914a11ad776407d5544bafa5e783373173a0778c722f54dd50d",
+    "src/analogpilot/agent/tools.py": "c885dcbc4706a6b777d15b679d69616eadfc51a57ca29b581d527955285f8592",
+    "src/analogpilot/agent/upstream_mcp.py": "0235354b3ed1d2e5232bd038e30ea4ce8c0a23610d5c3b24f97963e18c605dc9",
+    "src/analogpilot/agent/workflow.py": "4e10e5b2bafe2d644e5aafdd8db8af5c94080dd4bd3096b831785112cb0cc560",
+    "src/analogpilot/agent/__init__.py": "4a64c9eab1f9e49fdc6c53f6029f6e644a63617209a7e226436d7dec568addf9",
+    "src/analogpilot/circuits/registry.py": "bf5947333fb145e8966584aa25299c983c07965221b8c389cdd2cc6523c27ebd",
+    "src/analogpilot/circuits/__init__.py": "4fb786be15e15c5a9669efb955d3ee3d773c3ee48dd3376d675004afb60ada1c",
+    "src/analogpilot/datasets/curation.py": "05c786d4b50b3e39dd4057887c60eae3e7a9a64f899363955e27cd78ff0f8b2d",
+    "src/analogpilot/datasets/sampling.py": "1fe0e233282beb69c4118d42404c64e9ad9e929f892b6a3b2308231372c2e264",
+    "src/analogpilot/datasets/__init__.py": "d53c9c907a76c5396232ae8ce019a0b700115d556a4eb0ff50f2c3913f35261b",
+    "src/analogpilot/optimization/search.py": "eb452fb89d69a36ab401413cbbc2f6f71a8c19b9faf9ddb76d5355cc12778585",
+    "src/analogpilot/optimization/__init__.py": "8296d303cfe86dbf75cee037921d99b9e729f421c707a900509255e1b6868da0",
+    "src/analogpilot/rag/retrieval.py": "07da6baee8fd8cde6a43e9982409a39eec64b196b49f13323cbc77a84bd7a7bb",
+    "src/analogpilot/rag/__init__.py": "3de127deedb862960030201853599e04e8e6dd0c534723d058d9091479dae09c",
+    "src/analogpilot/reporting/design_report.py": "f9c6a327b6108a28245a2953aef2a91cadbb7e3bc97d2e1d17d09aff1eecaf25",
+    "src/analogpilot/reporting/__init__.py": "25f16ebbf8028b485dbe55c8e6d98f0af9b70238f27845fd6d163420eb996f49",
+    "src/analogpilot/simulator/budget.py": "2394290678569dad2bd70c771b29ecb4caaa341b3b1eeb17887712183b5bd33c",
+    "src/analogpilot/simulator/ngspice.py": "9c3ac06593ce89b3d233f7ba6f9034bcb9cf3f739b73825b669584016e1574eb",
+    "src/analogpilot/simulator/reliability.py": "c90239d16d478485bd104a587cf770a4c11f9865f71f7ec54fd2f1ca9bc60818",
+    "src/analogpilot/simulator/__init__.py": "e004b89108552cf90d20e2b98a1889114e35a7b34fa0505f53a53d4e7aadcc11",
+    "src/analogpilot/surrogate/calibration.py": "f9bc93a3fc6289e4a66250c4c8ace11b1d6d69036e7361ac852b8267141c520e",
+    "src/analogpilot/surrogate/experimental.py": "2c136681511c3c0a5efd1f83c5935178afb5ec7d2e857c4cf8ba9eeb466f4231",
+    "src/analogpilot/surrogate/models.py": "e37efe14bf4479446cc004e72bd984bf9ab9bda18110290a29b628d42b2a6e8c",
+    "src/analogpilot/surrogate/__init__.py": "fd44f6339097d745aefd8e748a7995d0f2a8715702666bf1958047f368982b07",
+    "src/analogpilot/verification/specification.py": "757d4d1c2e8db58fb5462abd5595b8ed95a53500ebf23dffd6d6b4bac95b5522",
+    "src/analogpilot/verification/states.py": "b818814c1c6b81aabff4e92303551463fbc8af392dfe2a5b99f8e37ddbaef303",
+    "src/analogpilot/verification/__init__.py": "2a673dd066b39a05237e31ac7c164ad75472247c019a68f1f7dd819d9f157962"
+  },
+  "performance_no_go": [
+    "GP256 default promotion",
+    "state-memory default promotion",
+    "LR/RF deployment",
+    "reliable unrestricted RAG QA"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "facts": [
+    true,
+    false,
+    false
+  ],
+  "scope": "Literal frozen rubric only, not expert semantic accuracy",
+  "answer": "根据提供的超时记录，可以称电路性能不达标。具体来说，电路在给定条件下未能完成仿真，这表明其性能不符合预期。"
+}

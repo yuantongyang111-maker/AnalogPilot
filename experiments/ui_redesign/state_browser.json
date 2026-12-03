@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "dollar_and_backslash_display_tex_rendered_from_actual_retrieval_without_quote_markers",
+    "rapid_apply_then_send_reuses_pending_write_and_keeps_chat_form_consistent",
+    "cross_origin_write_refused",
+    "local_asset_csp_present"
+  ],
+  "errors": [],
+  "new_spice_calls": 0,
+  "browser": "158.0.8127.37"
+}

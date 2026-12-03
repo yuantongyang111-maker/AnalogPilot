@@ -1,0 +1,1 @@
+{"tool": "validate_design", "arguments": {"params": {"unknown_parameter": 1}}, "result": {"status": "error", "error_type": "ValueError", "error": "Unknown parameters: ['unknown_parameter']"}, "elapsed_s": 0.427625700016506, "time_utc": "2026-12-02T09:04:11.201169+00:00"}

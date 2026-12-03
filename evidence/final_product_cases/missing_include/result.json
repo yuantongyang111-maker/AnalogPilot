@@ -1,0 +1,78 @@
+{
+  "circuit": "amp_smc",
+  "circuit_hash": "27157bc84bc69ddb914c06f1fc1694a83a1f19ecaf4ea9094b27eea3f207f314",
+  "ac_points_per_decade": 400,
+  "adapter_source_sha256": "e263115bbf233872f6785d6d802ea78f1bc90e36678f67d1a651e691c2ea96b6",
+  "reliability_version": "evidence_checks_v1",
+  "reliability_source_sha256": "59c7fd6e0a72789fa637bcc4575c3cd87333b34930c74e9ede66c68f598cb66d",
+  "pdk_hash": "4798daa6b838e57decf61563ccb5c384bb2cca447a14ee6bb3b4e382dceb50ae",
+  "adapter": "single_condition_v3_400ppd",
+  "params": {
+    "W_M0": 1.0,
+    "L_M0": 1.0,
+    "M_M0": 16,
+    "W_M8": 1.0,
+    "L_M8": 1.0,
+    "M_M8": 4,
+    "W_M10": 1.0,
+    "L_M10": 1.0,
+    "M_M10": 8,
+    "W_M11": 1.0,
+    "L_M11": 1.0,
+    "M_M11": 32,
+    "W_M17": 1.0,
+    "L_M17": 1.0,
+    "M_M17": 4,
+    "W_M21": 1.0,
+    "L_M21": 1.0,
+    "M_M21": 4,
+    "W_M23": 1.0,
+    "L_M23": 1.0,
+    "M_M23": 16,
+    "I_Ib": 3e-05,
+    "M_C0": 3
+  },
+  "conditions": {
+    "process": "tt",
+    "voltage": 1.8,
+    "temperature_c": 27
+  },
+  "ngspice": "******\n** ngspice-47 : Circuit level simulation program\n** Compiled with KLU Direct Linear Solver\n** The U. C. Berkeley CAD Group\n** Copyright 1985-1994, Regents of the University of California.\n** Copyright 2001-2026, The ngspice team.\n** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html\n** Please file your bug-reports at https://ngspice.sourceforge.io/bugrep.html\n** Creation Date: Aug 11 2026   13:55:25\n******",
+  "executable_hash": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab",
+  "upstream_sha": "10093e3496ef2c7d06494d91d131b0cc5de6c25b",
+  "design_id": "8e4fe59463d383f896acc78c8c8055974f99cdf5053bdae37479e3c246e5b776",
+  "cache_key": "66a1589beb5cddd48e6f646d166292826526d1fa1fe24b7d186e7943697f582d",
+  "cache_hit": false,
+  "run_id": "66a1589beb5c_c3160d78",
+  "run_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\system_validation\\process_fault\\runs\\66a1589beb5c_c3160d78",
+  "seed": null,
+  "status": "failed",
+  "metrics": {},
+  "created_utc": "2026-12-02T02:53:33.277950+00:00",
+  "netlist_sha256": "134279943f1324f01ce54b71c2e4007aa0e97344b7d6e487c6184bd67ba27dfb",
+  "command": [
+    "F:\\eda\\AI_EDA_Workspace\\tools\\Spice64\\bin\\ngspice_con.exe",
+    "-b",
+    "-o",
+    "ngspice.log",
+    "testbench.cir"
+  ],
+  "campaign_budget": {
+    "campaign": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1",
+    "attempt_number": 99,
+    "stage": "final_system_validation_continued"
+  },
+  "returncode": 1,
+  "error": "ngspice exit 1",
+  "elapsed_s": 0.21142239996697754,
+  "reliability": {
+    "version": "evidence_checks_v1",
+    "category": "D",
+    "measurement_valid": false,
+    "reasons": [
+      "process_failed_or_missing_returncode"
+    ],
+    "phase_convention": "upstream injected transfer phase at unity, degrees; not full stability signoff",
+    "evidence": {}
+  }
+}

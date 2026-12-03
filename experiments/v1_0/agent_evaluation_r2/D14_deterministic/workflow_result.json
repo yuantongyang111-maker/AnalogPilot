@@ -1,0 +1,94 @@
+{
+  "status": "verified_feasible",
+  "result_state": "VERIFIED_FEASIBLE",
+  "route": "history_reuse",
+  "prediction": {
+    "status": "predicted",
+    "source": "surrogate",
+    "verified_by_spice": false,
+    "prediction_state": "PREDICTED_FEASIBLE",
+    "model_sha256": "5f6d447f8af4ff821ade2467d6d1b8300c78c1c9b5cb65146e4e722b8805cfc0",
+    "measurement_protocol": "single_condition_v3_400ppd",
+    "training_support": {
+      "nearest_normalized_rms_distance": 0.19368611472163613,
+      "sparse_support_warning": false,
+      "heuristic_not_a_probability": true
+    },
+    "metrics": {
+      "gain_db": 129.92812770818463,
+      "ugbw_hz": 1552629.2193241736,
+      "phase_margin_deg": 88.22526558537527,
+      "power_mw": 0.16068544590492373,
+      "offset_v": -0.00024104326746813252
+    },
+    "interval95_low": {
+      "gain_db": 127.67837488869844,
+      "ugbw_hz": 1461203.2153095913,
+      "phase_margin_deg": 87.91552713356786,
+      "power_mw": 0.1522248147096718,
+      "offset_v": -0.0009745921015592803
+    },
+    "interval95_high": {
+      "gain_db": 132.17788052767082,
+      "ugbw_hz": 1649775.655734809,
+      "phase_margin_deg": 88.53500403718267,
+      "power_mw": 0.1696163176477408,
+      "offset_v": 0.0004925055666230153
+    },
+    "interval_mode": "raw",
+    "calibration": null,
+    "calibration_note": "Small-test intervals undercovered; predictions cannot release a design"
+  },
+  "risk": {
+    "status": "assessed_risk",
+    "source": "presimulation_parameter_model",
+    "risk_score": 0.0,
+    "risk_model": "legal_only",
+    "threshold": 1.01,
+    "risk_known": false,
+    "high_risk": null,
+    "verified_by_spice": false,
+    "scope": "Risk ranking only, never hard release; observed label pool mostly multicrosover C, no broad D/E generalization",
+    "score_is_calibrated_probability": false,
+    "note": "Prioritize simulation only; no hard rejection or replacement of SPICE"
+  },
+  "report": {
+    "status": "verified_feasible",
+    "report_path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D14_deterministic\\design_report.md",
+    "json_path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D14_deterministic\\design_report.json",
+    "verification_id": "96ecbadc7369_b78bcf8c",
+    "result_state": "VERIFIED_FEASIBLE"
+  },
+  "metrics": {
+    "gain_db": 129.641,
+    "ugbw_hz": 1173730.0,
+    "phase_margin_deg": 87.8079,
+    "power_mw": 0.1272472082675,
+    "offset_v": -0.0002532964828788
+  },
+  "real_calls": 1,
+  "prediction_fallback_used": false,
+  "verified_condition_count": 1,
+  "mode": "deterministic_workflow",
+  "real_llm_used": false,
+  "tokens": null,
+  "intent": {
+    "circuit": "amp_smc",
+    "gain_db_min": 85.0,
+    "ugbw_hz_min": 1100000.0,
+    "phase_margin_min": 60.0,
+    "offset_abs_max_v": 0.01,
+    "process": "tt",
+    "voltage": 1.8,
+    "temperature_c": 27,
+    "budget": 8,
+    "seed": 923,
+    "power_mw_max": null,
+    "objective": "min_power",
+    "max_real_calls": 2,
+    "optimization_method": "bo",
+    "pvt_conditions": []
+  },
+  "max_real_calls": 2,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\D14_deterministic"
+}

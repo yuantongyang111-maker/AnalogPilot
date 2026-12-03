@@ -1,0 +1,8 @@
+{
+  "source_commit": "99ea686d38ec4185843c21b414531d1a207c39f2",
+  "upstream_url": "https://github.com/Computing-Intelligent-Decision-Team/AnalogGym-Opt",
+  "upstream_commit": "10093e3496ef2c7d06494d91d131b0cc5de6c25b",
+  "export_kind": "curated_snapshot_no_original_git",
+  "original_history_preserved": true,
+  "created_utc": "2026-12-03T08:30:33.728355+00:00"
+}

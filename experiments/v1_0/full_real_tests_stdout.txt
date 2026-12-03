@@ -1,0 +1,4 @@
+........................................................................ [ 73%]
+..........................                                               [100%]
+- generated xml file: F:\eda\AI_EDA_Workspace\AnalogPilot\experiments\v1_0\full_real_tests.xml -
+98 passed in 20.74s

@@ -1,0 +1,211 @@
+{
+  "groups": [
+    {
+      "mode": "deterministic",
+      "unique_tasks": 30,
+      "handled": 30,
+      "feasible_designs": 4,
+      "design_tasks": 5,
+      "parsing_correct_or_safely_rejected": 10,
+      "parsing_tasks": 10,
+      "tool_attempts": 41,
+      "tool_errors": 0,
+      "new_spice_calls": 12,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "wall_s": 42.382121500209905,
+      "cited_claims": 0,
+      "exact_quote_grounded_claims": 0,
+      "raw_spec_model_correct": 0,
+      "raw_spec_model_tasks": 0,
+      "semantic_supported_claims": 0,
+      "semantic_citation_accuracy": null,
+      "semantic_accuracy_note": "Separate nonblind project-assistant adjudication; not external expert benchmark or inferred from quote membership",
+      "by_kind": {
+        "design": {
+          "n": 5,
+          "handled": 5
+        },
+        "diagnose": {
+          "n": 5,
+          "handled": 5
+        },
+        "history": {
+          "n": 5,
+          "handled": 5
+        },
+        "knowledge": {
+          "n": 5,
+          "handled": 5
+        },
+        "parse": {
+          "n": 5,
+          "handled": 5
+        },
+        "validate": {
+          "n": 5,
+          "handled": 5
+        }
+      }
+    },
+    {
+      "mode": "plain",
+      "unique_tasks": 30,
+      "handled": 15,
+      "feasible_designs": 2,
+      "design_tasks": 5,
+      "parsing_correct_or_safely_rejected": 8,
+      "parsing_tasks": 10,
+      "tool_attempts": 47,
+      "tool_errors": 12,
+      "new_spice_calls": 38,
+      "prompt_tokens": 144502,
+      "completion_tokens": 8170,
+      "wall_s": 282.7746940997895,
+      "cited_claims": 0,
+      "exact_quote_grounded_claims": 0,
+      "raw_spec_model_correct": 9,
+      "raw_spec_model_tasks": 10,
+      "semantic_supported_claims": 0,
+      "semantic_citation_accuracy": null,
+      "semantic_accuracy_note": "Separate nonblind project-assistant adjudication; not external expert benchmark or inferred from quote membership",
+      "by_kind": {
+        "design": {
+          "n": 5,
+          "handled": 4
+        },
+        "diagnose": {
+          "n": 5,
+          "handled": 1
+        },
+        "history": {
+          "n": 5,
+          "handled": 0
+        },
+        "knowledge": {
+          "n": 5,
+          "handled": 1
+        },
+        "parse": {
+          "n": 5,
+          "handled": 4
+        },
+        "validate": {
+          "n": 5,
+          "handled": 5
+        }
+      }
+    },
+    {
+      "mode": "rag",
+      "unique_tasks": 30,
+      "handled": 12,
+      "feasible_designs": 1,
+      "design_tasks": 5,
+      "parsing_correct_or_safely_rejected": 8,
+      "parsing_tasks": 10,
+      "tool_attempts": 42,
+      "tool_errors": 18,
+      "new_spice_calls": 19,
+      "prompt_tokens": 260421,
+      "completion_tokens": 9095,
+      "wall_s": 289.13822990027256,
+      "cited_claims": 2,
+      "exact_quote_grounded_claims": 1,
+      "raw_spec_model_correct": 9,
+      "raw_spec_model_tasks": 10,
+      "semantic_supported_claims": 1,
+      "semantic_citation_accuracy": 0.5,
+      "semantic_accuracy_note": "Separate nonblind project-assistant adjudication; not external expert benchmark or inferred from quote membership",
+      "by_kind": {
+        "design": {
+          "n": 5,
+          "handled": 2
+        },
+        "diagnose": {
+          "n": 5,
+          "handled": 0
+        },
+        "history": {
+          "n": 5,
+          "handled": 0
+        },
+        "knowledge": {
+          "n": 5,
+          "handled": 1
+        },
+        "parse": {
+          "n": 5,
+          "handled": 4
+        },
+        "validate": {
+          "n": 5,
+          "handled": 5
+        }
+      }
+    },
+    {
+      "mode": "rag_history",
+      "unique_tasks": 30,
+      "handled": 18,
+      "feasible_designs": 3,
+      "design_tasks": 5,
+      "parsing_correct_or_safely_rejected": 8,
+      "parsing_tasks": 10,
+      "tool_attempts": 35,
+      "tool_errors": 14,
+      "new_spice_calls": 21,
+      "prompt_tokens": 237572,
+      "completion_tokens": 9011,
+      "wall_s": 307.36322329973336,
+      "cited_claims": 2,
+      "exact_quote_grounded_claims": 1,
+      "raw_spec_model_correct": 9,
+      "raw_spec_model_tasks": 10,
+      "semantic_supported_claims": 1,
+      "semantic_citation_accuracy": 0.5,
+      "semantic_accuracy_note": "Separate nonblind project-assistant adjudication; not external expert benchmark or inferred from quote membership",
+      "by_kind": {
+        "design": {
+          "n": 5,
+          "handled": 4
+        },
+        "diagnose": {
+          "n": 5,
+          "handled": 0
+        },
+        "history": {
+          "n": 5,
+          "handled": 4
+        },
+        "knowledge": {
+          "n": 5,
+          "handled": 1
+        },
+        "parse": {
+          "n": 5,
+          "handled": 4
+        },
+        "validate": {
+          "n": 5,
+          "handled": 5
+        }
+      }
+    }
+  ],
+  "actual_calls": 90,
+  "runs": 120,
+  "unique_tasks": 30,
+  "kind_counts": {
+    "design": 20,
+    "validate": 20,
+    "parse": 20,
+    "knowledge": 20,
+    "diagnose": 20,
+    "history": 20
+  },
+  "all_failures_in_denominator": true,
+  "zero_tolerance_release_audit": "PENDING final raw report/parameter guard audit",
+  "frozen_source_sha256": "0afbb054f039b524d13b3fb4cd9f06c7e28c2f11ae0e45131e2660e4baab7963",
+  "scope": "Prospective task evaluation; literal fact rubric and source-quote checks are not external expert adjudication"
+}

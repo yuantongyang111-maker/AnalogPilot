@@ -1,0 +1,18 @@
+# Separate conditional history-reuse scenario; not a free cold-start advantage.
+experiment: warm_v3
+measurement_protocol: single_condition_v3_400ppd
+ac_points_per_decade: 400
+methods: [bo, bo_status]
+seeds: [100, 101, 102, 103, 104]
+search_budget: 16
+shared_initial_points: 8
+final_verification_budget: 1
+prior_dataset: datasets/pilot64_mvp_v3/records.jsonl
+prior_data_cost: 64
+candidate_pool: 512
+status_memory: {bandwidth: 0.3, exponent: 2}
+spec: configs/spec_v1.yaml
+domain: configs/smc_mvp_space.yaml
+parallel_runs: 4
+maximum_real_simulation_calls: 170
+maximum_wall_minutes: 20

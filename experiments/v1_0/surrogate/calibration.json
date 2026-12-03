@@ -1,0 +1,11 @@
+{
+  "frozen_before_test": true,
+  "selection_sha256": "78aea45d4f2e0f4ff8e273fa9f3cc2696a5bf206c21cdf207f6454414b80f2e0",
+  "calibration_records_sha256": "0b7090e904821068605307064aa92824a0f5471d6a5699e884a68379b84a206a",
+  "m": 32,
+  "rank": 32,
+  "q": 11.491311087722735,
+  "artifact_sha256": "183312e7da0691069b4d09573185ec552fdc75502ad646913e9800b2f0e363a4",
+  "mean_artifact_sha256": "86b07450205a4179905a3033df66f8e55a7c9fbe75bf0c947c56a13f0dda21f0",
+  "scope": "IID nominal measurement-valid subgroup; mixed stress strata/adaptive BO not covered by exchangeability guarantee"
+}

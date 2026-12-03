@@ -1,0 +1,149 @@
+{
+  "round": 2,
+  "selected": "targetwise",
+  "target_variants": [
+    "matern",
+    "residual_rbf",
+    "residual_rbf",
+    "residual_rbf",
+    "matern"
+  ],
+  "gates": {
+    "cv": true,
+    "validation": true,
+    "constraint_rmse": true
+  },
+  "gates_passed": true,
+  "choices": [
+    {
+      "target": "gain_db",
+      "chosen": "matern",
+      "eligible": []
+    },
+    {
+      "target": "ugbw_hz",
+      "chosen": "residual_rbf",
+      "eligible": [
+        "log_rbf",
+        "residual_rbf",
+        "svr"
+      ]
+    },
+    {
+      "target": "phase_margin_deg",
+      "chosen": "residual_rbf",
+      "eligible": [
+        "log_rbf",
+        "residual_rbf"
+      ]
+    },
+    {
+      "target": "power_mw",
+      "chosen": "residual_rbf",
+      "eligible": [
+        "log_rbf",
+        "residual_rbf"
+      ]
+    },
+    {
+      "target": "offset_v",
+      "chosen": "matern",
+      "eligible": []
+    }
+  ],
+  "cv": {
+    "mean_nrmse": 0.021800410995277852,
+    "targets": {
+      "gain_db": {
+        "mae": 0.17489313327226697,
+        "rmse": 0.3169850322985043,
+        "r2": 0.9995154765750316,
+        "q95_absolute_error": 0.6284761282171658
+      },
+      "ugbw_hz": {
+        "mae": 8692.303866358088,
+        "rmse": 20663.099295129738,
+        "r2": 0.9997963370211054,
+        "q95_absolute_error": 26926.884372277244
+      },
+      "phase_margin_deg": {
+        "mae": 0.017543910164274368,
+        "rmse": 0.03775780131571568,
+        "r2": 0.9968335395467952,
+        "q95_absolute_error": 0.059394500971482245
+      },
+      "power_mw": {
+        "mae": 0.00019236624828105654,
+        "rmse": 0.00030526653668131864,
+        "r2": 0.9999993136541501,
+        "q95_absolute_error": 0.0005081590159025096
+      },
+      "offset_v": {
+        "mae": 2.0587660345629812e-05,
+        "rmse": 4.7633114513860426e-05,
+        "r2": 0.9997443262487646,
+        "q95_absolute_error": 7.130412769871088e-05
+      }
+    }
+  },
+  "validation": {
+    "mean_nrmse": 0.010301555951316552,
+    "targets": {
+      "gain_db": {
+        "mae": 0.08478097590106892,
+        "rmse": 0.1275275637843452,
+        "r2": 0.9999257106048994,
+        "q95_absolute_error": 0.20273278921056742
+      },
+      "ugbw_hz": {
+        "mae": 3027.2889485499363,
+        "rmse": 5582.860374279411,
+        "r2": 0.9999860267103237,
+        "q95_absolute_error": 13689.29211347956
+      },
+      "phase_margin_deg": {
+        "mae": 0.009048151135372606,
+        "rmse": 0.011892412094621668,
+        "r2": 0.9996659394507537,
+        "q95_absolute_error": 0.0238511292739183
+      },
+      "power_mw": {
+        "mae": 0.00013805819518074042,
+        "rmse": 0.0001808818335448581,
+        "r2": 0.9999997889872798,
+        "q95_absolute_error": 0.00037975374715137894
+      },
+      "offset_v": {
+        "mae": 2.044785928365253e-05,
+        "rmse": 5.5093088352631495e-05,
+        "r2": 0.9997265313073624,
+        "q95_absolute_error": 9.090803012812411e-05
+      }
+    }
+  },
+  "first_round_negative_selection_sha256": "01c958a6a78f6d1834d8dec39429169734c6143557eacb9432d127f1981e3a11",
+  "development_sha256": "51376c3f8a155a4943157b457713a74ac15aea131ca82e8e163a9fe4182c4e5c",
+  "selected_utc": "2026-12-02T14:24:34.311556+00:00",
+  "test_labels_exist": false,
+  "composition_new_training_fits": 0,
+  "source_git_sha": "ff977ac58f2281b4e3d1a8099711ef0122ada69d",
+  "source_sha256": {
+    "scripts/model_search_v2_hybrid.py": "02f6f0bd173f5ff3e1be80c534a490fde53d9f30fd9eafb140d6b879f4a26a59",
+    "src/analogpilot/surrogate/targetwise.py": "08ad1f4cc12aaf9b3ba68614f7638a153fde93c77331c2d2d306a90e171287d4",
+    "configs/model_search_v2_hybrid_frozen.yaml": "2752e0ba0d771aafcd983b1ed53beafa813d4f46356f718af02e0b212acc19fe"
+  },
+  "artifact_sha256": "0b8fd0eb40d5d9cc5f8d08e680db0413928fc4ae2c4575e3eca803be3f5970ee",
+  "calibration": {
+    "n": 32,
+    "rank": 32,
+    "q": 0.22152681553978587,
+    "radius": [
+      3.1321394464669705,
+      346109.35653536423,
+      0.1548946414978758,
+      0.0791589928848294,
+      0.000570298158021023
+    ],
+    "scope": "Reused public v1 calibration only; fresh mixed test remains untouched, no unconditional coverage claim"
+  }
+}

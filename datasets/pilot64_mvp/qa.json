@@ -1,0 +1,22 @@
+{
+  "records": 64,
+  "successful": 55,
+  "failed": 9,
+  "failure_rate": 0.140625,
+  "complete_parameter_records": true,
+  "finite_success_metrics": true,
+  "design_split_overlap": false,
+  "successful_rows_per_split": {
+    "train": 36,
+    "validation": 8,
+    "test": 11
+  },
+  "failed_logs_retained": true,
+  "unity_crossing_counts": {
+    "1": 55
+  },
+  "ambiguous_crossing_design_ids": [],
+  "negative_pm_count": 0,
+  "training_allowed": true,
+  "scope": "small-data surrogate pilot only; unstable designs remain labeled measurements; no scale expansion approval"
+}

@@ -1,0 +1,1 @@
+{"tool": "retrieve_historical_designs", "arguments": {"limit": 5, "include_failures": false, "failures_only": false}, "result": {"status": "ok", "records": [], "fresh_verification_required": true}, "elapsed_s": 0.47558179998304695, "time_utc": "2026-12-02T09:08:15.647913+00:00"}

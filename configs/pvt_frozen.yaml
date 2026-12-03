@@ -1,0 +1,9 @@
+# Declared before evaluating optimized designs at representative PVT conditions.
+conditions:
+  - {process: tt, voltage: 1.8, temperature_c: 27}
+  - {process: tt, voltage: 1.62, temperature_c: 27}
+  - {process: tt, voltage: 1.95, temperature_c: 27}
+  - {process: tt, voltage: 1.8, temperature_c: 85}
+  - {process: ss, voltage: 1.8, temperature_c: 27}
+  - {process: ff, voltage: 1.8, temperature_c: 27}
+# Finite corner checks, not statistical yield or full-corner signoff.

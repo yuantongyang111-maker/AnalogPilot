@@ -1,0 +1,23 @@
+{
+  "role": "test",
+  "attempts": 80,
+  "target": 80,
+  "selected_n": 80,
+  "status_counts": {
+    "ok": 63,
+    "ambiguous": 17
+  },
+  "category_counts": {
+    "B": 25,
+    "A": 38,
+    "C": 17
+  },
+  "new_calls_this_invocation": 80,
+  "wall_s_this_invocation": 46.478173900046386,
+  "simulation_elapsed_sum_s": 176.6759211999597,
+  "records_sha256": "9b6de558d0ddf39e52515f3fa88a9781ca27e7f41576dc223468d853280438f5",
+  "selected_sha256": "3a0c71c3bbc32cfb4c91691855892f14ccba4a8a6f48d98b2637860c7af671ea",
+  "target_met": true,
+  "frozen_selection_sha256": "78aea45d4f2e0f4ff8e273fa9f3cc2696a5bf206c21cdf207f6454414b80f2e0",
+  "frozen_calibration_sha256": "6752b1142a540ced90aec35a65f260905f0f7153312d5d9f1ac52ddb54b5c4d1"
+}

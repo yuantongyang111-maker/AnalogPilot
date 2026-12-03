@@ -1,0 +1,7 @@
+{
+  "total_known_spice_analysis_processes": 4355,
+  "local_chat_responses": 477,
+  "local_prompt_tokens": 2546849,
+  "local_completion_tokens": 93769,
+  "formal_local_comparison_state": "complete"
+}

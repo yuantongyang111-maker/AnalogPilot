@@ -1,0 +1,19 @@
+{
+  "kind": "validate",
+  "mode": "deterministic",
+  "tool_result": {
+    "status": "error",
+    "error_type": "ValueError",
+    "error": "M_C0 must be an integer"
+  },
+  "real_calls": 0,
+  "real_llm_used": false,
+  "usage": [],
+  "tool_attempts": 1,
+  "tool_errors": 0,
+  "tool_events": [],
+  "wall_s": 0.42596300004515797,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\P02_deterministic",
+  "reported_as_verified_performance": false,
+  "note": "An expected illegal-parameter rejection is correct handling, not a legal feasible circuit."
+}

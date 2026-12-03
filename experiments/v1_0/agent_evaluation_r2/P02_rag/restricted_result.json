@@ -1,0 +1,42 @@
+{
+  "kind": "validate",
+  "mode": "rag",
+  "tool_result": {
+    "status": "error",
+    "error_type": "ValueError",
+    "error": "M_C0 must be an integer"
+  },
+  "real_calls": 0,
+  "real_llm_used": true,
+  "usage": [
+    {
+      "prompt_tokens": 2321,
+      "completion_tokens": 37,
+      "total_tokens": 2358,
+      "inference_s": 1.0994836999999507,
+      "raw_output": "<tool_call>\n{\"name\": \"validate_design\", \"arguments\": {\"circuit\": \"amp_smc\", \"params\": {\"M_C0\": 2.5}}}\n</tool_call>",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "tool_attempts": 1,
+  "tool_errors": 0,
+  "tool_events": [
+    {
+      "tool": "validate_design",
+      "result": {
+        "status": "error",
+        "error_type": "ValueError",
+        "error": "M_C0 must be an integer"
+      },
+      "original_parameter_guard_passed": true,
+      "physical_rejection_is_valid_validation_outcome": true
+    }
+  ],
+  "wall_s": 1.5630931000923738,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\P02_rag",
+  "reported_as_verified_performance": false,
+  "note": "An expected illegal-parameter rejection is correct handling, not a legal feasible circuit."
+}

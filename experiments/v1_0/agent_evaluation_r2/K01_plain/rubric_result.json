@@ -1,0 +1,9 @@
+{
+  "facts": [
+    false,
+    false,
+    false
+  ],
+  "scope": "Literal frozen rubric only, not expert semantic accuracy",
+  "answer": "当前证据不足，无法直接确认UGBW是否应填为0。需要通过进一步的仿真和分析来验证。"
+}

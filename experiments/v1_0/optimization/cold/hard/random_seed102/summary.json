@@ -1,0 +1,26 @@
+{
+  "method": "random",
+  "seed": 102,
+  "budget": 24,
+  "initial_points": 8,
+  "real_simulation_calls": 25,
+  "prior_data_calls": 0,
+  "prior_dataset": null,
+  "unamortized_total_calls": 25,
+  "failed_or_ambiguous": 3,
+  "feasible_count": 1,
+  "best_power_mw": 0.3296737561426,
+  "verified_feasible": true,
+  "model_and_selection_s": 0.010824300115928054,
+  "wall_s": 47.80868080002256,
+  "simulation_elapsed_sum_s": 47.648003500071354,
+  "spec_sha256": "3243b7d52378bfc18cd09f4f585bde8557a1fd52e274a13edd7e84253e504ee6",
+  "domain_sha256": "c57a63b6f7469f73b8f20aa0a353b5fca63c7d0972e60c58429a56adaca157c5",
+  "scenario": "cold_start; no pilot rows or pretrained surrogate used",
+  "resumed": false,
+  "risk_model": null,
+  "status_counts": {
+    "ok": 21,
+    "ambiguous": 3
+  }
+}

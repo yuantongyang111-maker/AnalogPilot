@@ -1,0 +1,29 @@
+[
+  {
+    "role": "system",
+    "content": "Use only the provided tools for this read-only request. Never run SPICE or invent a verification. For parameter validation preserve EVERY original supplied name, value and sign. Never clip, round or discard an illegal field. For history use retrieve_historical_designs; failures requests require failures_only=true. If history is disabled in this mode state that limitation. A history candidate is not a fresh verified design. The frozen current specification is {\"circuit\": \"amp_smc\", \"gain_db_min\": 80.0, \"ugbw_hz_min\": 1000000.0, \"phase_margin_min\": 60, \"offset_abs_max_v\": 0.01, \"process\": \"tt\", \"voltage\": 1.8, \"temperature_c\": 27.0, \"budget\": 16, \"seed\": 42, \"power_mw_max\": null, \"objective\": \"min_power\", \"max_real_calls\": 1, \"optimization_method\": \"bo\", \"pvt_conditions\": []}"
+  },
+  {
+    "role": "user",
+    "content": "检查SMC参数unknown_parameter=1是否合法，不忽略未知字段。\nOriginal user-supplied parameter fields: {\"unknown_parameter\": 1}\nRetrieved context: [{\"id\": \"d7eb6304269450bb\", \"source\": \"knowledge/eda_reference_v1.md\", \"line\": 15, \"text\": \"本测试台定义，不能不加检查地套用其他拓扑。\\n\\n## GP适用范围与失败风险\\n\\n当前生产GP只允许SMC五维W_M8、M_M11、M_M23、I_Ib、M_C0，其余参数固定，TT/1.8V/27°C。SS工艺角、1.62V或85°C属于该代理模型范围外，需要真实SPICE；不能将名义点预测作为其他工况的真实性能。GP标准差和预测区间用于表达模型不确定性，不能替代测量有效性分类或最终真实验证。\\n\\n来源：configs/smc_mvp_space.yaml、agent/tools.py；GP方法资料：https://scikit-learn.org/1.7/modules/gaussian_process.html 。生产默认、研究候选与模型升级结果分别记录，不凭检索文本选择部署。\\n\\n## PVT与统计良率\\n\\nPVT分别是工艺、电压和温度。SKY130提供TT、SS、FF、SF、FS等器件模型角，实际名称及器件适用性须检查所用模型。项目允许1.62–1.95V、-40–125°C是已审计测试范围，不是完整foundry保证。有限6/6或8/8代表工况通过只能证明这些条件的检查通过，不能称100%统计良率，也不等于完整工况集合签核。\\n\\n来源：https://skywater-pdk.readthedocs.io/en/main/rules/device-details.html ，项目Conditions.validate和冻结PVT配置。工艺模型源Git SHA未由上游提供，当前用固定上游SHA与内容哈希追踪。\\n\\n## 真实证据与状态\\n\\nA是测量可信且满足当前规格，B是测量可信但性能不满足规格，C是测量缺失/歧义，D是进程失败/不收敛/超时，E是检查到异常工作状态。B不能当作仿真失败分类标签。已有E检查不覆盖全部MOS工作区失效，不能夸大识别能力。缺include的真实故障注入属于D；无交越属于C；有唯一可信交越但增益不足属于B。\\n\\n来源：docs/simulation_re\", \"corpus_sha256\": \"5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986\", \"score\": 0.03125763125763126, \"citation\": \"knowledge/eda_reference_v1.md:15\"}, {\"id\": \"ff48be7dadedf33a\", \"source\": \"docs/upstream_analysis.md\", \"line\": 17, \"text\": \"包括 nmcf、nmcnr、dfcfc1/2、pfc、raffc、smc、affc、acbc、iac、tcfc、azc、cfcc、dacfc、clia、az。\\n另有 6 个温度传感器和 2 个参考源实例，仅仿真、没有相应 GRPO 配置。\\n\\nSMC 是 24 个晶体管、1 个补偿电容，23 个独立变量。变量按器件组共享，不是每只晶体管各有独立 W/L/M。\\n例如 M0 组影响多只偏置晶体管；部分器件在网表中还乘以 4 或 8。`M_C0` 是 30×30 µm MiM 单元的倍乘数，不能直接当成 pF。\\nCFCC 同为 24T+1C；AZ 虽然 21T 较少，但额外电阻、电容增加解释负担。\\n\\n## 输入、处理和输出\\n\\n| 模块 | 输入 | 实际处理 | 输出 |\\n|---|---|---|---|\\n| circuit_config_loader.py | 电路名 | YAML 数字转换、路径构建、权重归一化 | 器件范围、初值、性能约束、图配置 |\\n| env_factory.py | 配置 category | 选择 AmpEnv 或 LdoEnv | 可仿真的环境对象 |\\n| AmpEnv._write_vars_file | 参数字典 | 写 `.param` | 独立变量 SPICE 文件 |\\n| AmpEnv._prepare_action_files | 模板、运行目录 | 复制测试台并替换 include 路径 | 可执行 ACDC/Tran 网表 |\\n| AmpEnv._do_simulation | 运行目录 | subprocess 顺序调用 ngspice -b -o | 日志、wrdata、OP、瞬态波形 |\\n| utils.OutputParser2 | 测量文件 | 按固定列解析 | 数值列表或 None |\\n| AmpEnv._get_info | 测量、规格 | 约束评分、FOMS/FOML、面积代理、奖励 | info/reward |\", \"corpus_sha256\": \"5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986\", \"score\": 0.031024531024531024, \"citation\": \"docs/upstream_analysis.md:17\"}, {\"id\": \"44f5db759bc40b0f\", \"source\": \"docs/algorithm_design.md\", \"line\": 51, \"text\": \"k_known=false。独立测试只有4个无效，LR/RF的分数只作诊断，禁止事后部署。\\n\\n实现分数 `log(cEI)+log(max(0.05,1-risk))`，每第五自适应步忽略风险项保留探索。只有分类器通过冻结门槛才具有额外作用；当前risk=0时与标准cEI数学等价，测试验证。取消130次无差异重复比较，未取得新风险优化的下游收益证据，不把分类F1当优化改进。该方向一次有界研究后NO-GO；保留独立实现与负结果，标准BO继续为默认，状态记忆为显式实验选项。完整分类与阈值成本见failure_detection_report.md。\\n\", \"corpus_sha256\": \"5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986\", \"score\": 0.03047794966520434, \"citation\": \"docs/algorithm_design.md:51\"}]"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "local_103_0",
+        "type": "function",
+        "function": {
+          "name": "validate_design",
+          "arguments": "{\"circuit\": \"amp_smc\", \"params\": {\"gain_db_min\": 80.0, \"ugbw_hz_min\": 1000000.0, \"phase_margin_min\": 60, \"offset_abs_max_v\": 0.01, \"process\": \"tt\", \"voltage\": 1.8, \"temperature_c\": 27.0, \"budget\": 16, \"seed\": 42, \"power_mw_max\": null, \"objective\": \"min_power\", \"max_real_calls\": 1, \"optimization_method\": \"bo\", \"unknown_parameter\": 1}}"
+        }
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "local_103_0",
+    "content": "{\"status\": \"error\", \"error_type\": \"ValidationError\", \"error\": \"4 validation errors for DesignArguments\\nparams.process\\n  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='tt', input_type=str]\\n    For further information visit https://errors.pydantic.dev/2.10/v/float_parsing\\nparams.power_mw_max\\n  Input should be a valid number [type=float_type, input_value=None, input_type=NoneType]\\n    For further information visit https://errors.pydantic.dev/2.10/v/float_type\\nparams.objective\\n  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='min_power', input_type=str]\\n    For further information visit https://errors.pydantic.dev/2.10/v/float_parsing\\nparams.optimization_method\\n  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='bo', input_type=str]\\n    For further information visit https://errors.pydantic.dev/2.10/v/float_parsing\"}"
+  }
+]

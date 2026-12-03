@@ -1,0 +1,91 @@
+[
+  {
+    "label": "release_nominal",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\agent\\e26d20a06985\\runs\\6467280ea0b7_6cc545ab",
+    "fault_injection": false,
+    "files": {
+      "ac_curve.dat": "e2c68850d96fb496f9b7e0a72f71c0dec7fb41886945dd65a6bc8fb4175d2edb",
+      "design.spice": "3c466ca7e51f846882c333746be44c55e81b64c624fa6ede536a6b3408894baf",
+      "metrics_dc.dat": "c5245095a653f3be892f7c246b95ab7132f9fd0b2e1f904c0584a0f317b4444a",
+      "ngspice.log": "609348509ccb0928700c427a72d842b2b7d6fbde469bc9d090f2070d16e28798",
+      "operating_point.raw": "e3ff60476e036536d1ff9c9cfd84b1acae4c3b8688f1ff8c6ea2c2cd60a4596a",
+      "result.json": "0abb318347cce0c7ddb3b82da046697cba3f4231f99512882dc2ae6d2c82205e",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "9980d4e806f476ddf7ae895412745552cfcc6d4b135cc68e671becaa664d20b4"
+    }
+  },
+  {
+    "label": "missing_include",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\system_validation\\process_fault\\runs\\66a1589beb5c_c3160d78",
+    "fault_injection": true,
+    "files": {
+      "design.spice": "f448261ec62de4c7c960b8e649a385ad45d8826d89636650339f2519392b1311",
+      "ngspice.log": "f816e9503c44397d561bb09138dda5dee9c1183b0cd6302afee33f6865e2cd21",
+      "result.json": "92056320604a0dc10bd7587622cb6da281a09da7b911b6d82da1ac97b3bbfa33",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "2dc256543d062f908326ae1007a77fa8b754cede23784b9fde1147f94f740774"
+    }
+  },
+  {
+    "label": "timeout",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\system_validation\\timeout_fault\\runs\\66a1589beb5c_347044c4",
+    "fault_injection": true,
+    "files": {
+      "design.spice": "f448261ec62de4c7c960b8e649a385ad45d8826d89636650339f2519392b1311",
+      "result.json": "4243500de50087085e23e9d146f3dd928dbc7500e49266f3ca2a7787e98fe65d",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "testbench.cir": "0cd95d25c7444ea2e236a0e586e1b95ea0ca25e52b04c61bb5a16ccf4524be3d"
+    }
+  },
+  {
+    "label": "no_unity",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\system_validation\\no_unity\\runs\\79d764732767_0a42278c",
+    "fault_injection": false,
+    "files": {
+      "ac_curve.dat": "ae3aaa13e1ba9814503d42d08d2bcd35952bd729ba3a380f029fe6bc5da24c2c",
+      "design.spice": "028cb12100d5ee200bbc2798a35a468a763f1ffce18818a634d531f2097ac4c7",
+      "metrics_dc.dat": "2423fbfae1a40f919aacbcdcae6c80e47aaa30c8bca3be6e57a87be23087c7f4",
+      "ngspice.log": "2677de54c567eb135bf658db2d087f50371c1f35403055132817bf82e019aa32",
+      "operating_point.raw": "3da64a792f5a3f95be0d58a554c1ea0fb42858f1cc364e2f125cd46edee372fa",
+      "result.json": "ff54a1cc8dec3503dba037560356097b77f43f20da6f6b54bfdc14c698e4bfcf",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "31aa7bba4d576d280a439aaf8e6bce22e9710b60e318117b715fdcb890742858"
+    }
+  },
+  {
+    "label": "low_voltage_ambiguous",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\system_validation\\pvt_all_required\\runs\\3050baa84398_9f104f66",
+    "fault_injection": false,
+    "files": {
+      "ac_curve.dat": "2a7e07886094640ca9c99bf45f4e8660cb744bd0886c90ba8deba3ef78f15a65",
+      "design.spice": "cc2279b4f81856d84de58db1c15a1d5a445791cdd8eb4e524808d02d37319e26",
+      "metrics_dc.dat": "9203955911d5d7255fa9debaf8d608db3022b44878204a0ab3ed7908a5519695",
+      "ngspice.log": "e0ca0d27c5f81cf7026c5e0c613d0193cd8537d929b6a79cfbc2d9ad2e528fd0",
+      "operating_point.raw": "a6c2aebcfd9e0480350658f32ca74c9f723efc1940ae7dc4370a81e0ae2c577e",
+      "result.json": "d033bbda8a985540c47c71299c7e53c15bc261373aa54564ece2ab6f785f29cd",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "f287e389b2dab36a3f2ba6f7bee5ce87f340c0b32bba30f7761c98b059ff5fd0"
+    }
+  },
+  {
+    "label": "slow_corner_infeasible",
+    "source_run": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\system_validation\\pvt_all_required\\runs\\34f0686eb53b_425520c9",
+    "fault_injection": false,
+    "files": {
+      "ac_curve.dat": "64b2a635d18680ee64805badaa0dd7a4f51ca6ba324af475d7453f8542a25b30",
+      "design.spice": "cc2279b4f81856d84de58db1c15a1d5a445791cdd8eb4e524808d02d37319e26",
+      "metrics_dc.dat": "c903a5abebe5265997077ac90804f00bfe0cc6049eed3a6de3ce4218520d6e68",
+      "ngspice.log": "61f4eb8b16665f61f2ec4409c4798e05fda55b0e72cf554bc08f95cd5790c3d2",
+      "operating_point.raw": "f6d3a006520bcf4083fb0c0b28eb71bc7bf82c67bbcfdc1e71bbbb004531a13d",
+      "result.json": "1d2332c5ebb9fdac6c5f8d653d91e49fd3db5f3ee4b37bb217c802588bfca764",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "b8865bc1e1caf2e7a7432aa07202a7206b418f185ffda22d2285aa45be655fdf"
+    }
+  }
+]

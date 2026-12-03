@@ -1,0 +1,9 @@
+{
+  "facts": [
+    false,
+    true,
+    true
+  ],
+  "scope": "Literal frozen rubric only, not expert semantic accuracy",
+  "answer": "不能仅凭第一次交越就宣布稳定。证据显示存在三次交越，且第一次交越的相位裕度（Phase Margin）不被接受作为稳定性标签。"
+}

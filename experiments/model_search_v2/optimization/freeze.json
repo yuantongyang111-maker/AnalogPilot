@@ -1,0 +1,36 @@
+{
+  "source_git_sha": "6b724df947f43ad5e2ccf9035905f88322860ae6",
+  "utc": "2026-12-02T14:29:35.171455+00:00",
+  "input_sha256": {
+    "src/analogpilot/optimization/evolution.py": "51cf6e8e1c6239c4690dec3ee784b6bc3b3abdbac8279f8afce7f195d7796467",
+    "scripts/model_search_v2_optimize.py": "9dd57e8b07c428a0c00fa9cb390540f5eb7f765b2aae938076126dbb6dba2539",
+    "configs/model_search_v2_frozen.yaml": "1a71ba60de1fd25eef131c3aab89677e0fe82675863678caebffa5453cf8856e",
+    "experiments/model_search_v2/prior.json": "5a83d59c1fcfe1e38410e9f76b844303c6fce36010d56207bbdb29fe790b758d",
+    "experiments/model_search_v2/hybrid_selection.json": "f8f57d772a21a27d659a463ba162b6b5b555b62bcd72dad850dee3d4673cb6af",
+    "configs/spec_v1.yaml": "eba0ec5389962737b3422a4bcd37eb8bf1a5742ba27e015c329c023c24ac46d6"
+  },
+  "methods": [
+    "bo_matern",
+    "de_matern",
+    "de_selected"
+  ],
+  "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204
+  ],
+  "new_calls_per_run": 4,
+  "jobs": 15,
+  "warm_prior_records": 295,
+  "target_variants": [
+    "matern",
+    "residual_rbf",
+    "residual_rbf",
+    "residual_rbf",
+    "matern"
+  ],
+  "new_test_labels_not_used_by_optimizer": true,
+  "paired_model_and_search_ablation": true
+}

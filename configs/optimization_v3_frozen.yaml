@@ -1,0 +1,17 @@
+# Measurement-correctness rerun, not algorithm hyperparameter tuning.
+# v2/40ppd omitted a secondary unity-crossing pair in the selected final design.
+experiment: cold_v3
+measurement_protocol: single_condition_v3_400ppd
+ac_points_per_decade: 400
+methods: [random, sobol, ga, bo, bo_status]
+seeds: [100, 101, 102, 103, 104]
+search_budget: 24
+shared_initial_points: 8
+final_verification_budget: 1
+candidate_pool: 512
+status_memory: {bandwidth: 0.3, exponent: 2}
+spec: configs/spec_v1.yaml
+domain: configs/smc_mvp_space.yaml
+parallel_runs: 4
+maximum_real_simulation_calls: 625
+maximum_wall_minutes: 20

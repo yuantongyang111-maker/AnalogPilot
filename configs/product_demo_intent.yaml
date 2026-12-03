@@ -1,0 +1,14 @@
+circuit: amp_smc
+gain_db_min: 80
+ugbw_hz_min: 1000000
+phase_margin_min: 60
+offset_abs_max_v: 0.01
+power_mw_max: 0.2
+objective: min_power
+budget: 16
+max_real_calls: 18
+optimization_method: bo
+process: tt
+voltage: 1.8
+temperature_c: 27
+pvt_conditions: []

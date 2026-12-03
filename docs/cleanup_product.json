@@ -1,0 +1,68 @@
+{
+  "final_wheel": "experiments/final_product_v1/installed_release_wheel/analogpilot-0.2.0-py3-none-any.whl",
+  "removed": [
+    {
+      "obsolete_wheels": [],
+      "path": "F:\\eda\\AI_EDA_Workspace\\tools\\product-pip-cache",
+      "reason": "Rebuildable download/build cache or superseded wheel; validated final wheel and all scientific failures retained",
+      "bytes": 171706245
+    },
+    {
+      "obsolete_wheels": [],
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\build",
+      "reason": "Rebuildable download/build cache or superseded wheel; validated final wheel and all scientific failures retained",
+      "bytes": 125889
+    },
+    {
+      "obsolete_wheels": [
+        {
+          "bytes": 50779,
+          "file": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\dist\\analogpilot-0.1.0-py3-none-any.whl",
+          "sha256": "d85f2c6e51bf2450836c0a14b6d95e720a8c1d017115ea0bdf309d49e84d2431"
+        },
+        {
+          "bytes": 52166,
+          "file": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\dist\\analogpilot-0.2.0-py3-none-any.whl",
+          "sha256": "81451a1716b043d126888062e32d36caf970bc3f3c33c02841991e9cd7109925"
+        }
+      ],
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\dist",
+      "reason": "Rebuildable download/build cache or superseded wheel; validated final wheel and all scientific failures retained",
+      "bytes": 102945
+    },
+    {
+      "obsolete_wheels": [
+        {
+          "bytes": 52298,
+          "file": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\dist_final\\analogpilot-0.2.0-py3-none-any.whl",
+          "sha256": "128aec82bd1b537dd8179934a459d502ae0011fd920130f6af01f975aca27632"
+        }
+      ],
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\dist_final",
+      "reason": "Rebuildable download/build cache or superseded wheel; validated final wheel and all scientific failures retained",
+      "bytes": 52298
+    },
+    {
+      "obsolete_wheels": [
+        {
+          "bytes": 53318,
+          "file": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\release_wheel\\analogpilot-0.2.0-py3-none-any.whl",
+          "sha256": "40cb0c7550db74891c222ffc255e03c8b95dbbe719b2750da193246bd53f403e"
+        }
+      ],
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\release_wheel",
+      "reason": "Rebuildable download/build cache or superseded wheel; validated final wheel and all scientific failures retained",
+      "bytes": 53318
+    },
+    {
+      "obsolete_wheels": [],
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\final_product_v1\\stage_check.txt",
+      "reason": "Rebuildable download/build cache or superseded wheel; validated final wheel and all scientific failures retained",
+      "bytes": 0
+    }
+  ],
+  "date": "2026-12-02T11:51:56.6664827+08:00",
+  "removed_bytes": 172040695,
+  "final_wheel_sha256": "e7d5dc246f244a3ae131555c1f0735956dc988aeaa5964d20a053f09bb1b224a",
+  "scientific_raw_failures_preserved": true
+}

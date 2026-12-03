@@ -1,0 +1,4 @@
+Error: Could not find include file missing_model_fault.spice
+    While reading testbench.cir
+
+ERROR: fatal error in ngspice, exit(1)

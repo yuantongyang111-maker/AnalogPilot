@@ -1,0 +1,13 @@
+id: local_qwen_smoke_bf16_v2
+model: Qwen/Qwen2.5-1.5B-Instruct
+revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+dtype: bfloat16
+reason: pinned_model_declares_bfloat16_FP16_logits_failed_finiteness_probe
+generation: {do_sample: false, max_new_tokens: 512, max_time_s: 45, max_input_tokens: 12000}
+agent_mode: rag_history
+agent_max_turns: 10
+search_budget: 8
+max_real_calls_including_verifications: 10
+request: 寻找增益至少80 dB、带宽至少1 MHz、相位裕度至少60度且功耗低的放大器
+purpose: compatibility_smoke_only_not_formal_comparison
+paid_api_calls: 0

@@ -1,0 +1,7 @@
+# Freeze copied code/data/model evidence bytes across platforms.
+* -text
+*.png binary
+*.pkl binary
+*.woff binary
+*.woff2 binary
+*.ttf binary

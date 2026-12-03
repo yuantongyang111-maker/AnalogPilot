@@ -1,0 +1,59 @@
+{
+  "updated_utc": "2026-12-02T16:02:10.267675+00:00",
+  "v1_attempts": 1869,
+  "model_v2_attempts": 118,
+  "backend_regression_attempts": 2,
+  "new_ui_attempts": 11,
+  "combined_attempts": 2000,
+  "authorized_limit": 2000,
+  "remaining": 0,
+  "total_known_historical_processes": 4486,
+  "unfinished": 0,
+  "model_v2_new_multitarget_bank_fits": 90,
+  "bank_fit_definition": "30 candidate/CV groups +60 optimizer update groups; each GP group has5 regressors. Hybrid composition itself reused fitted banks.",
+  "candidate_final_fit_s": 13.435718700056896,
+  "candidate_cv_fit_s": 29.24194149975665,
+  "optimization_wall_s": 413.5763700999087,
+  "model_v2_spice_elapsed_sum_s": 209.97502710006665,
+  "reservation_ui_spice_elapsed_sum_s": 22.021636500023305,
+  "ui_actual_local_llm_jobs": [
+    {
+      "job": "0a4e0e7ee86245b79f79eb1d3884e7da",
+      "state": "ERROR",
+      "elapsed_s": 19.03200869995635,
+      "real_calls": 0,
+      "error": "ValueError: LLM invented an unstated requirement: power_mw_max"
+    },
+    {
+      "job": "2a842d78a6334921a9bdbeda573b26d5",
+      "state": "COMPLETED",
+      "elapsed_s": 18.796290599973872,
+      "real_calls": 0,
+      "error": null
+    },
+    {
+      "job": "3335ccb5183249cd9c001e3eaf8805c8",
+      "state": "CANCELLED",
+      "elapsed_s": 19.09360550006386,
+      "real_calls": 0,
+      "error": "已停止后续工具调用，当前已产生的真实证据保留。"
+    },
+    {
+      "job": "33ebf8bfa1284b209cb96db9767a414b",
+      "state": "CANCELLED",
+      "elapsed_s": 26.327839500037953,
+      "real_calls": 0,
+      "error": "已停止后续工具调用，当前已产生的真实证据保留。"
+    },
+    {
+      "job": "e753392e8fbe44adbd4218aa513c3c6a",
+      "state": "ERROR",
+      "elapsed_s": 19.014955700025894,
+      "real_calls": 0,
+      "error": "ValueError: LLM invented an unstated requirement: power_mw_max"
+    }
+  ],
+  "llm_training": false,
+  "paid_calls": 0,
+  "scope": "No inference latency is represented as end-to-end optimization speedup; failed attempts and cancelled model tasks retained."
+}

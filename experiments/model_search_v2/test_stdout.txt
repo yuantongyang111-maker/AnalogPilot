@@ -1,0 +1,74 @@
+newholdout 1 /56 ok
+newholdout 2 /56 ambiguous
+newholdout 3 /56 ok
+newholdout 4 /56 ok
+newholdout 5 /56 ok
+newholdout 6 /56 ok
+newholdout 7 /56 ok
+newholdout 8 /56 ok
+newholdout 9 /56 ok
+newholdout 10 /56 ok
+newholdout 11 /56 ok
+newholdout 12 /56 ok
+newholdout 13 /56 ok
+newholdout 14 /56 ok
+newholdout 15 /56 ok
+newholdout 16 /56 ok
+newholdout 17 /56 ok
+newholdout 18 /56 ok
+newholdout 19 /56 ok
+newholdout 20 /56 ok
+newholdout 21 /56 ok
+newholdout 22 /56 ambiguous
+newholdout 23 /56 ok
+newholdout 24 /56 ambiguous
+newholdout 25 /56 ok
+newholdout 26 /56 ok
+newholdout 27 /56 ambiguous
+newholdout 28 /56 ok
+newholdout 29 /56 ok
+newholdout 30 /56 ambiguous
+newholdout 31 /56 ok
+newholdout 32 /56 ok
+newholdout 33 /56 ok
+newholdout 34 /56 ok
+newholdout 35 /56 ok
+newholdout 36 /56 ok
+newholdout 37 /56 ok
+newholdout 38 /56 ok
+newholdout 39 /56 ok
+newholdout 40 /56 ambiguous
+newholdout 41 /56 ok
+newholdout 42 /56 ok
+newholdout 43 /56 ok
+newholdout 44 /56 ok
+newholdout 45 /56 ok
+newholdout 46 /56 ok
+newholdout 47 /56 ok
+newholdout 48 /56 ok
+newholdout 49 /56 ok
+newholdout 50 /56 ok
+newholdout 51 /56 ok
+newholdout 52 /56 ok
+newholdout 53 /56 ok
+newholdout 54 /56 ok
+newholdout 55 /56 ok
+newholdout 56 /56 ok
+{
+  "statuses": {
+    "ok": 50,
+    "ambiguous": 6
+  },
+  "gates": {
+    "development": true,
+    "mean": true,
+    "constraints": true,
+    "valid_false_pass": true,
+    "all_false_pass": true
+  },
+  "mean_nrmse": {
+    "gp35": 0.1017237350956468,
+    "gp256": 0.021553040813752148,
+    "selected": 0.011085163327895133
+  }
+}

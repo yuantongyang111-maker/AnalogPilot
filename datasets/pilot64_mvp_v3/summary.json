@@ -1,0 +1,17 @@
+{
+  "designs": 64,
+  "new_design_points": 0,
+  "real_calls": 64,
+  "status_counts": {
+    "ok": 54,
+    "ambiguous": 10,
+    "failed": 0,
+    "timeout": 0
+  },
+  "changed_status_count": 1,
+  "wall_s": 30.262799100019038,
+  "simulation_sum_s": 120.453025400755,
+  "records_sha256": "5db237fa8b506fe78b90162f4604293f7731fe356bccef4bca1fd2cf9d4d0e51",
+  "protocol": "single_condition_v3_400ppd",
+  "ac_points_per_decade": 400
+}

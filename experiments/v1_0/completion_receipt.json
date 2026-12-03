@@ -1,0 +1,25 @@
+{
+  "completed_utc": "2026-12-02T10:03:54.466286+00:00",
+  "campaign_started_utc": "2026-12-02T07:52:24.683852+00:00",
+  "elapsed_wall_s": 7889.782434,
+  "acceptance": "PASS_BOUNDED_LOCAL_V1_PRODUCT",
+  "mandatory_checks": 13,
+  "audit_sha256": "c8be676a1c7da84ce97e19dbbc5298e3c003014ea2920d1ddd4e355f94e374a3",
+  "audit_source_git_sha": "330cb2ab5ab53dfd5ae115c264ff0bb71c863af9",
+  "actual_spice_attempts": 1869,
+  "remaining_initial_attempt_budget": 131,
+  "total_known_spice_processes": 4355,
+  "tests_passed": 98,
+  "tests_skipped": 0,
+  "publication": "Local Git only; no remote push",
+  "limits": [
+    "One SMC five-variable nominal surrogate",
+    "GP256/default and state-memory promotion vetoed",
+    "Learning risk not deployed",
+    "Free Agent/RAG low reliability",
+    "No all-eight-corner robustness or yield",
+    "Docker/remoteCI not run"
+  ],
+  "remaining_mandatory_items": [],
+  "next_work": "New scientific hypothesis requires untouched evaluation and explicit budget scope; do not retune on used holdouts. Optional work is not required to call bounded local product accepted."
+}

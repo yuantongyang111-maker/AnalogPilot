@@ -1,0 +1,13 @@
+# Representative finite conditions, including combinations. Not a yield study.
+conditions:
+  - {process: tt, voltage: 1.8, temperature_c: 27}
+  - {process: tt, voltage: 1.62, temperature_c: 27}
+  - {process: tt, voltage: 1.95, temperature_c: 27}
+  - {process: tt, voltage: 1.8, temperature_c: 85}
+  - {process: ss, voltage: 1.8, temperature_c: 27}
+  - {process: ff, voltage: 1.8, temperature_c: 27}
+  - {process: ss, voltage: 1.62, temperature_c: 85}
+  - {process: ff, voltage: 1.95, temperature_c: -40}
+candidate_selection: lowest_nominal_verified_power_per_frozen_spec_before_any_new_pvt_labels
+nominal_grid_audit: 400_to_800_points_per_decade
+no_post_pvt_candidate_reselection: true

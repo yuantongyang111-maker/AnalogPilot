@@ -1,0 +1,376 @@
+{
+  "kind": "gp",
+  "train_n": 35,
+  "seed": 3,
+  "scores": {
+    "gain_db": {
+      "mae": 0.4167201272883134,
+      "rmse": 0.639774110289091,
+      "r2": 0.998130299609695,
+      "median_absolute_error": 0.2177007543563434,
+      "q90_absolute_error": 1.014326009072025,
+      "q95_absolute_error": 1.3059885778010263,
+      "normalized_rmse": 0.045249301233062665
+    },
+    "ugbw_hz": {
+      "mae": 63233.48130552955,
+      "rmse": 90483.49132085251,
+      "r2": 0.9963295118297574,
+      "median_absolute_error": 37881.69181283575,
+      "q90_absolute_error": 170224.59485479596,
+      "q95_absolute_error": 195188.719095996,
+      "normalized_rmse": 0.057913833627269276
+    },
+    "phase_margin_deg": {
+      "mae": 0.10411280613929863,
+      "rmse": 0.1606005401677823,
+      "r2": 0.9390772786837598,
+      "median_absolute_error": 0.049263623414766755,
+      "q90_absolute_error": 0.2416980915729468,
+      "q95_absolute_error": 0.3105770346485982,
+      "normalized_rmse": 0.22968726286006597
+    },
+    "power_mw": {
+      "mae": 0.002461213366744771,
+      "rmse": 0.004389796076100157,
+      "r2": 0.9998757182314516,
+      "median_absolute_error": 0.0012952219261716247,
+      "q90_absolute_error": 0.004658344638657344,
+      "q95_absolute_error": 0.011087050581625943,
+      "normalized_rmse": 0.012284865056612969
+    },
+    "offset_v": {
+      "mae": 9.16066265109157e-05,
+      "rmse": 0.0002632505177764412,
+      "r2": 0.9937561588453313,
+      "median_absolute_error": 1.6247749669750372e-05,
+      "q90_absolute_error": 0.00012059048932193572,
+      "q95_absolute_error": 0.00034759962778148086,
+      "normalized_rmse": 0.10225712300137758
+    }
+  },
+  "mean_nrmse": 0.0894784771556777,
+  "validation_ids": [
+    "a4057f17a931490aefcd7facafb64bc6522b6cf670e45df0367dbd237aa2373b",
+    "f30bec4f1dcfedf7c767c3a9f7799a83e7244907f1231138e08cf00a2477b4cf",
+    "98d91b3426704eba49d7e5a61f7c697ed9f8fa312e5b9de86a104e124994d327",
+    "fa95fa93f07d03dc402b2f755459dd8f6bf2fe1b39e06b0584df30a209c7655a",
+    "f24c0218cdee97aed10775e7bfca1f692c4b2f1bed740d8c5602af8f04a2bcb9",
+    "99b1e6ce4186e30c86a7563ec371ab20513a9a4e2f4f22f7d632c32e50521bd5",
+    "e5155f28553c45d00c693f5d6bff951ebd924ec2949390892866998fe1acc9b1",
+    "72225815ce818edf8c666cc53e729a454055457915bccb75734464ae2583e7ab",
+    "2ef3be2c5eb2d288a1281af0fc29f152d265a566c46a14cf5e89b69b8ad5ef34",
+    "27d685352c9f2717158cf0a0c8aa7190c53af8160f2a0a7da8e5d3fe68fd5e3f",
+    "478b173058a26875c5c7421639ff3833357b97c9ef621a733fc06906ec7cb6e5",
+    "ddcf0055758161013389e5ed3b795d10c085df0716cfc2a4f14fd92c885abce3",
+    "963444abcd023a8d4985911a30ab4e9621bdf91e0d81425b2588d05183a67e60",
+    "e71712ec80f1f63dfbfc6b64319b35ea691644b1560087edba23664148e07573",
+    "3b6104980415eae80e5316eb37684850b2c4f31e92f2beaece0fd6cf39fccb90",
+    "77afa6654ff2e944e5e0673730954999a046bf8171e29dc11ffb75ea21a70f4f",
+    "83a940608f1d6a0c21927afaaddf146d825ca7e8c303b193d56381e936040c0e",
+    "36adf6952fc45b79e305ceac118f7a515bb7dff3479fa574d815e261c73e6916",
+    "cb8d96775d3756b87e987d60baa22443e928bced853dcce56ff3b6a519c628ff",
+    "ec961511d843a58c9a95f38e4c4112bc10c4ebe8853e57ba31502a94c5b4ed27",
+    "b828d5444e177938ca2013a3e2e63817434f5d5a80ab2d0179e40d4b4f0f1ea6",
+    "367a7d65cd48a786a8eab644b4b22d015dd838f981f79221d358eec275850c45",
+    "3f0217dedefcd5248a8273b6d64df88738740f23e3ab90302dd6460a191c3320",
+    "dd194dfbaae28d83a4f07d86d2efc5e4127de0ca73b010bf58fe449363988d96",
+    "53b7ac7868ea216ef90ca7f537f80c23dec9318836ed9c2b3537421074bdf2dd",
+    "80676939a323abb9d92b3e472e7f4a1cae86048e13e68e1b4a50de64e77d1b9e",
+    "101c62e73586af89d6b166b0b25bc00b29a9f021e8c2d2804ef8ad7d4d993821",
+    "b0dbe28491f4155b68ced56e3fd000152f8b1b878fd445624d60dbe96bac11c3",
+    "01d50a83775921bd740f90306054809cc028b47de811d678fd31b4eab06dc436",
+    "37ff779bf28c66b651e3e2b97324d20e4edb96792a27c84d30477bd2ab945f2b",
+    "14e69cb1290be98b92adc7d5ff0115ab668fab31e1a1cb902ef200bdb337d313",
+    "64991591361af84bbf3cafb6a96f12f789f313b5332f0eb894297f26902c5835"
+  ],
+  "validation_prediction": [
+    [
+      71.94949877777944,
+      2232740.994260852,
+      88.81873447263747,
+      1.4170355064759377,
+      -0.009204326840680689
+    ],
+    [
+      97.31280414450636,
+      2842889.5113405385,
+      88.73049726788017,
+      0.8127998379565118,
+      -0.002167434710769396
+    ],
+    [
+      88.48874101930268,
+      5791143.789447705,
+      87.91833252648836,
+      1.217734730826439,
+      -0.0034736966636754077
+    ],
+    [
+      108.43959883322533,
+      844810.3185721999,
+      89.40821119476146,
+      0.46511825821669317,
+      -0.001132153606570745
+    ],
+    [
+      108.74085414943055,
+      3141401.778227348,
+      88.25740872824011,
+      0.5592954528303828,
+      -0.0012024841907411245
+    ],
+    [
+      113.05860938616041,
+      1650336.592168951,
+      88.58699747048745,
+      0.3908926619708894,
+      -0.000787971319422146
+    ],
+    [
+      87.268577536887,
+      3652897.788449399,
+      88.31596095670443,
+      0.9816217211238097,
+      -0.003100050349705084
+    ],
+    [
+      80.96942843870848,
+      1691256.7021978714,
+      89.26650398347779,
+      1.4313622790641067,
+      -0.006422241881803155
+    ],
+    [
+      64.15794180569456,
+      888722.9888842929,
+      89.26508447871669,
+      1.4170566568376288,
+      -0.012835377760662287
+    ],
+    [
+      124.20387439938935,
+      1266056.7359169528,
+      88.62907298113457,
+      0.214119954137345,
+      -0.00031290627960144915
+    ],
+    [
+      102.2621109855462,
+      1758149.7221489535,
+      89.23210918194746,
+      0.5703579501473921,
+      -0.0020445574372206323
+    ],
+    [
+      74.83175520461106,
+      1552614.8268379096,
+      89.49002471731698,
+      1.4754019659167157,
+      -0.01036126887820794
+    ],
+    [
+      86.02893028316605,
+      984495.0063819606,
+      89.76345250209687,
+      0.9276764001718154,
+      -0.0058451018366629925
+    ],
+    [
+      75.38705693538792,
+      4811251.198596555,
+      88.18275134902176,
+      1.5543060503570922,
+      -0.007651424778911037
+    ],
+    [
+      98.31539726906675,
+      1296924.462952058,
+      89.24718949917776,
+      0.6390069222593642,
+      -0.0026272013847733217
+    ],
+    [
+      102.87644926731895,
+      1425199.407556007,
+      89.20670778470698,
+      0.5956433977354701,
+      -0.0013387422431756428
+    ],
+    [
+      96.6806003552879,
+      1898180.1376055202,
+      89.14606548426714,
+      0.8934464891693082,
+      -0.0017261677183862
+    ],
+    [
+      94.28957747922101,
+      2561017.8206659183,
+      88.66264404887058,
+      0.8007979054235279,
+      -0.002211463619312376
+    ],
+    [
+      82.01613803101623,
+      5795757.103795036,
+      87.88950380915523,
+      1.3722573890463425,
+      -0.004706023532071508
+    ],
+    [
+      106.08785255000969,
+      1487323.2958199927,
+      89.09826449492508,
+      0.4546774098022639,
+      -0.0014353780749375433
+    ],
+    [
+      83.11526915406633,
+      2658025.957417565,
+      88.94300919399106,
+      1.3706627805210407,
+      -0.006348854945956412
+    ],
+    [
+      103.17315744739224,
+      3946213.065994411,
+      87.49960883053323,
+      0.5190750147962908,
+      -0.0014109136941983262
+    ],
+    [
+      97.07548998535714,
+      1399811.5822758013,
+      89.30973114654215,
+      0.8344851820215775,
+      -0.0032253979304397414
+    ],
+    [
+      75.37398084091873,
+      1038272.7316740786,
+      89.58759637608249,
+      1.5438046071067972,
+      -0.009250962199640887
+    ],
+    [
+      97.8158506533443,
+      5834538.689407288,
+      87.35923852826593,
+      0.858870663824923,
+      -0.001823620699098008
+    ],
+    [
+      97.98386731998143,
+      1526712.9181464422,
+      89.309173286598,
+      0.8394180792058484,
+      -0.0026288159989890847
+    ],
+    [
+      97.409113664748,
+      1487928.9060555706,
+      89.15019186890645,
+      0.7706772429140581,
+      -0.002134000717444774
+    ],
+    [
+      113.7478545925373,
+      3351020.8089122814,
+      87.7749165421399,
+      0.471918725163621,
+      -0.0007540840550636176
+    ],
+    [
+      124.45539625904321,
+      1748484.1464590603,
+      88.43164186094329,
+      0.21838145059278025,
+      -0.0003974200162238607
+    ],
+    [
+      89.63195224360508,
+      758174.6428454969,
+      89.80445785082281,
+      0.9630275583980367,
+      -0.003685633531817507
+    ],
+    [
+      80.9191912399316,
+      2835788.4074254483,
+      88.87949442983609,
+      1.0891855338556702,
+      -0.006341137361263479
+    ],
+    [
+      94.15946144645008,
+      2317678.2895826353,
+      89.03271658586179,
+      0.8970948513908906,
+      -0.0021321338721879543
+    ]
+  ],
+  "fit_s": 0.0,
+  "reused_historical_fit": true,
+  "historical_fit_s_not_charged_twice": 0.1757864000974223,
+  "single_prediction_s": 0.00021489399950951337,
+  "batch_prediction_s": 0.0002878750034142286,
+  "batch_n": 32,
+  "fit_warnings": [
+    "The optimal value found for dimension 4 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 1 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 2 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 4 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 1 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 2 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 4 of parameter k1__k2__length_scale is close to the specified upper bound 30.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-08. Decreasing the bound and calling fit again may find a better value."
+  ],
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "sklearn": "1.7.2",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "artifact_sha256": "c6c631c535f84aca0749a2a174765acd9e38dd0c901ae5327aa1aa4b22ebf859",
+  "test_predictions_made": false,
+  "training_ids": [
+    "895fd68eb3746aeeb84720982ce7541b0550b09db369b620540c23f7df46b24f",
+    "c8d9e89f14d496da0482f0a89ef4fca48102cea199befd46b66f463b990adbcc",
+    "32a4116dc8dadff1dfa3a27cef0c730614f3090a2a684d825d96f364eb1bc646",
+    "f2514c93f1c9d572edb804500a8a4c5784d3370f881adaacb5987125e5d957c9",
+    "efbbf7470a877ac28b470d461629208a2867b7b694f147560937b1aa097e016a",
+    "748fdc1aad623e94604aca79840a74cfe7b266f478edabb919dbc7cfc6782721",
+    "b88b8165a1e670e26089391fa297353ef73a57dd9e9a467d291c7ff302261cc5",
+    "33a2489845cc876ea0cebc77b993a5fd4b53823e5df11d49f111349747e6e551",
+    "30f3b55e9df121145ae0f86f38ea4dd9f57b682da14afbd921c1403410b762fd",
+    "604a60526e6df84f0597d00eca3ddc4b5767ca148abd400e01f2d29f57bed27c",
+    "bf76fffdfb043640690ce3e8fd8b9b58be3a4f67bf381200b30e9d52b2ce5d01",
+    "95b8e7380ffe02e6d812c1b2ee97a13d44853a742b3e1498e87a325f70cb6883",
+    "1d51be96254cdff3b15eb0112ccbe3821266f5b3c663278068bc614a373c52db",
+    "8fc188e40d570002b6df8a4bd32e648aea51dad8d4b9ae7212f0c7c5fc4ba589",
+    "6ade2d81a6612dc9defba346dbf071f87cf3bbd64e25ac004e71064eca0d8ce7",
+    "3b06f4e6df61608d36ef2a2c0c292677c033a2130eac2ad60916b13540b4d377",
+    "588b66cb600d34233958aee4d111f8126af9866be7aa80927dd9f254cbe48fcf",
+    "4e481e0a9ee16e4b170bd47d9191287f065f98e3df2245ae5d2229d5b8316e5c",
+    "e88655c41ea319870d71d3ee76f57d37e60be53b3bbdf41d198e6e986cc79980",
+    "c925cd7bec64e085a7486b70f05aca01f78c0828a6c4758de3a004cf747b08cd",
+    "0ba2ed4de8512e147ce598c87321f9434bf010fbc5f5fe035620829b26da0710",
+    "45b1748dd4f543a16a1b679aa89453c987c83132081525bc1988fb02ab723ead",
+    "572142e9f27c303e56bb484c01f1292c88ca9362844304c0f66d0eee0d839ff8",
+    "839c0cd9aa8fbf13f6551efbf6d1255b07def2280c41a14ead00986d5f60c4b5",
+    "e4d14645f7ffa693f55715e5aaa20af1bccb46caa6587ec95c001d95e9eb43b1",
+    "f5c6553312289d3c6e18131fd769a94528fefd6674148d8faed75e0e23cb725a",
+    "86e24c4c9bce250d54228fefa677b4207b1077a190ce951ed407bb5f91c8f5f9",
+    "ab442311590d08091e6f0314e13c9cccbf44836db67f9f92ed8fedd6736e2925",
+    "948681430095c82b1b7fcea803cbd3c385a74a3379a4c56dc291bcd5e8d6f927",
+    "ef27f140c896dd1880989af201b1eaba8879c2de6b73bcf7a481c5abd0aa152f",
+    "cdf699177d741d6a3a55e3ce71bea94e095982d37cef33d652dceb713c24d643",
+    "7b1f64fb79375b0cd1a953b07ae8fa2bd47b65aaf6f6fa556eb2d614143f7d7e",
+    "ef7f89b103eb1dddc3ee1023e3a51732100ddf1a3d9a20a6ce776efeab201406",
+    "a98ca94bbfa42cc656ef193fd33d5e8c6362c3fde9cd40a6ab21b5862bf3ffe4",
+    "33feab6720d25f687a291cdf5bc06d67c9616aafa79eac9bcca5e606a40ceab1"
+  ]
+}

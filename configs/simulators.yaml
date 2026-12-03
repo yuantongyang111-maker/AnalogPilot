@@ -1,0 +1,12 @@
+schema_version: 1
+default_backend: ngspice
+# Project configuration only. These are not ALPS native command/API options.
+backends:
+  ngspice:
+    executable: null
+    timeout_s: 45
+    ac_points_per_decade: 400
+  alps:
+    executable: null
+    official_manual: null
+# No guessed vendor command line, output extension or Python package is provided.

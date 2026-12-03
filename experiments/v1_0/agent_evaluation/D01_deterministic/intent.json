@@ -1,0 +1,17 @@
+{
+  "circuit": "amp_smc",
+  "gain_db_min": 80.0,
+  "ugbw_hz_min": 1000000.0,
+  "phase_margin_min": 60.0,
+  "offset_abs_max_v": 0.01,
+  "process": "tt",
+  "voltage": 1.8,
+  "temperature_c": 27.0,
+  "budget": 8,
+  "seed": 920,
+  "power_mw_max": null,
+  "objective": "min_power",
+  "max_real_calls": 10,
+  "optimization_method": "bo",
+  "pvt_conditions": []
+}

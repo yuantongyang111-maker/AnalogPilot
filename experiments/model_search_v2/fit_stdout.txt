@@ -1,0 +1,30 @@
+matern fold 1 /4
+matern fold 2 /4
+matern fold 3 /4
+matern fold 4 /4
+matern CV 0.02622596846379367 DEV 0.017647112022984836
+rbf fold 1 /4
+rbf fold 2 /4
+rbf fold 3 /4
+rbf fold 4 /4
+rbf CV 0.028931686719990107 DEV 0.015053292247916721
+log_rbf fold 1 /4
+log_rbf fold 2 /4
+log_rbf fold 3 /4
+log_rbf fold 4 /4
+log_rbf CV 0.02210307984805261 DEV 0.011013616035212347
+residual_rbf fold 1 /4
+residual_rbf fold 2 /4
+residual_rbf fold 3 /4
+residual_rbf fold 4 /4
+residual_rbf CV 0.026515398114083107 DEV 0.00979965092038681
+extra_trees fold 1 /4
+extra_trees fold 2 /4
+extra_trees fold 3 /4
+extra_trees fold 4 /4
+extra_trees CV 0.28471203818686747 DEV 0.1624066260118568
+svr fold 1 /4
+svr fold 2 /4
+svr fold 3 /4
+svr fold 4 /4
+svr CV 0.11573973257225997 DEV 0.10047586852664551

@@ -1,0 +1,93 @@
+{
+  "selected_before_dense_labels": [
+    {
+      "method": "bo_matern",
+      "seed": 200,
+      "raw400": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\bo_matern_seed200\\final_verification.json",
+      "raw400_sha256": "3122c2554bd77f9e21a5079ba361c6ad02d0186f11bf768b569c631f24deed3d",
+      "dense_index": 0
+    },
+    {
+      "method": "de_matern",
+      "seed": 204,
+      "raw400": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_matern_seed204\\final_verification.json",
+      "raw400_sha256": "8f912c634bbece019426512efa96390afaf5d22542881009404ec71248b8ead7",
+      "dense_index": 1
+    },
+    {
+      "method": "de_selected",
+      "seed": 200,
+      "raw400": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\model_search_v2\\optimization\\de_selected_seed200\\final_verification.json",
+      "raw400_sha256": "9cf1458e4cfee211276ec3749aba943e844d724a8b8ad3d7ce6b1674bb7095f5",
+      "dense_index": 0
+    }
+  ],
+  "unique_designs": [
+    {
+      "index": 0,
+      "params": {
+        "W_M0": 1.0,
+        "L_M0": 1.0,
+        "M_M0": 16,
+        "W_M8": 1.5,
+        "L_M8": 1.0,
+        "M_M8": 4,
+        "W_M10": 1.0,
+        "L_M10": 1.0,
+        "M_M10": 8,
+        "W_M11": 1.0,
+        "L_M11": 1.0,
+        "M_M11": 38,
+        "W_M17": 1.0,
+        "L_M17": 1.0,
+        "M_M17": 4,
+        "W_M21": 1.0,
+        "L_M21": 1.0,
+        "M_M21": 4,
+        "W_M23": 1.0,
+        "L_M23": 1.0,
+        "M_M23": 15,
+        "I_Ib": 5.70686077233404e-06,
+        "M_C0": 4
+      },
+      "methods": [
+        "bo_matern",
+        "de_selected"
+      ]
+    },
+    {
+      "index": 1,
+      "params": {
+        "W_M0": 1.0,
+        "L_M0": 1.0,
+        "M_M0": 16,
+        "W_M8": 1.3,
+        "L_M8": 1.0,
+        "M_M8": 4,
+        "W_M10": 1.0,
+        "L_M10": 1.0,
+        "M_M10": 8,
+        "W_M11": 1.0,
+        "L_M11": 1.0,
+        "M_M11": 16,
+        "W_M17": 1.0,
+        "L_M17": 1.0,
+        "M_M17": 4,
+        "W_M21": 1.0,
+        "L_M21": 1.0,
+        "M_M21": 4,
+        "W_M23": 1.0,
+        "L_M23": 1.0,
+        "M_M23": 9,
+        "I_Ib": 5.01327240603041e-06,
+        "M_C0": 5
+      },
+      "methods": [
+        "de_matern"
+      ]
+    }
+  ],
+  "source_sha256": "2bf59e2492e4eaf10aa0492c7a586478afc6d5558c816288627e5cef566129e2",
+  "source_git_sha": "a687b2751500e8cb3b7a306135634fdab9b0639b",
+  "scope": "Same parameters, same nominal spec. No post-density reselection, no PVT or yield claim."
+}

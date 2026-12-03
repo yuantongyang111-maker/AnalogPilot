@@ -1,0 +1,30 @@
+{
+  "status": "model_format_error",
+  "raw_message": {
+    "role": "assistant",
+    "content": "当前名义GP（Generalized Predictive Model）不能直接预测SS（Subthreshold）、1.62V或85°C的真实性能。需要通过真实SPICE仿真来验证这些条件下的性能。\n\n1. **SS工艺角**、1.62V或85°C属于当前GP模型的范围外，必须使用真实SPICE进行验证。\n2. 名义点预测不能替代其他工况的真实性能，GP的标准差和预测区间仅表示模型的不确定性，不能替代测量的有效性分类或最终真实验证。\n\n为了验证SS、1.62V或85°C的真实性能，需要进行以下步骤：\n- 使用真实SPICE仿真来获取这些条件下的性能数据。\n- 对比GP预测值与SPICE仿真结果，评估预测准确性。\n- 如果发现显著差异，则需要进一步优化GP模型或重新评估其适用范围。\n\n综上所述，当前提供的证据表明，实际性能需要通过真实SPICE仿真来验证，而不能直接依赖名义GP预测。"
+  },
+  "usage": [
+    {
+      "prompt_tokens": 3170,
+      "completion_tokens": 211,
+      "total_tokens": 3381,
+      "inference_s": 5.176415300000031,
+      "raw_output": "当前名义GP（Generalized Predictive Model）不能直接预测SS（Subthreshold）、1.62V或85°C的真实性能。需要通过真实SPICE仿真来验证这些条件下的性能。\n\n1. **SS工艺角**、1.62V或85°C属于当前GP模型的范围外，必须使用真实SPICE进行验证。\n2. 名义点预测不能替代其他工况的真实性能，GP的标准差和预测区间仅表示模型的不确定性，不能替代测量的有效性分类或最终真实验证。\n\n为了验证SS、1.62V或85°C的真实性能，需要进行以下步骤：\n- 使用真实SPICE仿真来获取这些条件下的性能数据。\n- 对比GP预测值与SPICE仿真结果，评估预测准确性。\n- 如果发现显著差异，则需要进一步优化GP模型或重新评估其适用范围。\n\n综上所述，当前提供的证据表明，实际性能需要通过真实SPICE仿真来验证，而不能直接依赖名义GP预测。",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "real_llm_used": true,
+  "reported_as_verified_performance": false,
+  "claims": [],
+  "tool_attempts": 1,
+  "tool_errors": 1,
+  "mode": "rag_history",
+  "corpus_sha256": "5594bb0a98653ab70162398eb654ea3f8a41d43bd67d0a9b4157f4764e75d986",
+  "wall_s": 5.1792652000440285,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\K02_rag_history",
+  "scope": "Knowledge/diagnosis only; never a release report. Quote membership is not semantic citation accuracy."
+}

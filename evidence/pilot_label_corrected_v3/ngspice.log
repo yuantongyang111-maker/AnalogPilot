@@ -1,0 +1,26 @@
+Warning: redefinition of .subckt sky130_fd_pr__cap_var_lvt, ignored
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+Note: No compatibility mode selected!
+
+
+Circuit: test opamp acdc
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ASCII raw file "operating_point.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 4001
+gain_db             =  1.06085e+02
+ugbw_hz             =  2.08842e+06
+phase_margin_deg    =  8.88303e+01
+ngspice-47 done

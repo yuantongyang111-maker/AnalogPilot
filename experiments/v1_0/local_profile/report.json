@@ -1,0 +1,53 @@
+{
+  "runtime": {
+    "ready": true,
+    "repo": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "torch": "2.2.0+cu121",
+    "transformers": "4.44.2",
+    "device": "NVIDIA GeForce RTX 4090 D",
+    "dtype": "bfloat16",
+    "load_s": 19.1691974,
+    "gpu_allocated_bytes": 6071951360,
+    "attention": "sdpa",
+    "input_token_limit": 12000,
+    "streamed_loading": true,
+    "last_position_logits_only": true,
+    "quantization": {
+      "type": "nf4",
+      "double_quant": true,
+      "compute_dtype": "bfloat16",
+      "bitsandbytes": "0.45.5"
+    },
+    "model_memory_footprint_bytes": 5913069568,
+    "protocol": "Qwen native chat template with tool_call blocks; greedy decoding"
+  },
+  "message": {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "local_1_0",
+        "type": "function",
+        "function": {
+          "name": "list_circuits",
+          "arguments": "{}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 159,
+    "completion_tokens": 18,
+    "total_tokens": 177,
+    "inference_s": 1.0356851999999996,
+    "raw_output": "<tool_call>\n{\"name\": \"list_circuits\", \"arguments\": {}}\n</tool_call>",
+    "gpu_peak_allocated_bytes": 6245184000,
+    "generation_token_limit": 512,
+    "input_token_limit": 12000,
+    "tool_parse_error": null
+  },
+  "wall_s": 20.254413000075147,
+  "new_spice_calls": 0,
+  "purpose": "Current hardware cost probe; not formal agent task or model tuning"
+}

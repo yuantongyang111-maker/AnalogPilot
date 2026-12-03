@@ -1,0 +1,21 @@
+{
+  "source_git_sha": "6df3153f0ab807c6ff9cc299450fcfacd4e71a20",
+  "created_utc": "2026-12-02T14:18:31.125502+00:00",
+  "input_sha256": {
+    "configs/model_search_v2_frozen.yaml": "1a71ba60de1fd25eef131c3aab89677e0fe82675863678caebffa5453cf8856e",
+    "datasets/v1_0/training_256.json": "006729b7574ff58cc9cbca9e7effbc8638511ac9f00651b790df55fa6b2d88b1",
+    "datasets/v1_0/validation/selected.json": "1c36ff06f01c8da0ce3ba2fd0d03d8c01ed521d9f39c1776e5f47639d6b5ad7a",
+    "datasets/v1_0/calibration/selected.json": "0b7090e904821068605307064aa92824a0f5471d6a5699e884a68379b84a206a",
+    "datasets/v1_0/base_training.json": "1812cae96dada47d6724c81ec1406122306bbc785ee31a6a1d645bcad6e7891b",
+    "src/analogpilot/surrogate/advanced.py": "69709286df44826b4352d4e30a779f21678ef4f1d1be8053b72435bd82179acf",
+    "src/analogpilot/surrogate/models.py": "e37efe14bf4479446cc004e72bd984bf9ab9bda18110290a29b628d42b2a6e8c",
+    "scripts/model_search_v2.py": "7a8e66b8d47d6afdff747520ac1e141758461ff0116c4f0b0420053314636ae7",
+    "datasets/model_search_v2/assignments.json": "73da9e64a3ec9a2c344cd759c01d4b9dfeb48fa7c777ea520c75be42d392498a",
+    "experiments/model_search_v2/prior.json": "5a83d59c1fcfe1e38410e9f76b844303c6fce36010d56207bbdb29fe790b758d"
+  },
+  "excluded_historical_unique_designs": 1536,
+  "old_test_read_for_selection": false,
+  "dedup_only_old_design_parameters_read": true,
+  "boundary_reference_sha256": "86b07450205a4179905a3033df66f8e55a7c9fbe75bf0c947c56a13f0dda21f0",
+  "no_new_labels_exist": true
+}

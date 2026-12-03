@@ -1,0 +1,618 @@
+{
+  "specs": {
+    "easy": {
+      "path": "configs/spec_v1.yaml",
+      "target_power_mw": 0.14
+    },
+    "medium": {
+      "path": "configs/spec_v1_medium_frozen.yaml",
+      "target_power_mw": 0.18
+    },
+    "hard": {
+      "path": "configs/spec_v1_hard_frozen.yaml",
+      "target_power_mw": 0.25
+    }
+  },
+  "historical_feasibility": {
+    "medium": {
+      "historical_unique_n": 403,
+      "historical_feasible_n": 37,
+      "historical_best_power_mw": 0.1425392585228,
+      "labels_from": "old cold_v3 only; not new test"
+    },
+    "hard": {
+      "historical_unique_n": 403,
+      "historical_feasible_n": 6,
+      "historical_best_power_mw": 0.2064461544844,
+      "labels_from": "old cold_v3 only; not new test"
+    }
+  },
+  "jobs": [
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "random",
+      "seed": 100,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\random_seed100"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "random",
+      "seed": 101,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\random_seed101"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "random",
+      "seed": 102,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\random_seed102"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "random",
+      "seed": 103,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\random_seed103"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "random",
+      "seed": 104,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\random_seed104"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "sobol",
+      "seed": 100,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\sobol_seed100"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "sobol",
+      "seed": 101,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\sobol_seed101"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "sobol",
+      "seed": 102,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\sobol_seed102"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "sobol",
+      "seed": 103,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\sobol_seed103"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "sobol",
+      "seed": 104,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\sobol_seed104"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "bo",
+      "seed": 100,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_seed100"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "bo",
+      "seed": 101,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_seed101"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "bo",
+      "seed": 102,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_seed102"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "bo",
+      "seed": 103,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_seed103"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "bo",
+      "seed": 104,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_seed104"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "bo_status",
+      "seed": 100,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_status_seed100"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "bo_status",
+      "seed": 101,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_status_seed101"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "bo_status",
+      "seed": 102,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_status_seed102"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "bo_status",
+      "seed": 103,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_status_seed103"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "bo_status",
+      "seed": 104,
+      "reused": true,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\optimization\\cold_v3\\bo_status_seed104"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "random",
+      "seed": 100,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\random_seed100"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "random",
+      "seed": 101,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\random_seed101"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "random",
+      "seed": 102,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\random_seed102"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "random",
+      "seed": 103,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\random_seed103"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "random",
+      "seed": 104,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\random_seed104"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "sobol",
+      "seed": 100,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\sobol_seed100"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "sobol",
+      "seed": 101,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\sobol_seed101"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "sobol",
+      "seed": 102,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\sobol_seed102"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "sobol",
+      "seed": 103,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\sobol_seed103"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "sobol",
+      "seed": 104,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\sobol_seed104"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "bo",
+      "seed": 100,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\bo_seed100"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "bo",
+      "seed": 101,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\bo_seed101"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "bo",
+      "seed": 102,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\bo_seed102"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "bo",
+      "seed": 103,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\bo_seed103"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "bo",
+      "seed": 104,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\bo_seed104"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "bo_status",
+      "seed": 100,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\bo_status_seed100"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "bo_status",
+      "seed": 101,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\bo_status_seed101"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "bo_status",
+      "seed": 102,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\bo_status_seed102"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "bo_status",
+      "seed": 103,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\bo_status_seed103"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "bo_status",
+      "seed": 104,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\medium\\bo_status_seed104"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "random",
+      "seed": 100,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\random_seed100"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "random",
+      "seed": 101,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\random_seed101"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "random",
+      "seed": 102,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\random_seed102"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "random",
+      "seed": 103,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\random_seed103"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "random",
+      "seed": 104,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\random_seed104"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "sobol",
+      "seed": 100,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\sobol_seed100"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "sobol",
+      "seed": 101,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\sobol_seed101"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "sobol",
+      "seed": 102,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\sobol_seed102"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "sobol",
+      "seed": 103,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\sobol_seed103"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "sobol",
+      "seed": 104,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\sobol_seed104"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "bo",
+      "seed": 100,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\bo_seed100"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "bo",
+      "seed": 101,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\bo_seed101"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "bo",
+      "seed": 102,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\bo_seed102"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "bo",
+      "seed": 103,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\bo_seed103"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "bo",
+      "seed": 104,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\bo_seed104"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "bo_status",
+      "seed": 100,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\bo_status_seed100"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "bo_status",
+      "seed": 101,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\bo_status_seed101"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "bo_status",
+      "seed": 102,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\bo_status_seed102"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "bo_status",
+      "seed": 103,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\bo_status_seed103"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "bo_status",
+      "seed": 104,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\cold\\hard\\bo_status_seed104"
+    },
+    {
+      "scene": "warm",
+      "spec": "medium",
+      "method": "bo",
+      "seed": 100,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\warm\\medium\\bo_seed100"
+    },
+    {
+      "scene": "warm",
+      "spec": "medium",
+      "method": "bo",
+      "seed": 101,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\warm\\medium\\bo_seed101"
+    },
+    {
+      "scene": "warm",
+      "spec": "medium",
+      "method": "bo",
+      "seed": 102,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\warm\\medium\\bo_seed102"
+    },
+    {
+      "scene": "warm",
+      "spec": "medium",
+      "method": "bo",
+      "seed": 103,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\warm\\medium\\bo_seed103"
+    },
+    {
+      "scene": "warm",
+      "spec": "medium",
+      "method": "bo",
+      "seed": 104,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\warm\\medium\\bo_seed104"
+    },
+    {
+      "scene": "warm",
+      "spec": "medium",
+      "method": "bo_status",
+      "seed": 100,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\warm\\medium\\bo_status_seed100"
+    },
+    {
+      "scene": "warm",
+      "spec": "medium",
+      "method": "bo_status",
+      "seed": 101,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\warm\\medium\\bo_status_seed101"
+    },
+    {
+      "scene": "warm",
+      "spec": "medium",
+      "method": "bo_status",
+      "seed": 102,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\warm\\medium\\bo_status_seed102"
+    },
+    {
+      "scene": "warm",
+      "spec": "medium",
+      "method": "bo_status",
+      "seed": 103,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\warm\\medium\\bo_status_seed103"
+    },
+    {
+      "scene": "warm",
+      "spec": "medium",
+      "method": "bo_status",
+      "seed": 104,
+      "reused": false,
+      "path": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\optimization\\warm\\medium\\bo_status_seed104"
+    }
+  ],
+  "search_budget": 24,
+  "initial_points": 8,
+  "max_new_spice_attempts": 1250,
+  "prior64_sha256": "5bd750e30d99fd5de9c59ad2d0aea323c8e969a3b8b2357ee74ae8f9ab4bab42",
+  "prior_acquisition_direct_calls": 64,
+  "full_new_training_pool_acquisition_calls": 260,
+  "history_cost_note": "Prior is first64 new Sobol attempts, including C; both warm variants share identical rows. Shared dataset cost is counted once globally, not free.",
+  "spec_sha256": {
+    "easy": "eba0ec5389962737b3422a4bcd37eb8bf1a5742ba27e015c329c023c24ac46d6",
+    "medium": "81322bbe6419109653b72a0cac36e82fab8b61622b555c40a4359e4962fcaa7a",
+    "hard": "3243b7d52378bfc18cd09f4f585bde8557a1fd52e274a13edd7e84253e504ee6"
+  },
+  "source_sha256": {
+    "src/analogpilot/optimization/search.py": "eb452fb89d69a36ab401413cbbc2f6f71a8c19b9faf9ddb76d5355cc12778585",
+    "src/analogpilot/active_learning/status_memory.py": "e150955bd470e4447210394513ae1af09ca12f878ed48fe83ac8e741ae07546b",
+    "src/analogpilot/surrogate/models.py": "e37efe14bf4479446cc004e72bd984bf9ab9bda18110290a29b628d42b2a6e8c",
+    "src/analogpilot/simulator/ngspice.py": "9c3ac06593ce89b3d233f7ba6f9034bcb9cf3f739b73825b669584016e1574eb",
+    "src/analogpilot/simulator/reliability.py": "c90239d16d478485bd104a587cf770a4c11f9865f71f7ec54fd2f1ca9bc60818",
+    "scripts/v1_optimization.py": "621bc8a7d77ed2f8fb1e1d16c3fb74a5bc43451b2993d8acc6881a6a0f27f66d"
+  },
+  "source_git_sha": "fe4838a4942efb4e4c1ca45211ae526742687e0a",
+  "old_easy_reuse_scope": "Four predeclared methods, all5seeds24+1. ExistingGA preserved separately, no GRPO superiority claim.",
+  "risk_model_used": false,
+  "state_memory_h": 0.3,
+  "state_memory_exponent": 2,
+  "no_posthoc_spec_changes": true
+}

@@ -1,0 +1,12 @@
+{
+  "version": "v1.0-curated",
+  "sources": [
+    "knowledge/eda_reference_v1.md",
+    "knowledge/simulation_reliability.md",
+    "docs/circuit_basics.md",
+    "docs/upstream_analysis.md",
+    "docs/algorithm_design.md",
+    "docs/simulation_reliability_report.md"
+  ],
+  "policy": "Authoritative physical/project sources only; no resumes, acceptance snapshots or benchmark answer files. New holdout rows are never a structured-history source."
+}

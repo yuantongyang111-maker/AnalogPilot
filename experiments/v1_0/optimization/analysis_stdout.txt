@@ -1,0 +1,903 @@
+{
+  "groups": [
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "bo",
+      "seeds": 5,
+      "successes": 5,
+      "failures": 0,
+      "success_rate_wilson95": [
+        0.5655085052479191,
+        1.0000000000000002
+      ],
+      "conditional_final_power_mw": {
+        "n": 5,
+        "mean": 0.3389644609639,
+        "std": 0.31416331899531946,
+        "bootstrap_mean_95pct_ci": [
+          0.13106413346857998,
+          0.6221304094317
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 125,
+      "wall_s": {
+        "n": 5,
+        "mean": 50.297516280016865,
+        "std": 1.0367730974887273,
+        "bootstrap_mean_95pct_ci": [
+          49.49765540000517,
+          51.09737716002856
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 2.6168912400258706,
+        "std": 0.353437349819584,
+        "bootstrap_mean_95pct_ci": [
+          2.3368529801024125,
+          2.8725848198868333
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 14.2,
+        "std": 2.6832815729997477,
+        "bootstrap_mean_95pct_ci": [
+          12.2,
+          16.2
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 2,
+      "target_search_calls_observed": [
+        null,
+        null,
+        null,
+        11,
+        11
+      ],
+      "target_restricted_mean_calls": 18.8,
+      "target_censored_n": 3,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "bo_status",
+      "seeds": 5,
+      "successes": 5,
+      "failures": 0,
+      "success_rate_wilson95": [
+        0.5655085052479191,
+        1.0000000000000002
+      ],
+      "conditional_final_power_mw": {
+        "n": 5,
+        "mean": 0.13077493015364,
+        "std": 0.004504749015650893,
+        "bootstrap_mean_95pct_ci": [
+          0.12742886778012,
+          0.13439612632675998
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 125,
+      "wall_s": {
+        "n": 5,
+        "mean": 49.45725313997828,
+        "std": 1.6857498219095097,
+        "bootstrap_mean_95pct_ci": [
+          48.00334517993033,
+          50.52535631998908
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 2.8082085999194533,
+        "std": 0.22586262666763496,
+        "bootstrap_mean_95pct_ci": [
+          2.6384858198929577,
+          2.989094559755176
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 11.8,
+        "std": 1.4832396974191326,
+        "bootstrap_mean_95pct_ci": [
+          10.8,
+          13.0
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 5,
+      "target_search_calls_observed": [
+        11,
+        12,
+        21,
+        17,
+        15
+      ],
+      "target_restricted_mean_calls": 15.2,
+      "target_censored_n": 0,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "random",
+      "seeds": 5,
+      "successes": 5,
+      "failures": 0,
+      "success_rate_wilson95": [
+        0.5655085052479191,
+        1.0000000000000002
+      ],
+      "conditional_final_power_mw": {
+        "n": 5,
+        "mean": 0.27109562792328,
+        "std": 0.1099754393251564,
+        "bootstrap_mean_95pct_ci": [
+          0.19463363978490003,
+          0.36842423139860003
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 125,
+      "wall_s": {
+        "n": 5,
+        "mean": 47.76611774002667,
+        "std": 1.0088448323861003,
+        "bootstrap_mean_95pct_ci": [
+          47.20202802005224,
+          48.687973399995826
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 0.011299560032784938,
+        "std": 0.00017064233210326756,
+        "bootstrap_mean_95pct_ci": [
+          0.011148459906689823,
+          0.011432940047234297
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 3.8,
+        "std": 1.4832396974191326,
+        "bootstrap_mean_95pct_ci": [
+          2.6,
+          5.0
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 0,
+      "target_search_calls_observed": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "target_restricted_mean_calls": 24.0,
+      "target_censored_n": 5,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "cold",
+      "spec": "easy",
+      "method": "sobol",
+      "seeds": 5,
+      "successes": 5,
+      "failures": 0,
+      "success_rate_wilson95": [
+        0.5655085052479191,
+        1.0000000000000002
+      ],
+      "conditional_final_power_mw": {
+        "n": 5,
+        "mean": 0.30562700931162,
+        "std": 0.04982638027187047,
+        "bootstrap_mean_95pct_ci": [
+          0.26617127391718,
+          0.34251476266912
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 125,
+      "wall_s": {
+        "n": 5,
+        "mean": 47.74166629998945,
+        "std": 0.6664866498189546,
+        "bootstrap_mean_95pct_ci": [
+          47.244432480027896,
+          48.286852879961955
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 0.0019566399045288564,
+        "std": 8.274198405552814e-05,
+        "bootstrap_mean_95pct_ci": [
+          0.0018988401629030705,
+          0.0020220197970047594
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 3.6,
+        "std": 1.140175425099138,
+        "bootstrap_mean_95pct_ci": [
+          2.7950000000000017,
+          4.4
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 0,
+      "target_search_calls_observed": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "target_restricted_mean_calls": 24.0,
+      "target_censored_n": 5,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "bo",
+      "seeds": 5,
+      "successes": 4,
+      "failures": 1,
+      "success_rate_wilson95": [
+        0.3755282641185388,
+        0.9637768390302125
+      ],
+      "conditional_final_power_mw": {
+        "n": 4,
+        "mean": 0.20214276019402502,
+        "std": 0.08571283446757699,
+        "bootstrap_mean_95pct_ci": [
+          0.15197595834654998,
+          0.28554515764625
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 124,
+      "wall_s": {
+        "n": 5,
+        "mean": 51.05435711997561,
+        "std": 1.8357816350169753,
+        "bootstrap_mean_95pct_ci": [
+          49.437544659967536,
+          52.463631560001524
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 2.8466351400129497,
+        "std": 0.7160631315388368,
+        "bootstrap_mean_95pct_ci": [
+          2.2458641201723366,
+          3.379875599918887
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 13.2,
+        "std": 3.3466401061363023,
+        "bootstrap_mean_95pct_ci": [
+          10.6,
+          15.8
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 3,
+      "target_search_calls_observed": [
+        10,
+        null,
+        null,
+        19,
+        11
+      ],
+      "target_restricted_mean_calls": 17.6,
+      "target_censored_n": 2,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "bo_status",
+      "seeds": 5,
+      "successes": 5,
+      "failures": 0,
+      "success_rate_wilson95": [
+        0.5655085052479191,
+        1.0000000000000002
+      ],
+      "conditional_final_power_mw": {
+        "n": 5,
+        "mean": 0.21495084449789997,
+        "std": 0.06285785528288775,
+        "bootstrap_mean_95pct_ci": [
+          0.17189722172156002,
+          0.26788022295645997
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 125,
+      "wall_s": {
+        "n": 5,
+        "mean": 51.29603670001961,
+        "std": 0.6552458963594004,
+        "bootstrap_mean_95pct_ci": [
+          50.82832212003414,
+          51.840079920040445
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 3.1093228600453586,
+        "std": 0.35199343602556754,
+        "bootstrap_mean_95pct_ci": [
+          2.8517957798438145,
+          3.376512580155395
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 10.4,
+        "std": 1.1401754250991378,
+        "bootstrap_mean_95pct_ci": [
+          9.6,
+          11.2
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 4,
+      "target_search_calls_observed": [
+        23,
+        16,
+        17,
+        12,
+        null
+      ],
+      "target_restricted_mean_calls": 18.4,
+      "target_censored_n": 1,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "random",
+      "seeds": 5,
+      "successes": 3,
+      "failures": 2,
+      "success_rate_wilson95": [
+        0.23071993220883708,
+        0.8823817688407467
+      ],
+      "conditional_final_power_mw": {
+        "n": 3,
+        "mean": 0.2873280217042,
+        "std": 0.0700716461910042,
+        "bootstrap_mean_95pct_ci": [
+          0.20644615448439999,
+          0.3296737561426
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 123,
+      "wall_s": {
+        "n": 5,
+        "mean": 47.060834419983436,
+        "std": 0.8244233710906375,
+        "bootstrap_mean_95pct_ci": [
+          46.38648481999989,
+          47.67494919998571
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 0.010920819919556379,
+        "std": 0.0003412384214270424,
+        "bootstrap_mean_95pct_ci": [
+          0.010670019779354334,
+          0.011194579908624292
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 3.8,
+        "std": 1.4832396974191326,
+        "bootstrap_mean_95pct_ci": [
+          2.6,
+          5.0
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 1,
+      "target_search_calls_observed": [
+        15,
+        null,
+        null,
+        null,
+        null
+      ],
+      "target_restricted_mean_calls": 22.2,
+      "target_censored_n": 4,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "cold",
+      "spec": "hard",
+      "method": "sobol",
+      "seeds": 5,
+      "successes": 1,
+      "failures": 4,
+      "success_rate_wilson95": [
+        0.03622316096978745,
+        0.6244717358814613
+      ],
+      "conditional_final_power_mw": {
+        "n": 1,
+        "mean": 0.3296737561426,
+        "std": 0.0,
+        "bootstrap_mean_95pct_ci": [
+          0.3296737561426,
+          0.3296737561426
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 121,
+      "wall_s": {
+        "n": 5,
+        "mean": 46.38346492003184,
+        "std": 0.9235643392734623,
+        "bootstrap_mean_95pct_ci": [
+          45.849519920023155,
+          47.21278216002975
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 0.00196722021792084,
+        "std": 8.305293836907143e-05,
+        "bootstrap_mean_95pct_ci": [
+          0.0018984602764248848,
+          0.0020288003142923117
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 3.6,
+        "std": 1.140175425099138,
+        "bootstrap_mean_95pct_ci": [
+          2.7950000000000017,
+          4.4
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 0,
+      "target_search_calls_observed": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "target_restricted_mean_calls": 24.0,
+      "target_censored_n": 5,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "bo",
+      "seeds": 5,
+      "successes": 5,
+      "failures": 0,
+      "success_rate_wilson95": [
+        0.5655085052479191,
+        1.0000000000000002
+      ],
+      "conditional_final_power_mw": {
+        "n": 5,
+        "mean": 0.3168627973276,
+        "std": 0.1565396697873829,
+        "bootstrap_mean_95pct_ci": [
+          0.19951656945156,
+          0.44105198644332005
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 125,
+      "wall_s": {
+        "n": 5,
+        "mean": 51.78589157997631,
+        "std": 0.8979084823276875,
+        "bootstrap_mean_95pct_ci": [
+          51.08569086003117,
+          52.51059893995989
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 3.491943100001663,
+        "std": 0.7659765914678154,
+        "bootstrap_mean_95pct_ci": [
+          2.898930319934152,
+          4.032816979009643
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 14.2,
+        "std": 3.03315017762062,
+        "bootstrap_mean_95pct_ci": [
+          11.8,
+          16.6
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 2,
+      "target_search_calls_observed": [
+        15,
+        null,
+        null,
+        17,
+        null
+      ],
+      "target_restricted_mean_calls": 20.8,
+      "target_censored_n": 3,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "bo_status",
+      "seeds": 5,
+      "successes": 5,
+      "failures": 0,
+      "success_rate_wilson95": [
+        0.5655085052479191,
+        1.0000000000000002
+      ],
+      "conditional_final_power_mw": {
+        "n": 5,
+        "mean": 0.1397653423528,
+        "std": 0.002408032804205178,
+        "bootstrap_mean_95pct_ci": [
+          0.13806349222746,
+          0.14169015241544
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 125,
+      "wall_s": {
+        "n": 5,
+        "mean": 52.52678301997948,
+        "std": 1.092593818501425,
+        "bootstrap_mean_95pct_ci": [
+          51.7075271199923,
+          53.426206320011985
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 4.484183419961482,
+        "std": 1.1229521043216955,
+        "bootstrap_mean_95pct_ci": [
+          3.6249154799152166,
+          5.355280479975045
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 11.6,
+        "std": 2.1908902300206643,
+        "bootstrap_mean_95pct_ci": [
+          10.0,
+          13.4
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 5,
+      "target_search_calls_observed": [
+        12,
+        11,
+        14,
+        15,
+        15
+      ],
+      "target_restricted_mean_calls": 13.4,
+      "target_censored_n": 0,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "random",
+      "seeds": 5,
+      "successes": 5,
+      "failures": 0,
+      "success_rate_wilson95": [
+        0.5655085052479191,
+        1.0000000000000002
+      ],
+      "conditional_final_power_mw": {
+        "n": 5,
+        "mean": 0.34214722138336,
+        "std": 0.09154153585652577,
+        "bootstrap_mean_95pct_ci": [
+          0.2690975226105,
+          0.40992140542906
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 125,
+      "wall_s": {
+        "n": 5,
+        "mean": 50.7145870400127,
+        "std": 1.8634726861599487,
+        "bootstrap_mean_95pct_ci": [
+          49.78666890002787,
+          52.39700834701536
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 0.013467919966205954,
+        "std": 0.001811863791748741,
+        "bootstrap_mean_95pct_ci": [
+          0.011922200070694089,
+          0.01462963994126767
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 3.8,
+        "std": 1.4832396974191326,
+        "bootstrap_mean_95pct_ci": [
+          2.6,
+          5.0
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 0,
+      "target_search_calls_observed": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "target_restricted_mean_calls": 24.0,
+      "target_censored_n": 5,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "cold",
+      "spec": "medium",
+      "method": "sobol",
+      "seeds": 5,
+      "successes": 5,
+      "failures": 0,
+      "success_rate_wilson95": [
+        0.5655085052479191,
+        1.0000000000000002
+      ],
+      "conditional_final_power_mw": {
+        "n": 5,
+        "mean": 0.32228489829332,
+        "std": 0.0659054946711819,
+        "bootstrap_mean_95pct_ci": [
+          0.27060458070787996,
+          0.37396521587875997
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 125,
+      "wall_s": {
+        "n": 5,
+        "mean": 51.86764067998156,
+        "std": 3.1644864294872996,
+        "bootstrap_mean_95pct_ci": [
+          49.509740439988676,
+          54.218414819985625
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 0.00221901994664222,
+        "std": 8.310880322928464e-05,
+        "bootstrap_mean_95pct_ci": [
+          0.002150901440763846,
+          0.0022768798749893903
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 3.6,
+        "std": 1.140175425099138,
+        "bootstrap_mean_95pct_ci": [
+          2.7950000000000017,
+          4.4
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 0,
+      "target_search_calls_observed": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "target_restricted_mean_calls": 24.0,
+      "target_censored_n": 5,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "warm",
+      "spec": "medium",
+      "method": "bo",
+      "seeds": 5,
+      "successes": 5,
+      "failures": 0,
+      "success_rate_wilson95": [
+        0.5655085052479191,
+        1.0000000000000002
+      ],
+      "conditional_final_power_mw": {
+        "n": 5,
+        "mean": 0.21827476886142,
+        "std": 0.04244204042066468,
+        "bootstrap_mean_95pct_ci": [
+          0.18031345386765998,
+          0.2372554263583
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 125,
+      "wall_s": {
+        "n": 5,
+        "mean": 59.22070289999247,
+        "std": 2.5823747046253245,
+        "bootstrap_mean_95pct_ci": [
+          57.06661184001714,
+          61.19357707996387
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 11.738726560003125,
+        "std": 2.4865201575861224,
+        "bootstrap_mean_95pct_ci": [
+          9.712355220178143,
+          13.702407239959575
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 16.6,
+        "std": 1.1401754250991378,
+        "bootstrap_mean_95pct_ci": [
+          15.6,
+          17.4
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 1,
+      "target_search_calls_observed": [
+        null,
+        null,
+        null,
+        null,
+        22
+      ],
+      "target_restricted_mean_calls": 23.6,
+      "target_censored_n": 4,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    },
+    {
+      "scene": "warm",
+      "spec": "medium",
+      "method": "bo_status",
+      "seeds": 5,
+      "successes": 5,
+      "failures": 0,
+      "success_rate_wilson95": [
+        0.5655085052479191,
+        1.0000000000000002
+      ],
+      "conditional_final_power_mw": {
+        "n": 5,
+        "mean": 0.13894299850618,
+        "std": 0.003124126550763541,
+        "bootstrap_mean_95pct_ci": [
+          0.13672660019958,
+          0.14165074296232
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "real_calls": 125,
+      "wall_s": {
+        "n": 5,
+        "mean": 55.478952600015326,
+        "std": 3.5089613477199,
+        "bootstrap_mean_95pct_ci": [
+          53.05436167998705,
+          58.47329650006723
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "model_selection_s": {
+        "n": 5,
+        "mean": 9.341195819876157,
+        "std": 2.6004212683644106,
+        "bootstrap_mean_95pct_ci": [
+          7.837078319792636,
+          11.700634639919736
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "invalid_calls": {
+        "n": 5,
+        "mean": 13.6,
+        "std": 1.51657508881031,
+        "bootstrap_mean_95pct_ci": [
+          12.6,
+          14.8
+        ],
+        "scope": "Across independent optimizer seeds; only feasible runs for conditional power"
+      },
+      "target_successes": 5,
+      "target_search_calls_observed": [
+        10,
+        10,
+        10,
+        15,
+        9
+      ],
+      "target_restricted_mean_calls": 10.8,
+      "target_censored_n": 0,
+      "target_definition": "Predeclared power with all numerical/measurement constraints; failed/censored runs retained, restricted at24 search calls"
+    }
+  ],
+  "paired_wins": 9,
+  "default": "bo",
+  "new_calls": 1243
+}

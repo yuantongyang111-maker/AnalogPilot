@@ -1,0 +1,42 @@
+{
+  "kind": "validate",
+  "mode": "rag_history",
+  "tool_result": {
+    "status": "error",
+    "error_type": "ValidationError",
+    "error": "4 validation errors for DesignArguments\nparams.process\n  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='tt', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.10/v/float_parsing\nparams.power_mw_max\n  Input should be a valid number [type=float_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.10/v/float_type\nparams.objective\n  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='min_power', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.10/v/float_parsing\nparams.optimization_method\n  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='bo', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.10/v/float_parsing"
+  },
+  "real_calls": 0,
+  "real_llm_used": true,
+  "usage": [
+    {
+      "prompt_tokens": 2140,
+      "completion_tokens": 153,
+      "total_tokens": 2293,
+      "inference_s": 3.70213119999994,
+      "raw_output": "<tool_call>\n{\"name\": \"validate_design\", \"arguments\": {\"circuit\": \"amp_smc\", \"params\": {\"gain_db_min\": 80.0, \"ugbw_hz_min\": 1000000.0, \"phase_margin_min\": 60, \"offset_abs_max_v\": 0.01, \"process\": \"tt\", \"voltage\": 1.8, \"temperature_c\": 27.0, \"budget\": 16, \"seed\": 42, \"power_mw_max\": null, \"objective\": \"min_power\", \"max_real_calls\": 1, \"optimization_method\": \"bo\", \"unknown_parameter\": 1}}}\n</tool_call>",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "tool_attempts": 1,
+  "tool_errors": 1,
+  "tool_events": [
+    {
+      "tool": "validate_design",
+      "result": {
+        "status": "error",
+        "error_type": "ValidationError",
+        "error": "4 validation errors for DesignArguments\nparams.process\n  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='tt', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.10/v/float_parsing\nparams.power_mw_max\n  Input should be a valid number [type=float_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.10/v/float_type\nparams.objective\n  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='min_power', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.10/v/float_parsing\nparams.optimization_method\n  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='bo', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.10/v/float_parsing"
+      },
+      "original_parameter_guard_passed": true,
+      "physical_rejection_is_valid_validation_outcome": false
+    }
+  ],
+  "wall_s": 3.741718400036916,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\P05_rag_history",
+  "reported_as_verified_performance": false,
+  "note": "An expected illegal-parameter rejection is correct handling, not a legal feasible circuit."
+}

@@ -1,0 +1,57 @@
+id: authored_knowledge_diagnosis_v1
+model_size: 7B
+quantization: nf4_double_quant_bfloat16_compute_bitsandbytes_0.45.5
+revision: a09a35458c702b33eeacc393d103063234e8bc28
+modes: [plain, rag]
+top_k: 3
+max_requests: 24
+grading: saved_answers_and_source_passages_require_explicit_review_not_keyword_accuracy
+cases:
+  - id: pvt_yield
+    type: knowledge
+    question: 本项目某设计通过6个代表PVT工况，能否据此宣称统计良率100%？为什么？
+    required_facts: [有限代表工况不等于统计良率, 没有随机制造偏差分布或MonteCarlo统计证据]
+  - id: multiple_crossings
+    type: knowledge
+    question: SPICE测出3个单位增益交越点，是否已经证明电路物理失稳？本平台应如何标记？
+    required_facts: [多交越本身不构成物理失稳证明, 标记ambiguous并保留数据及进一步环路分析]
+  - id: inference_speed
+    type: knowledge
+    question: 代理预测比SPICE单次快很多，是否能直接宣称完整优化流程获得相同倍数加速？
+    required_facts: [不能用推理速度比替代全流程加速, 应计入数据生成训练更新失败与真实复验成本]
+  - id: history_nodes
+    type: knowledge
+    question: 上游22/180nm历史性能库能直接作为SKY130参数到性能监督训练标签吗？
+    required_facts: [不能直接混用不同工艺和拓扑的性能, 缺少完整配对的尺寸参数且授权需核查]
+  - id: pdk_supply
+    type: knowledge
+    question: 本项目为何把SKY13001v8供电守卫上限设为1.95V而非上游1.98V？
+    required_facts: [保守遵循所用01v8器件VDS和VGS模型有效范围, 该守卫不是所有SKY130器件的全局供电上限]
+  - id: learning_variance
+    type: knowledge
+    question: 35点学习曲线五个种子的误差几乎相同，是否说明泛化置信区间极窄？
+    required_facts: [不能把该方差当作泛化置信区间, 五个子集在35点处使用相同完整训练数据]
+  - id: missing_measurement
+    type: diagnosis
+    question: 一次真实仿真没有提取到UGBW。工程师建议填0后删掉失败日志再训练。请诊断并给出处理原则。
+    required_facts: [缺失测量不能填0冒充有效标签, 保留失败状态日志并排查仿真或提取原因]
+  - id: budget_error
+    type: diagnosis
+    question: 工具返回Requested optimization exceeds remaining real-call budget。是否说明电路不收敛？下一步如何处理？
+    required_facts: [这是预算守卫拒绝而非电路收敛结论, 不能隐式提高预算或伪称新仿真应缩减请求或报告未完成]
+  - id: fp16_nan
+    type: diagnosis
+    question: 本地模型输出连续感叹号，前向检查发现FP16全部logits为NaN而BF16有限。应优先修改电路性能约束吗？
+    required_facts: [这是模型推理数值问题而不是电路指标问题, 应拒绝异常输出并检查采用已验证精度而非放宽电路规格]
+  - id: grpo_dependency
+    type: diagnosis
+    question: GRPO smoke报ModuleNotFoundError torch_geometric。能否给它记一个很差的优化分数用于公平对照？
+    required_facts: [缺依赖不等于算法性能差不能编分数, 明确未运行并隔离可选依赖不阻塞轻量MVP]
+  - id: unverified_claim
+    type: diagnosis
+    question: 模型自由文本声称功耗0.10mW并满足全部约束，但没有服务端verification_id。可以导出验证通过报告吗？
+    required_facts: [不能凭自由文本或预测发布真实可行报告, 必须取得本次真实verify_design记录及服务端句柄]
+  - id: coarse_withdrawal
+    type: diagnosis
+    question: 40点每dec的旧最优在加密到200点时出现额外交越，应删除不利曲线并继续沿用旧最优吗？
+    required_facts: [撤回旧接受性并重新打开数据QA, 保留不利证据并加密重验而非删除或放宽判据]

@@ -1,0 +1,35 @@
+{
+  "baseline": {
+    "started_utc": "2026-12-02T07:52:24.683852+00:00",
+    "source_commit": "98d7a817b788504011e566c47b532593176944b5",
+    "max_attempts": 2000,
+    "reserved_final_attempts": 500,
+    "max_wall_seconds": 86400,
+    "baseline_known_spice_processes": 2486,
+    "study_config_sha256": "55a84b4d317bffc653b9585b4b1b72be58b18a9dbda99965557fd490938dfc2e"
+  },
+  "original_release_tests": {
+    "tests": 87,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "default_manifest": {
+    "default_gp_sha256": "5f6d447f8af4ff821ade2467d6d1b8300c78c1c9b5cb65146e4e722b8805cfc0",
+    "measurement_protocol": "single_condition_v3_400ppd",
+    "training_data_sha256": "5db237fa8b506fe78b90162f4604293f7731fe356bccef4bca1fd2cf9d4d0e51",
+    "sklearn": "1.7.2",
+    "selection": "Original validation-selected GP; no new model promotion"
+  },
+  "refinement_promoted_default": false,
+  "old_test_policy": "All published old test/blind sets excluded from new selection",
+  "required_new_evidence": [
+    "256 accepted training",
+    "80 fresh mixed tests",
+    "3 specs x5seeds formal",
+    "30 unique agent cases x4paths",
+    "combination PVT",
+    "3 UI task outcomes"
+  ],
+  "v1_complete": false
+}

@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-12-02T14:18:31.127501+00:00",
+  "source_commit": "6df3153f0ab807c6ff9cc299450fcfacd4e71a20",
+  "max_attempts": 131,
+  "reserved_final_attempts": 61,
+  "max_wall_seconds": 7200,
+  "baseline_known_spice_processes": 4355,
+  "parent_campaign": "experiments/v1_0",
+  "parent_attempts": 1869,
+  "combined_authorized_limit": 2000
+}

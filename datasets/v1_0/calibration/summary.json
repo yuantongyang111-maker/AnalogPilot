@@ -1,0 +1,23 @@
+{
+  "role": "calibration",
+  "attempts": 40,
+  "target": 32,
+  "selected_n": 32,
+  "status_counts": {
+    "ok": 32,
+    "ambiguous": 8
+  },
+  "category_counts": {
+    "B": 10,
+    "A": 22,
+    "C": 8
+  },
+  "new_calls_this_invocation": 40,
+  "wall_s_this_invocation": 22.687293599941768,
+  "simulation_elapsed_sum_s": 86.349191600224,
+  "records_sha256": "2c4b35698e500a759dc80425877e55a8df00647b63fc3fec9d44a522527588de",
+  "selected_sha256": "0b7090e904821068605307064aa92824a0f5471d6a5699e884a68379b84a206a",
+  "target_met": true,
+  "frozen_selection_sha256": null,
+  "frozen_calibration_sha256": null
+}

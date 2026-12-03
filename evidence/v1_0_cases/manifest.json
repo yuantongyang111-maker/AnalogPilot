@@ -1,0 +1,70 @@
+[
+  {
+    "label": "training_ok",
+    "source": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\v1_0\\training\\runs\\fb74c75a9d40_e8c4cf10",
+    "run_id": "fb74c75a9d40_e8c4cf10",
+    "files": {
+      "ac_curve.dat": "21b334500ba9b466e17df5255f78b41271de8c873e6afee598d61d5708fc9115",
+      "design.spice": "efc650cfcd6c033ea6a858434941240828b3060901804213a5fb8457d82a8656",
+      "metrics_dc.dat": "6673e71a2929812d36e43579d3b0038b5d0447db260a41470892dd7c2b27bdd2",
+      "ngspice.log": "28523d28f187e43c62433c4abd3f4e758075cc5aff73ed3b87501a97ee618c97",
+      "operating_point.raw": "1a8143114988fe5c3ed9255a737c748f39503c60ef336906e78bb0e99198c08c",
+      "result.json": "f4a0b7804bd1cf9b0827b72ab236b895a2babaf806d074a8dc33b13e32f2ce7d",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "2dad0948bbd094f7660f03bf96f7cb04030dfadd497a109b927af8d527e716fb"
+    },
+    "scope": "Representative export only; not a new simulation, favorable selection or complete raw-data mirror"
+  },
+  {
+    "label": "training_ambiguous",
+    "source": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\v1_0\\training\\runs\\0c5a1d0dbef5_615623e3",
+    "run_id": "0c5a1d0dbef5_615623e3",
+    "files": {
+      "ac_curve.dat": "4bb2764b5e08679e0d4a7a8b686c9543525f34e6686522e34b99eacf4644264a",
+      "design.spice": "b56ed74abca82618f376d62b33aed5a61fee422fba33e84a2455da306b843343",
+      "metrics_dc.dat": "7ade944739724cd717c2e6a330a769342cb9c52c40e7f2ad7facca7b47320e38",
+      "ngspice.log": "f4164b20e22b79367b1586b252fb8312e0ffb1d7de1e34793b7560f21bf51a02",
+      "operating_point.raw": "f18a788a1b2f79912f0c6dbcc55fe8f534e23f43bea2a23e463fd325d697a407",
+      "result.json": "85e415f0a22c4081041e9bf3ed2bd1b5447a1d82d8646629c4013d20dba7d4c9",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "9f88787178826f8ccf38127810df88108d3497459f3668e1ac004cb48b1a7aba"
+    },
+    "scope": "Representative export only; not a new simulation, favorable selection or complete raw-data mirror"
+  },
+  {
+    "label": "test_ok",
+    "source": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\v1_0\\test\\runs\\f121c5dfb95e_da8aa448",
+    "run_id": "f121c5dfb95e_da8aa448",
+    "files": {
+      "ac_curve.dat": "eb2ca381dae2bf1f2bc971159b33bce35b5e7da6757323c32ff3ff7d5f3cad5c",
+      "design.spice": "f6510992c548192f5414636191274087b514375f9c6904148053fffdab27da24",
+      "metrics_dc.dat": "cf11653ae7da6cc8dd48def059ee22531687d963340f14bd01bffd97d0d558b3",
+      "ngspice.log": "754aa587ddeef70b8dc11a13764fd4d64d76a64b456c8befe7360a5c6236057c",
+      "operating_point.raw": "e83621180186a09b5dc15bcddf4316b15f00ccd40cb9b2ad574bd3d04f95f11c",
+      "result.json": "b0d57bd91fe9eec6685529a8a238e233c9a6da9148e118fd53c28cc994abc7c3",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "0d6867245bc64515b0123a60c7a780e696925dd57b14c4d999850d7ca42c024b"
+    },
+    "scope": "Representative export only; not a new simulation, favorable selection or complete raw-data mirror"
+  },
+  {
+    "label": "test_ambiguous",
+    "source": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\datasets\\v1_0\\test\\runs\\e40eb16ab3ba_aafe5346",
+    "run_id": "e40eb16ab3ba_aafe5346",
+    "files": {
+      "ac_curve.dat": "6d23ca96ff1406f4acb5b41ed1942bd1128d4afc32677c7106af4f051744ec24",
+      "design.spice": "fedffccb0e1b42651bbf539bd2076d16874655219210cb6070f9d1c4a54a595d",
+      "metrics_dc.dat": "0e2537509124c52aaec21570145f8559d1c0e67c59cb43a44de25e876157831a",
+      "ngspice.log": "06b88e74f6d115b51df2ad5f498eecfab88787ccc72800fccfcd5d4f3f6d71e8",
+      "operating_point.raw": "f7a085bf855a433c8ef786a90f0da5d759b5dd60c1f9c89a1bc8650dc63e031f",
+      "result.json": "d4219e8abc448b966f6835ae68416a983d0f551716beca8d022b36131ea72907",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.txt": "9c487018d9c948cd80e2d3602b1047f361b6a9361af60f61854e66d84af8ca70",
+      "testbench.cir": "ceaf0bdf629305e6a3974c0c74134ce1d4052ab80cb45a89fd231b5ef5cab955"
+    },
+    "scope": "Representative export only; not a new simulation, favorable selection or complete raw-data mirror"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "kind": "legal_only",
+  "fit_s": 0.0015957000432536006,
+  "train_n": 403,
+  "invalid_n": 131,
+  "features": [
+    "W_M8",
+    "M_M11",
+    "M_M23",
+    "I_Ib",
+    "M_C0"
+  ]
+}

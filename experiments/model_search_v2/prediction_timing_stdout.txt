@@ -1,0 +1,36 @@
+{
+  "profiles": {
+    "gp35": {
+      "warm_model_point_prediction_median_s": 0.0002100499696098268,
+      "warm_model_point_prediction_p95_s": 0.00022615502821281549,
+      "api_including_hash_domain_load_interval_median_s": 0.4288323000073433,
+      "samples": 30,
+      "api_samples": 5,
+      "model_sha256": "5f6d447f8af4ff821ade2467d6d1b8300c78c1c9b5cb65146e4e722b8805cfc0",
+      "spice_elapsed_to_warm_point_latency_ratio": 8455.9169574279,
+      "spice_elapsed_to_api_latency_ratio": 4.141864080435487
+    },
+    "gp256": {
+      "warm_model_point_prediction_median_s": 0.0002677000011317432,
+      "warm_model_point_prediction_p95_s": 0.0002851950121112168,
+      "api_including_hash_domain_load_interval_median_s": 0.4265879999147728,
+      "samples": 30,
+      "api_samples": 5,
+      "model_sha256": "86b07450205a4179905a3033df66f8e55a7c9fbe75bf0c947c56a13f0dda21f0",
+      "spice_elapsed_to_warm_point_latency_ratio": 6634.90882488583,
+      "spice_elapsed_to_api_latency_ratio": 4.1636546276168245
+    },
+    "targetwise_v2": {
+      "warm_model_point_prediction_median_s": 0.0006150500266812742,
+      "warm_model_point_prediction_p95_s": 0.0006696049124002456,
+      "api_including_hash_domain_load_interval_median_s": 0.4304142000619322,
+      "samples": 30,
+      "api_samples": 5,
+      "model_sha256": "0b8fd0eb40d5d9cc5f8d08e680db0413928fc4ae2c4575e3eca803be3f5970ee",
+      "spice_elapsed_to_warm_point_latency_ratio": 2887.8384243228043,
+      "spice_elapsed_to_api_latency_ratio": 4.126641499456517
+    }
+  },
+  "spice_record_elapsed_median_s": 1.7761650999309495,
+  "scope": "Same desktop warm point timing; model-only excludes loading/validation/intervals, API includes them. No end-to-end optimization acceleration claim, no new fitting/SPICE."
+}

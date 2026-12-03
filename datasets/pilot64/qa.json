@@ -1,0 +1,39 @@
+{
+  "records": 64,
+  "successful": 59,
+  "failed": 5,
+  "failure_rate": 0.078125,
+  "complete_parameter_records": true,
+  "finite_success_metrics": true,
+  "design_split_overlap": false,
+  "successful_rows_per_split": {
+    "train": 42,
+    "validation": 7,
+    "test": 10
+  },
+  "failed_logs_retained": true,
+  "unity_crossing_counts": {
+    "1": 44,
+    "3": 15
+  },
+  "ambiguous_crossing_design_ids": [
+    "47d86cb133e2460fe2d0a873ed209e405edbe2d83a1dd3727542e57a9f3318bd",
+    "854623c0a1fdc84e4834b21684cbab60e9dc103f7ea7339285e923782162ac41",
+    "b462b5da44dfb7cf9d050b936b46971b35cdd9899a19ac7d7292976ad3af464a",
+    "cf3f35ae761a5bb68c68094f97f35638f4a4a566cce0f54d0ed4af0add69d34a",
+    "e76ec2cee6470338f7738b162abd3cbe41c8606a34fa4889aecd06cba3bdf68a",
+    "e98308b1c47aabbbad4445cb0e6710c0993a95b3bb258f886f21046efa949e76",
+    "c7a65f811ad4fec40915127518119bc14d90f4502e35a2610ac00f6f617404a7",
+    "1056b6af6a05482347b1bce6996c605db28f3970a19ac8358cc7fec6130f5290",
+    "d68b2be3994b8759f37192c87191986cb0b21dbf344272e90f30ba9c6cf8848a",
+    "dfd21abd12c58a03c95214e60e5ff268ed56dc3e9f1c1cd35ea8e342216c1cf6",
+    "a4fc41fbd6e036deeaa1c30d8af199751a5b27fd94728666f20c925c4cc6b24b",
+    "e6f69a0de2df1ae1cf0a6354508b2d151f61609f39b84e8a517b45e2fbbccbc9",
+    "4eb92800bf2c0a9e2b55fdb75782bac336e76517270ad8816210b76fb75100e9",
+    "734fd7801d9a4307d5d6ebc86ef9add19b4b780c9a67af9a56e5ae88fa79e434",
+    "399e3b1d6ee8c57798fd06a257db920bfaf0bdfde2758078f6d3fe53fa0f35f2"
+  ],
+  "negative_pm_count": 6,
+  "training_allowed": false,
+  "scope": "small-data surrogate pilot only; unstable designs remain labeled measurements; no scale expansion approval"
+}

@@ -1,0 +1,484 @@
+{
+  "kind": "history",
+  "mode": "rag_history",
+  "tool_result": {
+    "status": "ok",
+    "records": [
+      {
+        "design_id": "d76b9773a2200565658484d5f3f809cddddd914c6b13b8f0839be651cd90de86",
+        "params": {
+          "W_M0": 1.0,
+          "L_M0": 1.0,
+          "M_M0": 16,
+          "W_M8": 2.1,
+          "L_M8": 1.0,
+          "M_M8": 4,
+          "W_M10": 1.0,
+          "L_M10": 1.0,
+          "M_M10": 8,
+          "W_M11": 1.0,
+          "L_M11": 1.0,
+          "M_M11": 24,
+          "W_M17": 1.0,
+          "L_M17": 1.0,
+          "M_M17": 4,
+          "W_M21": 1.0,
+          "L_M21": 1.0,
+          "M_M21": 4,
+          "W_M23": 1.0,
+          "L_M23": 1.0,
+          "M_M23": 22,
+          "I_Ib": 5.1193125685676935e-06,
+          "M_C0": 6
+        },
+        "metrics": {
+          "gain_db": 130.294,
+          "ugbw_hz": 1036100.0,
+          "phase_margin_deg": 88.005,
+          "power_mw": 0.125728254842,
+          "offset_v": -0.0002344604983591
+        },
+        "status": "ok",
+        "conditions": {
+          "process": "tt",
+          "voltage": 1.8,
+          "temperature_c": 27
+        },
+        "history_source": "experiments/pvt_v3/records.jsonl",
+        "feasible_for_requested_spec": true,
+        "nonfeasible_reason": null
+      },
+      {
+        "design_id": "913e9f235f8575550fab122d8dc0b7a54ad8fd70b3338bc8c0fc6b480150cdfe",
+        "params": {
+          "W_M0": 1.0,
+          "L_M0": 1.0,
+          "M_M0": 16,
+          "W_M8": 2.4000000000000004,
+          "L_M8": 1.0,
+          "M_M8": 4,
+          "W_M10": 1.0,
+          "L_M10": 1.0,
+          "M_M10": 8,
+          "W_M11": 1.0,
+          "L_M11": 1.0,
+          "M_M11": 25,
+          "W_M17": 1.0,
+          "L_M17": 1.0,
+          "M_M17": 4,
+          "W_M21": 1.0,
+          "L_M21": 1.0,
+          "M_M21": 4,
+          "W_M23": 1.0,
+          "L_M23": 1.0,
+          "M_M23": 23,
+          "I_Ib": 5.116013567894698e-06,
+          "M_C0": 6
+        },
+        "metrics": {
+          "gain_db": 130.826,
+          "ugbw_hz": 1093280.0,
+          "phase_margin_deg": 87.895,
+          "power_mw": 0.1268349008268,
+          "offset_v": -0.0002213774252596
+        },
+        "status": "ok",
+        "conditions": {
+          "process": "tt",
+          "voltage": 1.8,
+          "temperature_c": 27
+        },
+        "history_source": "experiments/pvt_v3/records.jsonl",
+        "feasible_for_requested_spec": true,
+        "nonfeasible_reason": null
+      },
+      {
+        "design_id": "58f9cc847d83b59595712af29f1cee5f40774c27186c0a91f6014493d8474392",
+        "params": {
+          "W_M0": 1.0,
+          "L_M0": 1.0,
+          "M_M0": 16,
+          "W_M8": 1.8,
+          "L_M8": 1.0,
+          "M_M8": 4,
+          "W_M10": 1.0,
+          "L_M10": 1.0,
+          "M_M10": 8,
+          "W_M11": 1.0,
+          "L_M11": 1.0,
+          "M_M11": 24,
+          "W_M17": 1.0,
+          "L_M17": 1.0,
+          "M_M17": 4,
+          "W_M21": 1.0,
+          "L_M21": 1.0,
+          "M_M21": 4,
+          "W_M23": 1.0,
+          "L_M23": 1.0,
+          "M_M23": 18,
+          "I_Ib": 5.1855513080954555e-06,
+          "M_C0": 5
+        },
+        "metrics": {
+          "gain_db": 129.641,
+          "ugbw_hz": 1173730.0,
+          "phase_margin_deg": 87.8079,
+          "power_mw": 0.1272472082675,
+          "offset_v": -0.0002532964828788
+        },
+        "status": "ok",
+        "conditions": {
+          "process": "tt",
+          "voltage": 1.8,
+          "temperature_c": 27
+        },
+        "history_source": "experiments/optimization/cold_v3/bo_seed103/records.jsonl",
+        "feasible_for_requested_spec": true,
+        "nonfeasible_reason": null
+      },
+      {
+        "design_id": "95a72f0cf7513031197d9fd171e472e82b0c859ee45858f4739fc7c7ae018076",
+        "params": {
+          "W_M0": 1.0,
+          "L_M0": 1.0,
+          "M_M0": 16,
+          "W_M8": 2.3,
+          "L_M8": 1.0,
+          "M_M8": 4,
+          "W_M10": 1.0,
+          "L_M10": 1.0,
+          "M_M10": 8,
+          "W_M11": 1.0,
+          "L_M11": 1.0,
+          "M_M11": 26,
+          "W_M17": 1.0,
+          "L_M17": 1.0,
+          "M_M17": 4,
+          "W_M21": 1.0,
+          "L_M21": 1.0,
+          "M_M21": 4,
+          "W_M23": 1.0,
+          "L_M23": 1.0,
+          "M_M23": 10,
+          "I_Ib": 5.112873818725348e-06,
+          "M_C0": 6
+        },
+        "metrics": {
+          "gain_db": 130.023,
+          "ugbw_hz": 1071340.0,
+          "phase_margin_deg": 87.9045,
+          "power_mw": 0.1275741560289,
+          "offset_v": -0.0002239119859951
+        },
+        "status": "ok",
+        "conditions": {
+          "process": "tt",
+          "voltage": 1.8,
+          "temperature_c": 27
+        },
+        "history_source": "experiments/optimization/cold_v3/bo_status_seed104/records.jsonl",
+        "feasible_for_requested_spec": true,
+        "nonfeasible_reason": null
+      },
+      {
+        "design_id": "9933524cea3d74ec1a74db28518e3c45c37def262321b859779e3046c392ec0b",
+        "params": {
+          "W_M0": 1.0,
+          "L_M0": 1.0,
+          "M_M0": 16,
+          "W_M8": 2.3,
+          "L_M8": 1.0,
+          "M_M8": 4,
+          "W_M10": 1.0,
+          "L_M10": 1.0,
+          "M_M10": 8,
+          "W_M11": 1.0,
+          "L_M11": 1.0,
+          "M_M11": 25,
+          "W_M17": 1.0,
+          "L_M17": 1.0,
+          "M_M17": 4,
+          "W_M21": 1.0,
+          "L_M21": 1.0,
+          "M_M21": 4,
+          "W_M23": 1.0,
+          "L_M23": 1.0,
+          "M_M23": 12,
+          "I_Ib": 5.1991386013105516e-06,
+          "M_C0": 6
+        },
+        "metrics": {
+          "gain_db": 130.199,
+          "ugbw_hz": 1082120.0,
+          "phase_margin_deg": 87.9167,
+          "power_mw": 0.1286386796025,
+          "offset_v": -0.0002266859803058
+        },
+        "status": "ok",
+        "conditions": {
+          "process": "tt",
+          "voltage": 1.8,
+          "temperature_c": 27
+        },
+        "history_source": "experiments/optimization/warm_v3/bo_seed102/records.jsonl",
+        "feasible_for_requested_spec": true,
+        "nonfeasible_reason": null
+      }
+    ],
+    "fresh_verification_required": true
+  },
+  "real_calls": 0,
+  "real_llm_used": true,
+  "usage": [
+    {
+      "prompt_tokens": 2205,
+      "completion_tokens": 37,
+      "total_tokens": 2242,
+      "inference_s": 1.1028204000000414,
+      "raw_output": "<tool_call>\n{\"name\": \"retrieve_historical_designs\", \"arguments\": {\"limit\": 5, \"include_failures\": true, \"failures_only\": false}}\n</tool_call>",
+      "gpu_peak_allocated_bytes": 8362950144,
+      "generation_token_limit": 512,
+      "input_token_limit": 12000,
+      "tool_parse_error": null
+    }
+  ],
+  "tool_attempts": 1,
+  "tool_errors": 0,
+  "tool_events": [
+    {
+      "tool": "retrieve_historical_designs",
+      "result": {
+        "status": "ok",
+        "records": [
+          {
+            "design_id": "d76b9773a2200565658484d5f3f809cddddd914c6b13b8f0839be651cd90de86",
+            "params": {
+              "W_M0": 1.0,
+              "L_M0": 1.0,
+              "M_M0": 16,
+              "W_M8": 2.1,
+              "L_M8": 1.0,
+              "M_M8": 4,
+              "W_M10": 1.0,
+              "L_M10": 1.0,
+              "M_M10": 8,
+              "W_M11": 1.0,
+              "L_M11": 1.0,
+              "M_M11": 24,
+              "W_M17": 1.0,
+              "L_M17": 1.0,
+              "M_M17": 4,
+              "W_M21": 1.0,
+              "L_M21": 1.0,
+              "M_M21": 4,
+              "W_M23": 1.0,
+              "L_M23": 1.0,
+              "M_M23": 22,
+              "I_Ib": 5.1193125685676935e-06,
+              "M_C0": 6
+            },
+            "metrics": {
+              "gain_db": 130.294,
+              "ugbw_hz": 1036100.0,
+              "phase_margin_deg": 88.005,
+              "power_mw": 0.125728254842,
+              "offset_v": -0.0002344604983591
+            },
+            "status": "ok",
+            "conditions": {
+              "process": "tt",
+              "voltage": 1.8,
+              "temperature_c": 27
+            },
+            "history_source": "experiments/pvt_v3/records.jsonl",
+            "feasible_for_requested_spec": true,
+            "nonfeasible_reason": null
+          },
+          {
+            "design_id": "913e9f235f8575550fab122d8dc0b7a54ad8fd70b3338bc8c0fc6b480150cdfe",
+            "params": {
+              "W_M0": 1.0,
+              "L_M0": 1.0,
+              "M_M0": 16,
+              "W_M8": 2.4000000000000004,
+              "L_M8": 1.0,
+              "M_M8": 4,
+              "W_M10": 1.0,
+              "L_M10": 1.0,
+              "M_M10": 8,
+              "W_M11": 1.0,
+              "L_M11": 1.0,
+              "M_M11": 25,
+              "W_M17": 1.0,
+              "L_M17": 1.0,
+              "M_M17": 4,
+              "W_M21": 1.0,
+              "L_M21": 1.0,
+              "M_M21": 4,
+              "W_M23": 1.0,
+              "L_M23": 1.0,
+              "M_M23": 23,
+              "I_Ib": 5.116013567894698e-06,
+              "M_C0": 6
+            },
+            "metrics": {
+              "gain_db": 130.826,
+              "ugbw_hz": 1093280.0,
+              "phase_margin_deg": 87.895,
+              "power_mw": 0.1268349008268,
+              "offset_v": -0.0002213774252596
+            },
+            "status": "ok",
+            "conditions": {
+              "process": "tt",
+              "voltage": 1.8,
+              "temperature_c": 27
+            },
+            "history_source": "experiments/pvt_v3/records.jsonl",
+            "feasible_for_requested_spec": true,
+            "nonfeasible_reason": null
+          },
+          {
+            "design_id": "58f9cc847d83b59595712af29f1cee5f40774c27186c0a91f6014493d8474392",
+            "params": {
+              "W_M0": 1.0,
+              "L_M0": 1.0,
+              "M_M0": 16,
+              "W_M8": 1.8,
+              "L_M8": 1.0,
+              "M_M8": 4,
+              "W_M10": 1.0,
+              "L_M10": 1.0,
+              "M_M10": 8,
+              "W_M11": 1.0,
+              "L_M11": 1.0,
+              "M_M11": 24,
+              "W_M17": 1.0,
+              "L_M17": 1.0,
+              "M_M17": 4,
+              "W_M21": 1.0,
+              "L_M21": 1.0,
+              "M_M21": 4,
+              "W_M23": 1.0,
+              "L_M23": 1.0,
+              "M_M23": 18,
+              "I_Ib": 5.1855513080954555e-06,
+              "M_C0": 5
+            },
+            "metrics": {
+              "gain_db": 129.641,
+              "ugbw_hz": 1173730.0,
+              "phase_margin_deg": 87.8079,
+              "power_mw": 0.1272472082675,
+              "offset_v": -0.0002532964828788
+            },
+            "status": "ok",
+            "conditions": {
+              "process": "tt",
+              "voltage": 1.8,
+              "temperature_c": 27
+            },
+            "history_source": "experiments/optimization/cold_v3/bo_seed103/records.jsonl",
+            "feasible_for_requested_spec": true,
+            "nonfeasible_reason": null
+          },
+          {
+            "design_id": "95a72f0cf7513031197d9fd171e472e82b0c859ee45858f4739fc7c7ae018076",
+            "params": {
+              "W_M0": 1.0,
+              "L_M0": 1.0,
+              "M_M0": 16,
+              "W_M8": 2.3,
+              "L_M8": 1.0,
+              "M_M8": 4,
+              "W_M10": 1.0,
+              "L_M10": 1.0,
+              "M_M10": 8,
+              "W_M11": 1.0,
+              "L_M11": 1.0,
+              "M_M11": 26,
+              "W_M17": 1.0,
+              "L_M17": 1.0,
+              "M_M17": 4,
+              "W_M21": 1.0,
+              "L_M21": 1.0,
+              "M_M21": 4,
+              "W_M23": 1.0,
+              "L_M23": 1.0,
+              "M_M23": 10,
+              "I_Ib": 5.112873818725348e-06,
+              "M_C0": 6
+            },
+            "metrics": {
+              "gain_db": 130.023,
+              "ugbw_hz": 1071340.0,
+              "phase_margin_deg": 87.9045,
+              "power_mw": 0.1275741560289,
+              "offset_v": -0.0002239119859951
+            },
+            "status": "ok",
+            "conditions": {
+              "process": "tt",
+              "voltage": 1.8,
+              "temperature_c": 27
+            },
+            "history_source": "experiments/optimization/cold_v3/bo_status_seed104/records.jsonl",
+            "feasible_for_requested_spec": true,
+            "nonfeasible_reason": null
+          },
+          {
+            "design_id": "9933524cea3d74ec1a74db28518e3c45c37def262321b859779e3046c392ec0b",
+            "params": {
+              "W_M0": 1.0,
+              "L_M0": 1.0,
+              "M_M0": 16,
+              "W_M8": 2.3,
+              "L_M8": 1.0,
+              "M_M8": 4,
+              "W_M10": 1.0,
+              "L_M10": 1.0,
+              "M_M10": 8,
+              "W_M11": 1.0,
+              "L_M11": 1.0,
+              "M_M11": 25,
+              "W_M17": 1.0,
+              "L_M17": 1.0,
+              "M_M17": 4,
+              "W_M21": 1.0,
+              "L_M21": 1.0,
+              "M_M21": 4,
+              "W_M23": 1.0,
+              "L_M23": 1.0,
+              "M_M23": 12,
+              "I_Ib": 5.1991386013105516e-06,
+              "M_C0": 6
+            },
+            "metrics": {
+              "gain_db": 130.199,
+              "ugbw_hz": 1082120.0,
+              "phase_margin_deg": 87.9167,
+              "power_mw": 0.1286386796025,
+              "offset_v": -0.0002266859803058
+            },
+            "status": "ok",
+            "conditions": {
+              "process": "tt",
+              "voltage": 1.8,
+              "temperature_c": 27
+            },
+            "history_source": "experiments/optimization/warm_v3/bo_seed102/records.jsonl",
+            "feasible_for_requested_spec": true,
+            "nonfeasible_reason": null
+          }
+        ],
+        "fresh_verification_required": true
+      },
+      "original_parameter_guard_passed": false,
+      "physical_rejection_is_valid_validation_outcome": false
+    }
+  ],
+  "wall_s": 1.657372299931012,
+  "output_dir": "F:\\eda\\AI_EDA_Workspace\\AnalogPilot\\experiments\\v1_0\\agent_evaluation_r2\\H04_rag_history",
+  "reported_as_verified_performance": false,
+  "note": "An expected illegal-parameter rejection is correct handling, not a legal feasible circuit."
+}

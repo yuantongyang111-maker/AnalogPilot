@@ -1,0 +1,101 @@
+{
+  "code_changes": [
+    {
+      "file": "src/analogpilot/cli.py",
+      "calls": 1
+    },
+    {
+      "file": "src/analogpilot/agent/llm.py",
+      "calls": 2
+    },
+    {
+      "file": "src/analogpilot/agent/tools.py",
+      "calls": 5
+    },
+    {
+      "file": "src/analogpilot/agent/workflow.py",
+      "calls": 2
+    },
+    {
+      "file": "src/analogpilot/optimization/search.py",
+      "calls": 5
+    },
+    {
+      "file": "src/analogpilot/rag/retrieval.py",
+      "calls": 1
+    },
+    {
+      "file": "src/analogpilot/simulator/ngspice.py",
+      "calls": 8
+    },
+    {
+      "file": "src/analogpilot/verification/specification.py",
+      "calls": 1
+    },
+    {
+      "file": "scripts/analyze_benchmark.py",
+      "calls": 5
+    },
+    {
+      "file": "scripts/audit_final_design.py",
+      "calls": 5
+    },
+    {
+      "file": "scripts/audit_grid_v3.py",
+      "calls": 2
+    },
+    {
+      "file": "scripts/evaluate_retrieval.py",
+      "calls": 2
+    },
+    {
+      "file": "scripts/evaluate_workflows.py",
+      "calls": 1
+    },
+    {
+      "file": "scripts/generate_dataset.py",
+      "calls": 4
+    },
+    {
+      "file": "scripts/plot_results.py",
+      "calls": 5
+    },
+    {
+      "file": "scripts/qa_dataset.py",
+      "calls": 3
+    },
+    {
+      "file": "scripts/revalidate_dataset.py",
+      "calls": 3
+    },
+    {
+      "file": "scripts/run_benchmark.py",
+      "calls": 3
+    },
+    {
+      "file": "scripts/run_phase1.py",
+      "calls": 5
+    },
+    {
+      "file": "scripts/train_surrogate.py",
+      "calls": 5
+    },
+    {
+      "file": "scripts/verify_pvt.py",
+      "calls": 4
+    },
+    {
+      "file": "dashboard/app.py",
+      "calls": 2
+    }
+  ],
+  "json_migrations": [
+    {
+      "path": "experiments/rag/retrieval_evaluation.json",
+      "from": "gbk",
+      "to": "utf-8",
+      "previous_sha256": "e9f6ed970f7ebf7223e1c0f4b6948c7a8561a4fb3b0fa1e9acfe8a8d5773d831",
+      "new_sha256": "b14a8a3502521442d9599ac8505117cdd75dd17dafffd5e08872ecdbd7738ee5"
+    }
+  ]
+}
