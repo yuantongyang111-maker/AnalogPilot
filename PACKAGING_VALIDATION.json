@@ -29,5 +29,15 @@
     "Linux execution",
     "Real ALPS execution",
     "Remote repository creation or push"
-  ]
+  ],
+  "subsequent_publication_update": {
+    "repository": "https://github.com/yuantongyang111-maker/AnalogPilot",
+    "initial_public_commit": "a11c4d6bea3616c588a5a51cd7709bd5e97d9d13",
+    "initial_linux_ci": "failure_due_to_platform_dependent_path_sort",
+    "fix": "portable_case_insensitive_component_sort_preserving_frozen_hashes",
+    "local_asset_tests_passed": 3,
+    "new_spice_calls": 0,
+    "latest_ci_url": "https://github.com/yuantongyang111-maker/AnalogPilot/actions",
+    "updated_utc": "2026-12-03T10:56:18.448244+00:00"
+  }
 }

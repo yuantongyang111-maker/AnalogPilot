@@ -1,7 +1,19 @@
 import json
+import hashlib
 from pathlib import Path
 from analogpilot.circuits import CircuitSpec
 from analogpilot.circuits.registry import PROJECT_ROOT,tree_digest
+
+
+def test_asset_digest_uses_portable_case_insensitive_component_order(tmp_path):
+    names=['z.spice','Alpha.spice','part/Z.spice','Part.ext.spice','part/a.spice']
+    for index,name in enumerate(names):
+        path=tmp_path/name;path.parent.mkdir(parents=True,exist_ok=True)
+        path.write_bytes(f'.param value={index}\r\n'.encode())
+    expected=hashlib.sha256()
+    for name in ['Alpha.spice','part/a.spice','part/Z.spice','Part.ext.spice','z.spice']:
+        expected.update(name.encode());expected.update((tmp_path/name).read_bytes().replace(b'\r\n',b'\n'))
+    assert tree_digest(tmp_path,{'.spice'},True)==expected.hexdigest()
 
 
 def test_line_endings_equivalent_but_other_byte_changes_are_not(tmp_path):

@@ -31,7 +31,13 @@ PINNED_SHA = '10093e3496ef2c7d06494d91d131b0cc5de6c25b'
 
 def tree_digest(root: Path, suffixes=None,normalize_line_endings=False) -> str:
     digest = hashlib.sha256()
-    for path in sorted(root.rglob('*')):
+    # Keep the original Windows ordering on every OS. Path's native comparison
+    # is case-insensitive on Windows and case-sensitive on Linux; using it made
+    # unchanged pinned assets fail their frozen identity check on Linux.
+    def portable_order(path):
+        parts=path.relative_to(root).parts
+        return tuple(part.lower() for part in parts),parts
+    for path in sorted(root.rglob('*'),key=portable_order):
         if path.is_file() and (suffixes is None or path.suffix in suffixes):
             digest.update(path.relative_to(root).as_posix().encode())
             content=path.read_bytes()

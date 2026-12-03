@@ -49,13 +49,13 @@
     },
     {
       "path": "PACKAGING_VALIDATION.json",
-      "destination_sha256": "bda4cea086a2bf9a777e698a79ec1d04ab411f918b87ceac5d9e4952efbe15a0",
-      "kind": "actual_packaging_validation_evidence"
+      "destination_sha256": "09d0728852734c5e121ba23bdfb669d0d1bae0ed231a5d9a402b9bf8a9035220",
+      "kind": "publication_status_update"
     },
     {
       "path": "PUBLICATION_NOTES.md",
-      "destination_sha256": "55528210d395f61ec1f4352d2b1a65e585ae28df753e12ca4b72f2d84109d9c1",
-      "kind": "generated_publication_document_or_configuration"
+      "destination_sha256": "bdac16bf1c06f35dcf89c5d140881a1549fc4f72ac915f8a7a96db5c0de77c16",
+      "kind": "publication_status_update"
     },
     {
       "path": "README.en.md",
@@ -12179,8 +12179,8 @@
       "path": "src/analogpilot/circuits/registry.py",
       "source": "src/analogpilot/circuits/registry.py",
       "source_sha256": "bf5947333fb145e8966584aa25299c983c07965221b8c389cdd2cc6523c27ebd",
-      "destination_sha256": "bf5947333fb145e8966584aa25299c983c07965221b8c389cdd2cc6523c27ebd",
-      "kind": "byte_identical_source_snapshot"
+      "destination_sha256": "0b7922e9dbc422ef07f872e7806abbf6a295e8c7e5397ee2a80bb542a4903cbb",
+      "kind": "publication_portability_fix"
     },
     {
       "path": "src/analogpilot/cli.py",
@@ -12431,8 +12431,8 @@
       "path": "tests/test_asset_identity.py",
       "source": "tests/test_asset_identity.py",
       "source_sha256": "00e73cb25aa0060512b47311a11a9e0aa45d8294636685bd3ace1d38188eaf5d",
-      "destination_sha256": "00e73cb25aa0060512b47311a11a9e0aa45d8294636685bd3ace1d38188eaf5d",
-      "kind": "byte_identical_source_snapshot"
+      "destination_sha256": "345150402bd5c8e4071d668f2ccaf6c1c24b86e0bc8eb7c4692711b97904e405",
+      "kind": "publication_portability_fix"
     },
     {
       "path": "tests/test_backend_interfaces.py",
